@@ -1,18 +1,18 @@
 {
  "ZL_dates": [
   200,
-  "[{\"tradeDate\":\"20261127\",\"formattedTradeDate\":\"Friday, November 27, 2026\",\"reportType\":\"PRELIMINARY\"},{\"tradeDate\":\"20261125\",\"formattedTradeDate\":\"Wednesday, November 25, 2026\",\"reportType\":\"FINAL\"},{\"tradeDate\":\"20261124\",\"formattedTradeDate\":\"Tuesday, November 24, 2026\",\"reportType\":\"FINAL\"},{\"tr"
+  "[{\"tradeDate\":\"20261130\",\"formattedTradeDate\":\"Monday, November 30, 2026\",\"reportType\":\"PRELIMINARY\"},{\"tradeDate\":\"20261127\",\"formattedTradeDate\":\"Friday, November 27, 2026\",\"reportType\":\"FINAL\"},{\"tradeDate\":\"20261125\",\"formattedTradeDate\":\"Wednesday, November 25, 2026\",\"reportType\":\"FINAL\"},{\"tra"
  ],
  "ZM_dates": [
   200,
-  "[{\"tradeDate\":\"20261127\",\"formattedTradeDate\":\"Friday, November 27, 2026\",\"reportType\":\"PRELIMINARY\"},{\"tradeDate\":\"20261125\",\"formattedTradeDate\":\"Wednesday, November 25, 2026\",\"reportType\":\"FINAL\"},{\"tradeDate\":\"20261124\",\"formattedTradeDate\":\"Tuesday, November 24, 2026\",\"reportType\":\"FINAL\"},{\"tr"
+  "[{\"tradeDate\":\"20261130\",\"formattedTradeDate\":\"Monday, November 30, 2026\",\"reportType\":\"PRELIMINARY\"},{\"tradeDate\":\"20261127\",\"formattedTradeDate\":\"Friday, November 27, 2026\",\"reportType\":\"FINAL\"},{\"tradeDate\":\"20261125\",\"formattedTradeDate\":\"Wednesday, November 25, 2026\",\"reportType\":\"FINAL\"},{\"tra"
  ],
  "ZS_dates": [
   200,
-  "[{\"tradeDate\":\"20261127\",\"formattedTradeDate\":\"Friday, November 27, 2026\",\"reportType\":\"PRELIMINARY\"},{\"tradeDate\":\"20261125\",\"formattedTradeDate\":\"Wednesday, November 25, 2026\",\"reportType\":\"FINAL\"},{\"tradeDate\":\"20261124\",\"formattedTradeDate\":\"Tuesday, November 24, 2026\",\"reportType\":\"FINAL\"},{\"tr"
+  "[{\"tradeDate\":\"20261130\",\"formattedTradeDate\":\"Monday, November 30, 2026\",\"reportType\":\"PRELIMINARY\"},{\"tradeDate\":\"20261127\",\"formattedTradeDate\":\"Friday, November 27, 2026\",\"reportType\":\"FINAL\"},{\"tradeDate\":\"20261125\",\"formattedTradeDate\":\"Wednesday, November 25, 2026\",\"reportType\":\"FINAL\"},{\"tra"
  ],
  "ZC_dates": [
   200,
-  "[{\"tradeDate\":\"20261127\",\"formattedTradeDate\":\"Friday, November 27, 2026\",\"reportType\":\"PRELIMINARY\"},{\"tradeDate\":\"20261125\",\"formattedTradeDate\":\"Wednesday, November 25, 2026\",\"reportType\":\"FINAL\"},{\"tradeDate\":\"20261124\",\"formattedTradeDate\":\"Tuesday, November 24, 2026\",\"reportType\":\"FINAL\"},{\"tr"
+  "[{\"tradeDate\":\"20261130\",\"formattedTradeDate\":\"Monday, November 30, 2026\",\"reportType\":\"PRELIMINARY\"},{\"tradeDate\":\"20261127\",\"formattedTradeDate\":\"Friday, November 27, 2026\",\"reportType\":\"FINAL\"},{\"tradeDate\":\"20261125\",\"formattedTradeDate\":\"Wednesday, November 25, 2026\",\"reportType\":\"FINAL\"},{\"tra"
  ]
 }

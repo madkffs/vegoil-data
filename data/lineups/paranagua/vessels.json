@@ -166,9 +166,9 @@
   "agency": "BPA",
   "terminal": "CATTALINI",
   "product": "OLEO DE SOJA",
-  "eta": "05/12/2026 08:00",
+  "eta": "06/12/2026 08:00",
   "tons": 25000.0,
-  "last_seen": "2026-11-30 08:02"
+  "last_seen": "2026-12-01 10:13"
  },
  "81256_BANGLAR AGRAJATRA_OLEO DE SOJA": {
   "first_seen": "2026-11-19 01:15",
@@ -183,7 +183,7 @@
   "product": "OLEO DE SOJA",
   "eta": "29/11/2026 12:00",
   "tons": 5668.0,
-  "last_seen": "2026-11-30 08:02"
+  "last_seen": "2026-12-01 10:13"
  },
  "81276_OPERA_OLEO DE SOJA": {
   "first_seen": "2026-11-19 15:00",
@@ -197,8 +197,8 @@
   "terminal": "CATTALINI",
   "product": "OLEO DE SOJA",
   "eta": "01/12/2026 00:00",
-  "tons": 3000.0,
-  "last_seen": "2026-11-30 08:02"
+  "tons": 2.0,
+  "last_seen": "2026-12-01 10:13"
  },
  "81279_ATHINA M_OLEO DE SOJA": {
   "first_seen": "2026-11-19 17:11",
@@ -213,7 +213,7 @@
   "product": "OLEO DE SOJA",
   "eta": "27/11/2026 19:00",
   "tons": 30800.0,
-  "last_seen": "2026-11-30 08:02",
+  "last_seen": "2026-12-01 10:13",
   "arrival": "27/11/2026 18:00",
   "berthed": "29/11/2026 06:10"
  },
@@ -230,7 +230,7 @@
   "product": "OLEO DE SOJA",
   "eta": "01/12/2026 00:00",
   "tons": 30000.0,
-  "last_seen": "2026-11-30 08:02"
+  "last_seen": "2026-12-01 10:13"
  },
  "81344_JAG PRANESH_OLEO DE SOJA": {
   "first_seen": "2026-11-27 13:06",
@@ -245,6 +245,6 @@
   "product": "OLEO DE SOJA",
   "eta": "06/12/2026 16:00",
   "tons": 15050.0,
-  "last_seen": "2026-11-30 08:02"
+  "last_seen": "2026-12-01 10:13"
  }
 }
