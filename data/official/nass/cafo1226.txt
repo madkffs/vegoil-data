@@ -1,0 +1,442 @@
+
+Fats and Oils: Oilseed Crushings, Production, Consumption 
+and Stocks
+
+ISSN: 2379-9862
+
+Released December 1, 2026, by the National Agricultural Statistics Service 
+(NASS), Agricultural Statistics Board, United States Department of 
+Agriculture (USDA).
+
+Highlights
+
+September 2026 contained 30 days.
+October 2026 contained 31 days.
+
+Soybeans crushed for crude oil was 7.13 million tons (238 million bushels) in 
+October 2026, compared with 
+5.96 million tons (199 million bushels) in September 2026 and 7.09 million 
+tons (236 million bushels) in October 2025. Crude oil produced was 2.81 
+billion pounds, up 22 percent from September 2026 and up 2 percent from 
+October 2025. Soybean once refined oil production at 2.04 billion pounds 
+during October 2026 increased 7 percent from September 2026 but decreased 
+2 percent from October 2025.
+
+Canola seeds crushed for crude oil was 232,843 tons in October 2026, compared 
+with 238,790 tons in 
+September 2026 and 192,578 tons in October 2025. Canola crude oil produced 
+was 185 million pounds, down 1 percent from September 2026 but up 22 percent 
+from October 2025. Canola once refined oil production, at 191 million pounds 
+during October 2026, was up 11 percent from September 2026 and up 21 percent 
+from October 2025. 
+
+Cottonseed once refined oil production, at 16.7 million pounds during October 
+2026, was up 61 percent from September 2026 but down 37 percent from October 
+2025.
+
+Edible tallow production was 61.5 million pounds during October 2026, down 
+29 percent from September 2026 and down 29 percent from October 2025. 
+Inedible tallow production was 275 million pounds during October 2026, 
+down 5 percent from September 2026 but up 5 percent from October 2025. 
+Technical tallow production was 95.1 million pounds during October 2026, up 
+7 percent from September 2026 but down 9 percent from October 2025. Choice 
+white grease production, at 107 million pounds during October 2026, decreased 
+3 percent from September 2026 but increased 8 percent from October 2025.
+
+Soybean Crushing, Production, Consumption and Stocks - United States: October 2026 with Comparisons
+------------------------------------------------------------------------------------------------------------
+                            Item                            : October 2025  :September 2026 : October 2026  
+------------------------------------------------------------------------------------------------------------
+Crush                                                       :                                               
+Soybeans crushed........................................tons:   7,090,382       5,964,861       7,134,098   
+Crude oil produced..............................1,000 pounds:   2,740,993       2,309,806       2,808,800   
+Cake and meal produced..................................tons:   5,218,441       4,360,140       5,145,519   
+  For animal feed.......................................tons:   5,148,922       4,297,168       5,078,136   
+  For edible protein products...........................tons:      69,519          62,972          67,383   
+Millfeed produced.......................................tons:     351,959         313,914         356,338   
+                                                            :                                               
+Refine                                                      :                                               
+Crude oil processed in refining.................1,000 pounds:   2,135,105       1,956,789       2,093,827   
+Once refined oil produced.......................1,000 pounds:   2,079,680       1,909,737       2,041,899   
+                                                            :                                               
+Consumption                                                 :                                               
+Crude oil removed for inedible use in processing1,000 pounds:         (D)         237,497         226,746   
+Once refined oil removed for use in processing..1,000 pounds:   2,072,316       1,928,736       2,003,856   
+  Removed for edible use in processing..........1,000 pounds:   1,386,273       1,223,425       1,296,778   
+  Removed for inedible use in processing........1,000 pounds:     686,043         705,311         707,078   
+                                                            :                                               
+Stocks                                                      :                                               
+Cake and meal on hand end of month......................tons:     345,312         300,498         441,021   
+Millfeed on hand end of month...........................tons:      48,199          39,791          57,779   
+Crude oil on hand end of month..................1,000 pounds:   1,357,635       1,068,795       1,378,816   
+  Crusher.......................................1,000 pounds:     764,046         565,130         687,625   
+  Refiner.......................................1,000 pounds:     331,592         269,335         429,075   
+  Offsite.......................................1,000 pounds:     261,997         234,330         262,116   
+Once refined oil on hand end of month...........1,000 pounds:     428,832         388,773         436,247   
+------------------------------------------------------------------------------------------------------------
+(D) Withheld to avoid disclosing data for individual operations.                                            
+
+Soybean Crushing - Regional: October 2026 with Comparisons
+-------------------------------------------------------------------------------------------------
+                            :                          Soybeans crushed                          
+                            :--------------------------------------------------------------------
+           Region           :     October 2025     :    September 2026    :     October 2026     
+-------------------------------------------------------------------------------------------------
+                            :                                tons                                
+                            :                                                                    
+Illinois....................:        749,498                671,066                889,040       
+Iowa........................:      1,461,642              1,169,517              1,364,687       
+North and East 1/ ..........:      1,492,095              1,364,844              1,529,465       
+North Central 2/ ...........:      1,331,616              1,041,010              1,236,591       
+South, West and Pacific 3/ .:        682,758                652,931                771,491       
+West Central 4/ ............:      1,372,773              1,065,493              1,342,824       
+-------------------------------------------------------------------------------------------------
+                            :                         Crude oil produced                         
+                            :--------------------------------------------------------------------
+           Region           :     October 2025     :    September 2026    :     October 2026     
+-------------------------------------------------------------------------------------------------
+                            :                            1,000 pounds                            
+                            :                                                                    
+Illinois....................:        291,441                263,641                351,682       
+Iowa........................:        560,050                450,794                541,898       
+North and East 1/ ..........:        571,787                529,802                602,760       
+North Central 2/ ...........:        515,116                397,712                483,443       
+South, West and Pacific 3/ .:        262,680                255,423                303,085       
+West Central 4/ ............:        539,919                412,434                525,932       
+-------------------------------------------------------------------------------------------------
+                            :                    Crude oil stocks at crusher                     
+                            :--------------------------------------------------------------------
+           Region           :     October 2025     :    September 2026    :     October 2026     
+-------------------------------------------------------------------------------------------------
+                            :                            1,000 pounds                            
+                            :                                                                    
+Illinois....................:         85,935                 60,985                 94,829       
+Iowa........................:         76,284                 43,327                 62,765       
+North and East 1/ ..........:        178,064                167,152                170,264       
+North Central 2/ ...........:        249,675                136,628                142,670       
+South, West and Pacific 3/ .:         49,129                 43,808                 67,042       
+West Central 4/ ............:        124,959                113,230                150,055       
+-------------------------------------------------------------------------------------------------
+                            :                       Cake and meal produced                       
+                            :--------------------------------------------------------------------
+           Region           :     October 2025     :    September 2026    :     October 2026     
+-------------------------------------------------------------------------------------------------
+                            :                                tons                                
+                            :                                                                    
+Illinois....................:        534,172                472,063                614,788       
+Iowa........................:      1,093,509                874,009              1,001,306       
+North and East 1/ ..........:      1,097,397                990,275              1,099,552       
+North Central 2/ ...........:        989,084                765,057                901,224       
+South, West and Pacific 3/ .:        497,199                477,018                549,324       
+West Central 4/ ............:      1,007,080                781,718                979,325       
+-------------------------------------------------------------------------------------------------
+                            :                        Cake and meal stocks                        
+                            :--------------------------------------------------------------------
+           Region           :     October 2025     :    September 2026    :     October 2026     
+-------------------------------------------------------------------------------------------------
+                            :                                tons                                
+                            :                                                                    
+Illinois....................:         32,937                 58,844                 59,500       
+Iowa........................:         72,561                 46,478                 83,033       
+North and East 1/ ..........:         87,503                 60,289                101,774       
+North Central 2/ ...........:         54,284                 62,823                 58,339       
+South, West and Pacific 3/ .:         28,748                 40,596                 63,196       
+West Central 4/ ............:         69,279                 31,468                 75,179       
+-------------------------------------------------------------------------------------------------
+1/ North and East includes Indiana, Kentucky, Maryland, Ohio, Pennsylvania and Virginia.         
+2/ North Central includes Michigan, Minnesota, North Dakota and South Dakota.                    
+3/ South, West, and Pacific includes Alabama, Arkansas, California, Georgia, Louisiana,          
+   Mississippi, North Carolina and South Carolina.                                               
+4/ West Central includes Kansas, Missouri and Nebraska.                                          
+
+Selected Oilseed Crushing, Production, Consumption and Stocks - United States: October 2026 with Comparisons
+----------------------------------------------------------------------------------------------------------------
+                              Item                              : October 2025  :September 2026 : October 2026  
+----------------------------------------------------------------------------------------------------------------
+Canola                                                          :                                               
+Crush                                                           :                                               
+  Seeds crushed.............................................tons:    192,578         238,790         232,843    
+  Crude oil produced................................1,000 pounds:    151,888         187,018         185,370    
+  Cake and meal produced....................................tons:    105,324         143,261         136,953    
+Refine                                                          :                                               
+  Crude oil processed in refining...................1,000 pounds:    161,348         177,178         195,112    
+  Once refined oil produced.........................1,000 pounds:    157,075         172,325         190,605    
+Consumption                                                     :                                               
+  Crude oil removed for inedible use in processing..1,000 pounds:        (D)             (D)             (D)    
+  Once refined oil removed for use in processing....1,000 pounds:    160,600         166,582         190,756    
+    Removed for edible use in processing............1,000 pounds:        (D)             (D)             (D)    
+    Removed for inedible use in processing..........1,000 pounds:        (D)             (D)             (D)    
+Stocks                                                          :                                               
+  Cake and meal on hand end of month........................tons:     23,079          31,874             (D)    
+  Crude oil on hand end of month....................1,000 pounds:     61,709          65,450          68,305    
+  Once refined oil on hand end of month.............1,000 pounds:     92,190         113,051         116,900    
+                                                                :                                               
+Cottonseed                                                      :                                               
+Crush                                                           :                                               
+  Seeds crushed.............................................tons:     70,544          80,897          58,812    
+  Crude oil produced................................1,000 pounds:     18,648          23,258          15,054    
+  Cake and meal produced....................................tons:     33,274          37,323          26,821    
+Refine                                                          :                                               
+  Crude oil processed in refining...................1,000 pounds:     27,074          10,508          16,830    
+  Once refined oil produced.........................1,000 pounds:     26,384          10,383          16,694    
+Consumption                                                     :                                               
+  Crude oil removed for inedible use in processing..1,000 pounds:        (D)             (D)             (D)    
+  Once refined oil removed for use in processing....1,000 pounds:     30,691          35,929          20,472    
+    Removed for edible use in processing............1,000 pounds:        (D)             (D)             (D)    
+    Removed for inedible use in processing..........1,000 pounds:        (D)             (D)             (D)    
+Stocks                                                          :                                               
+  Cake and meal on hand end of month........................tons:     25,653          11,236           7,107    
+  Crude oil on hand end of month....................1,000 pounds:        (D)             (D)             (D)    
+  Once refined oil on hand end of month.............1,000 pounds:     17,518          11,669          10,806    
+                                                                :                                               
+Coconut                                                         :                                               
+Refine                                                          :                                               
+  Crude oil processed in refining...................1,000 pounds:     13,885          41,583          34,666    
+  Once refined oil produced.........................1,000 pounds:     13,596          41,423          34,509    
+Consumption                                                     :                                               
+  Crude oil removed for inedible use in processing..1,000 pounds:        (D)             (D)             (D)    
+  Once refined oil removed for use in processing....1,000 pounds:     27,092          45,206          50,498    
+    Removed for edible use in processing............1,000 pounds:        (D)             (D)             (D)    
+    Removed for inedible use in processing..........1,000 pounds:        (D)             (D)             (D)    
+Stocks                                                          :                                               
+  Crude oil on hand end of month....................1,000 pounds:     43,050          93,102         119,409    
+  Once refined oil on hand end of month.............1,000 pounds:     51,214          59,854          55,113    
+                                                                :                                               
+Corn                                                            :                                               
+Crush                                                           :                                               
+  Crude oil produced................................1,000 pounds:    124,392         130,185         139,309    
+Refine                                                          :                                               
+  Crude oil processed in refining...................1,000 pounds:    123,317         131,755         156,186    
+  Once refined oil produced.........................1,000 pounds:    119,704         127,002         151,371    
+Consumption                                                     :                                               
+  Crude oil removed for inedible use in processing..1,000 pounds:        (D)             (D)             (D)    
+  Once refined oil removed for use in processing....1,000 pounds:    111,295         118,684         125,541    
+    Removed for edible use in processing............1,000 pounds:        (D)             (D)             (D)    
+    Removed for inedible use in processing..........1,000 pounds:        (D)             (D)             (D)    
+Stocks                                                          :                                               
+  Crude oil on hand end of month....................1,000 pounds:     77,404          83,001         105,748    
+  Once refined oil on hand end of month.............1,000 pounds:     59,255          53,716          67,292    
+----------------------------------------------------------------------------------------------------------------
+See footnote(s) at end of table.                                                                     --continued
+
+Selected Oilseed Crushing, Production, Consumption and Stocks - United States: October 2026 with
+Comparisons (continued)
+----------------------------------------------------------------------------------------------------------------
+                              Item                              : October 2025  :September 2026 : October 2026  
+----------------------------------------------------------------------------------------------------------------
+Palm kernel                                                     :                                               
+Consumption                                                     :                                               
+  Once refined oil removed for use in processing....1,000 pounds:     50,687          20,489          22,004    
+    Removed for edible use in processing............1,000 pounds:        (D)             (D)             (D)    
+    Removed for inedible use in processing..........1,000 pounds:        (D)             (D)             (D)    
+Stocks                                                          :                                               
+  Once refined oil on hand end of month.............1,000 pounds:     96,508          46,255          41,128    
+                                                                :                                               
+Palm                                                            :                                               
+Consumption                                                     :                                               
+  Once refined oil removed for use in processing....1,000 pounds:    185,843         171,476         176,445    
+    Removed for edible use in processing............1,000 pounds:        (D)             (D)             (D)    
+    Removed for inedible use in processing..........1,000 pounds:        (D)             (D)             (D)    
+Stocks                                                          :                                               
+  Once refined oil on hand end of month.............1,000 pounds:    280,687         217,709         236,016    
+                                                                :                                               
+Peanut                                                          :                                               
+Refine                                                          :                                               
+  Crude oil processed in refining...................1,000 pounds:     34,412          27,018          38,457    
+  Once refined oil produced.........................1,000 pounds:     33,639          26,455          37,607    
+Consumption                                                     :                                               
+  Crude oil removed for inedible use in processing..1,000 pounds:        (D)             (D)             (D)    
+  Once refined oil removed for use in processing....1,000 pounds:     29,317          26,851          37,436    
+    Removed for edible use in processing............1,000 pounds:        (D)             (D)             (D)    
+    Removed for inedible use in processing..........1,000 pounds:        (D)             (D)             (D)    
+Stocks                                                          :                                               
+  Crude oil on hand end of month....................1,000 pounds:     17,771          13,063             (D)    
+  Once refined oil on hand end of month.............1,000 pounds:        (D)             (D)             (D)    
+                                                                :                                               
+Safflower                                                       :                                               
+Refine                                                          :                                               
+  Crude oil processed in refining...................1,000 pounds:        (D)             (D)             (D)    
+  Once refined oil produced.........................1,000 pounds:        (D)             (D)             (D)    
+Consumption                                                     :                                               
+  Crude oil removed for inedible use in processing..1,000 pounds:        (D)             (D)             (D)    
+  Once refined oil removed for use in processing....1,000 pounds:     11,507             (D)             (D)    
+    Removed for edible use in processing............1,000 pounds:        (D)             (D)             (D)    
+    Removed for inedible use in processing..........1,000 pounds:        (D)             (D)             (D)    
+Stocks                                                          :                                               
+  Crude oil on hand end of month....................1,000 pounds:      7,260          24,256             (D)    
+  Once refined oil on hand end of month.............1,000 pounds:        (D)             (D)             (D)    
+                                                                :                                               
+Sunflower                                                       :                                               
+Refine                                                          :                                               
+  Crude oil processed in refining...................1,000 pounds:     37,024          32,256          36,104    
+  Once refined oil produced.........................1,000 pounds:     36,160          31,526          34,990    
+Consumption                                                     :                                               
+  Crude oil removed for inedible use in processing..1,000 pounds:        (D)             (D)             (D)    
+  Once refined oil removed for use in processing....1,000 pounds:     31,291          38,817             (D)    
+    Removed for edible use in processing............1,000 pounds:        (D)             (D)             (D)    
+    Removed for inedible use in processing..........1,000 pounds:        (D)             (D)             (D)    
+Stocks                                                          :                                               
+  Crude oil on hand end of month....................1,000 pounds:     20,464          20,741          29,266    
+  Once refined oil on hand end of month.............1,000 pounds:     22,582          17,905          11,841    
+----------------------------------------------------------------------------------------------------------------
+(D) Withheld to avoid disclosing data for individual operations.                                                
+
+Animal Fats and Oils Production, Consumption and Stocks - United States: October 2026 with Comparisons
+------------------------------------------------------------------------------------------------------------
+                            Item                            : October 2025  :September 2026 : October 2026  
+------------------------------------------------------------------------------------------------------------
+                                                            :                 1,000 pounds                  
+                                                            :                                               
+Choice white grease                                         :                                               
+  Production................................................:     99,045         110,244         107,070    
+  Removed for inedible use..................................:     97,744         105,518         103,817    
+  Stocks on hand end of month...............................:      7,200          12,433          15,686    
+Feather meal                                                :                                               
+  Production................................................:     85,365         101,728          86,957    
+  Stocks on hand end of month...............................:     23,862          30,085          29,625    
+Lard                                                        :                                               
+  Production................................................:     31,987          36,141          40,295    
+  Removed for use in processing.............................:     38,679          49,412          51,409    
+    Removed for edible use in processing....................:        (D)             (D)             (D)    
+    Removed for inedible use in processing..................:        (D)             (D)             (D)    
+  Stocks on hand end of month...............................:        (D)          19,384          21,898    
+Meat meal, meat and bone meal, and dry rendered tankage     :                                               
+  Production................................................:    396,698         414,176         380,465    
+  Stocks on hand end of month...............................:     50,732          52,010          49,946    
+Other grease                                                :                                               
+  Production................................................:     16,330          22,347          20,646    
+  Removed for inedible use in processing....................:     19,123          19,937          19,590    
+  Stocks on hand end of month...............................:        (D)           7,334           8,390    
+Poultry fats                                                :                                               
+  Production................................................:    185,602         210,467         175,921    
+  Removed for inedible use in processing....................:    195,360         227,086         193,118    
+  Stocks on hand end of month...............................:     38,054          98,300          81,103    
+Poultry by-product meals                                    :                                               
+  Production................................................:    352,755         411,255         345,364    
+  Stocks on hand end of month...............................:    142,971         228,967         215,823    
+Tallow, edible                                              :                                               
+  Production................................................:     86,179          86,335          61,478    
+  Removed for use in processing.............................:     82,658          81,090          68,300    
+    Removed for edible use in processing....................:        (D)             (D)             (D)    
+    Removed for inedible use in processing..................:        (D)             (D)             (D)    
+  Stocks on hand end of month...............................:     21,019          23,803          17,059    
+Tallow, inedible                                            :                                               
+  Production................................................:    261,912         289,181         275,160    
+  Removed for inedible use in processing....................:    262,782         290,483         268,838    
+  Stocks on hand end of month...............................:     72,991             (D)          73,380    
+Tallow, technical                                           :                                               
+  Production................................................:    103,998          88,950          95,121    
+  Removed for inedible use in processing....................:    104,528          88,044          94,009    
+  Stocks on hand end of month...............................:        (D)             (D)             (D)    
+Yellow grease                                               :                                               
+  Production................................................:        (D)             (D)             (D)    
+  Removed for inedible use in processing....................:        (D)             (D)             (D)    
+  Stocks on hand end of month...............................:        (D)             (D)             (D)    
+------------------------------------------------------------------------------------------------------------
+(D) Withheld to avoid disclosing data for individual operations.                                            
+
+Statistical Methodology 
+
+Survey Procedures: Fats and Oils: Oilseed Crushings, Production, Consumption 
+and Stocks is part of the Current Agricultural Industrial Reports (CAIR) 
+program. CAIR reports are administered under NASS's Census of Agriculture 
+program. Response to CAIR surveys are required by law (Title 7, U.S. Code). 
+Animal and vegetable fats and oils data are collected from all known 
+facilities that crush, refine or render. Crushing facilities include 
+processors that use either solvent extraction or continuous screw press.
+
+The census universe was determined during operation profile interviews which 
+were completed for each potential facility to identify the presence of 
+rendering, oilseeds crushing, and crude oil refining in 2014. 
+
+In the Animal and Vegetable Fats and Oils survey questionnaire, facilities 
+are asked for previous calendar month data on oilseed crushing, crude oil 
+production, once refined oil production, rendering production, and end of 
+month stocks. Facilities are mailed questionnaires with the options of 
+completing the survey by mail or by Electronic Data Reporting (EDR). For 
+surveys not received in a reasonable amount of time, telephone follow-up is 
+conducted.
+
+Estimating Procedures: Imputation is done for operations with non-response by 
+using historical data and current data relationships. Data for reporting 
+firms are added to estimates for non-reporting firms to obtain National 
+totals.
+
+Revision Policy: Data are revised the following month based on late reports 
+or corrected data. Final figures are published in the annual summary of the 
+following year. 
+
+Reliability: Survey data are based on a census of all known facilities and 
+therefore, have no sampling variability. Monthly data can vary due to 
+different firms reporting month to month. Survey data are also subject to 
+non-sampling errors such as omissions and mistakes in reporting and in 
+processing the data. While these errors cannot be measured directly, they are 
+minimized by carefully reviewing all reported data for consistency and 
+reasonableness.
+
+USDA National Agricultural Statistics Service - Estimation Branch Contacts
+
+For more information about specific data items, please contact the Estimation 
+Branch staff members below. You can also email inquiries to nass@usda.gov.
+
+Anthony Prillaman, Associate Deputy 
+Administrator................................................................
+.............................................................................
+.............................................................................
+................................... (202) 720-2127
+
+Darin Jantzi, Section Chief   (701) 412-5953
+
+Crops: Apricots, Bell Peppers, Broccoli, Canola, Cauliflower, Chile Peppers, 
+Cucumbers, Hemp, Macadamias, Mustard Seed, Nectarines, Peaches, Plums, 
+Pumpkins, Prunes, Rapeseed, Rye, Safflower, Soybeans, Squash, Sunflower
+
+Jeff Lemmons, Section Chief   (202) 973-3272
+
+Crops: Artichokes, Avocados, Cabbage, Crop Progress, Dates, Dry Edible Beans, 
+Grapes, Green Peas, Hops, Olives, Pistachios, Potatoes, Rice, Snap Beans, 
+Sugarbeets, Sugarcane, Sweet Potatoes, Tomatoes, Walnuts, Wheat
+
+Fleming Gibson, Section Chief (Acting)   (202) 236-2428
+
+Crops: Almonds, Asparagus, Barley, Beets, Blueberries, Carrots, Chickpeas, 
+Coffee, Corn, Cranberries, Dry Edible Peas, Garlic, Grapefruit, Lemons, 
+Lentils, Mandarins/Tangerines, Maple, Mushrooms, Onions, Oranges, Papayas, 
+Pears, Pecans, Raspberries, Sweet Corn, Tobacco
+
+Julie Weber, Section Chief   (202) 317-0165
+
+Crops: Apples, Cantaloupe, Cotton, Cotton System Consumption and Stocks, Fats 
+and Oils, Flaxseed, Flour Milling Products, Grain Crushings, Hay, Hazelnuts, 
+Honeydew, Kale, Kiwifruit, Lettuce, Mint, Oats, Peanuts, Proso Millet, 
+Sorghum, Spinach, Strawberries, Sweet Cherries, Tart Cherries, Watermelon
+
+Access to NASS Reports
+
+For your convenience, you may access NASS reports and products the following 
+ways:
+
+ 	All reports are available electronically, at no cost, on the NASS web 
+site: www.nass.usda.gov.
+
+ 	The national specific reports are available via a free e-mail 
+subscription. To set-up this free subscription, visit www.nass.usda.gov 
+and click on "National" in upper right corner above "search" box to 
+create an account and select the reports you would like to receive.
+
+ 	Economics, Statistics, and Market Information (ESMIS) - National 
+Agricultural Library (NAL) website houses NASS's and other agency 
+archived reports at https://esmis.nal.usda.gov. All email subscriptions 
+containing reports will be sent from https://esmis.nal.usda.gov. To 
+receive the reports via e-mail, you will have to go to the website, 
+create a new account and subscribe to the reports. You should whitelist 
+notifications@esmis.nal.usda.gov in your email client to avoid the 
+emails going into spam/junk folders. 
+
+For more information on NASS surveys and reports, call the NASS Agricultural 
+Statistics Hotline at (800) 727-9540, 7:30 a.m. to 4:00 p.m. ET, or e-mail: 
+nass@usda.gov. 
+
+
+USDA is an equal opportunity provider, employer, and lender.
+
