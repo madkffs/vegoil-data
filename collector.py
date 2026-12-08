@@ -2115,6 +2115,45 @@ def probe_esr_token():
     out = {"ctx": [t[max(0, i.start() - 1200): i.start() + 400] for i in re.finditer(r"\.getAuthToken\(", t)][:6]}
     with open(os.path.join(d, "esr_token.json"), "w") as fh: json.dump(out, fh, indent=1)
 
+def esrqs_session():
+    S = requests.Session(); S.headers.update(UA)
+    r = S.post("https://apps.fas.usda.gov/esrqs/token", data="client_id=eAuth_Client&client_secret=00000000-0000-0000-0000-00000000000000000000-0000-0000-0000-000000000000&grant_type=client_credentials",
+               headers={"Content-Type": "application/x-www-form-urlencoded"}, timeout=60)
+    r.raise_for_status()
+    S.headers["Authorization"] = "Bearer " + r.json()["access_token"]
+    return S
+
+def probe_esr_csv2():
+    d = os.path.join(DATA, "probe_usda"); os.makedirs(d, exist_ok=True)
+    B = "https://apps.fas.usda.gov/esrqs/api"
+    out = {}
+    try:
+        S = esrqs_session(); out["token"] = "ok"
+    except Exception as ex:
+        out["token"] = str(ex)[:300]; json.dump(out, open(os.path.join(d, "esr_csv2.json"), "w"), indent=1); return
+    t = requests.get("https://apps.fas.usda.gov/esrqs/main-WLKZ33AV.js", headers=UA, timeout=60).text
+    out["ctx_format"] = [t[max(0, i.start() - 300): i.start() + 300] for i in re.finditer(r"formatName", t)][:6]
+    for path in ("/lookups/ActiveCountries?WeekEndingDate=11/26/2026", "/reports/GetLatestPublishedWeekEndingDate"):
+        r = S.get(B + path, timeout=90); out[path] = {"status": r.status_code, "head": r.text[:1500]}
+    for dest in ("", "0", "ALL", "-1"):
+        for fmt in ("Grand Total", "Known", "1", "csv"):
+            for ws, we in (("11/05/2026", "11/26/2026"), ("2026-11-05", "2026-11-26")):
+                u = f"{B}/reports/GetCsvFile?weekStartDate={ws}&weekEndDate={we}&commodityId=15&destinationCode={dest}&format={fmt}"
+                try:
+                    r = S.get(u, timeout=120); out[u] = {"status": r.status_code, "ctype": r.headers.get("content-type"), "head": r.text[:1200]}
+                    if r.status_code == 200 and len(r.text) > 200: break
+                except Exception as ex:
+                    out[u] = str(ex)[:200]
+    r = requests.get("https://fgisonline.ams.usda.gov/ExportGrainReport/CY2026.csv", headers=UA, timeout=180)
+    import io
+    df = pd.read_csv(io.StringIO(r.text), low_memory=False)
+    df.columns = [c.strip() for c in df.columns]
+    sb = df[df["Grain"].astype(str).str.strip().str.upper() == "SOYBEANS"]
+    out["fgis"] = {"rows": len(df), "soy_rows": len(sb), "thursday_sample": sb["Thursday"].astype(str).head(5).tolist(), "grains": df["Grain"].astype(str).str.strip().value_counts().head(15).to_dict(),
+                   "soy_by_week_t": (sb.groupby("Thursday")["Pounds"].sum() / 2204.62).round(0).tail(8).to_dict(), "cols": list(df.columns)[:25],
+                   "sample": sb.head(3).iloc[:, :22].astype(str).to_dict("records")}
+    with open(os.path.join(d, "esr_csv2.json"), "w") as fh: json.dump(out, fh, indent=1, default=str)
+
 def main(mode):
     if mode == "bernama_debug":
         d = os.path.join(DATA, "probe"); os.makedirs(d, exist_ok=True)
@@ -2141,6 +2180,8 @@ def main(mode):
         probe_esr_alt(); return
     if mode == "probe_esr_token":
         probe_esr_token(); return
+    if mode == "probe_esr_csv2":
+        probe_esr_csv2(); return
     if mode == "tanker":
         for name, fn in (("tc14_weekly", lambda: tc14_weekly(backfill=True)), ("optima_clean_daily", lambda: optima_clean_daily(backfill=True)), ("bunker_g20_history", bunker_g20_history), ("mabux_global", lambda: mabux_global(backfill=True))):
             try:
