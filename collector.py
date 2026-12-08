@@ -2091,6 +2091,24 @@ def probe_esrqs_csv():
                         out[u] = str(ex)[:300]
     with open(os.path.join(d, "esrqs_csv.json"), "w") as fh: json.dump(out, fh, indent=1)
 
+def probe_esr_alt():
+    d = os.path.join(DATA, "probe_usda"); os.makedirs(d, exist_ok=True)
+    out = {}
+    t = requests.get("https://apps.fas.usda.gov/esrqs/main-WLKZ33AV.js", headers=UA, timeout=60).text
+    out["ctx_temp"] = [t[max(0, i.start() - 900): i.start() + 600] for i in re.finditer(r"tempTokenKey", t)][:6]
+    out["ctx_tokenpost"] = [t[max(0, i.start() - 600): i.start() + 600] for i in re.finditer(r"tokenEndpoint,", t)][:4]
+    for u in ("https://apps.fas.usda.gov/export-sales/h801.htm", "https://apps.fas.usda.gov/export-sales/h901.htm", "https://apps.fas.usda.gov/export-sales/esrd1.html",
+              "https://apps.fas.usda.gov/export-sales/highlite.htm", "https://apps.fas.usda.gov/export-sales/cmmtys.htm",
+              "https://apps.fas.usda.gov/opendatawebv2/api/esr/exports/commodityCode/901/allCountries/marketYear/2027",
+              "https://apps.fas.usda.gov/opendatawebv2/api/esr/commodities", "https://apps.fas.usda.gov/opendatawebv2/home",
+              "https://apps.fas.usda.gov/EXPORT-SALES/year2026/CAM%2011-26-26.pdf", "https://apps.fas.usda.gov/export-sales/year2026/"):
+        try:
+            r = requests.get(u, headers=UA, timeout=90)
+            out[u] = {"status": r.status_code, "ctype": r.headers.get("content-type"), "len": len(r.content), "head": r.text[:2500] if "pdf" not in (r.headers.get("content-type") or "") else "pdf"}
+        except Exception as ex:
+            out[u] = {"error": str(ex)[:300]}
+    with open(os.path.join(d, "esr_alt.json"), "w") as fh: json.dump(out, fh, indent=1)
+
 def main(mode):
     if mode == "bernama_debug":
         d = os.path.join(DATA, "probe"); os.makedirs(d, exist_ok=True)
@@ -2113,6 +2131,8 @@ def main(mode):
         probe_esrqs_api(); return
     if mode == "probe_esrqs_csv":
         probe_esrqs_csv(); return
+    if mode == "probe_esr_alt":
+        probe_esr_alt(); return
     if mode == "tanker":
         for name, fn in (("tc14_weekly", lambda: tc14_weekly(backfill=True)), ("optima_clean_daily", lambda: optima_clean_daily(backfill=True)), ("bunker_g20_history", bunker_g20_history), ("mabux_global", lambda: mabux_global(backfill=True))):
             try:
