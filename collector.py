@@ -2025,6 +2025,22 @@ def probe_usda_exports():
             out[u] = {"error": str(ex)[:300]}
     with open(os.path.join(d, "probe.json"), "w") as fh: json.dump(out, fh, indent=1)
 
+def probe_esrqs_js():
+    d = os.path.join(DATA, "probe_usda"); os.makedirs(d, exist_ok=True)
+    h = requests.get("https://apps.fas.usda.gov/esrqs/", headers=UA, timeout=60).text
+    out = {}
+    for j in re.findall(r'src="([^"]+\.js)"', h) + re.findall(r'import\("\./([^"]+\.js)"\)', h):
+        t = requests.get("https://apps.fas.usda.gov/esrqs/" + j, headers=UA, timeout=60).text
+        lits = sorted(set(m for m in re.findall(r'["\'`]([^"\'`\s]{3,140})["\'`]', t) if "/" in m and not m.startswith(("M", "m0", "<", "data:"))))
+        ctx = [t[max(0, i.start() - 200): i.start() + 300] for i in re.finditer(r'esrqs/api|apiUrl|baseUrl|/api/', t)][:60]
+        chunks = re.findall(r'"\./(chunk-[A-Za-z0-9]+\.js)"', t)
+        out[j] = {"literals": lits[:600], "ctx": ctx, "chunks": chunks}
+        for c in chunks[:40]:
+            tc = requests.get("https://apps.fas.usda.gov/esrqs/" + c, headers=UA, timeout=60).text
+            out[c] = {"literals": sorted(set(m for m in re.findall(r'["\'`]([^"\'`\s]{3,140})["\'`]', tc) if "/" in m))[:300],
+                      "ctx": [tc[max(0, i.start() - 200): i.start() + 300] for i in re.finditer(r'apiUrl|baseUrl|/api/|http\.get|http\.post', tc)][:40]}
+    with open(os.path.join(d, "esrqs_js.json"), "w") as fh: json.dump(out, fh, indent=1)
+
 def main(mode):
     if mode == "bernama_debug":
         d = os.path.join(DATA, "probe"); os.makedirs(d, exist_ok=True)
@@ -2041,6 +2057,8 @@ def main(mode):
         return
     if mode == "probe_usda":
         probe_usda_exports(); return
+    if mode == "probe_esrqs":
+        probe_esrqs_js(); return
     if mode == "tanker":
         for name, fn in (("tc14_weekly", lambda: tc14_weekly(backfill=True)), ("optima_clean_daily", lambda: optima_clean_daily(backfill=True)), ("bunker_g20_history", bunker_g20_history), ("mabux_global", lambda: mabux_global(backfill=True))):
             try:
