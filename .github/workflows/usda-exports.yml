@@ -1,0 +1,35 @@
+name: usda-exports
+# US soybean export inspections (USDA AMS, Mondays 11:00 ET) and export sales (USDA FAS, Thursdays 8:30 ET).
+# Several slots so both summer and winter time are covered; each run refetches and commits only if the data changed.
+on:
+  schedule:
+    - cron: "20,50 15,16 * * 1"   # Monday, after inspections (15:00 UTC summer / 16:00 UTC winter)
+    - cron: "20,50 15,16 * * 2"   # Tuesday, for holiday weeks when inspections slip a day
+    - cron: "50 12 * * 4"         # Thursday, after export sales (12:30 UTC summer / 13:30 UTC winter)
+    - cron: "20,50 13,14 * * 4"
+    - cron: "20,50 13,14 * * 5"   # Friday, for holiday weeks
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: collect
+jobs:
+  usda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pandas
+      - run: python collector.py usda_exports
+      - name: commit data
+        run: |
+          git config user.name "data-bot"
+          git config user.email "data-bot@users.noreply.github.com"
+          git add data/usda
+          git diff --cached --quiet || git commit -m "usda exports $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -X theirs origin main || (git rebase --abort; git pull --no-rebase -X ours origin main)
+          git push
