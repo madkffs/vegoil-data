@@ -1,0 +1,72 @@
+{
+ "ctx_temp": [
+  "this.#i.get(e);return(i?this.get(e,i):this.get(e)).subscribe({next:o=>{r.next(o)},error:o=>{r.error(o)}}),r.asObservable()}#r(e,i){let r=this.#i.get(e);r&&r.next(i)}#t(e){return ha(i=>{if(i!=null&&typeof i==\"object\"&&\"message\"in i&&i.message===P8){try{\"getItem\"in localStorage?this.#e=new RC:this.#e=new LC}catch{this.#e=new LC}return e()}else return Yo(()=>i)})}\\u0275internalGetDatabase(){return this.#e}static \\u0275fac=function(i){return new(i||t)(rt(ine))};static \\u0275prov=Ze({token:t,factory:t.\\u0275fac,providedIn:\"root\"})}return t})();var Vs={production:!0,environmentName:\"prod\",apiEndpoint:\"https://apps.fas.usda.gov/esrqs/api\",tokenEndpoint:\"https://apps.fas.usda.gov/esrqs/token\",logoutUrl:\"https://apps.fas.usda.gov/esrqs/\",authnEndpoint:\"https://www.eauth.usda.gov/eauth/b/usda/login?TARGET=-SM-https://apps.fas.usda.gov/esrqs/Login.aspx\",serverUrl:\"https://apps.fas.usda.gov/esrqs/\",tempTokenKey:\"ESRQS_TEMP_TOKEN\",tokenKey:\"ESRQS_OAUTH_TOKEN\",userKey:\"ESRMS_USER\",esrApi:\"https://apps.fas.usda.gov/opendatawebv2\",htmlReportLinkEndpoint:\"https://apps.fas.usda.gov/esrqs\"};var ti=class{},N8={authnEndpoint:Vs.authnEndpoint,tokenEndpoint:Vs.tokenEndpoint,apiEndpoint:Vs.apiEndpoint,tempTokenKey:Vs.tempTokenKey,tokenKey:Vs.tokenKey,userKey:Vs.userKey,logoutUrl:Vs.logoutUrl,serverUrl:Vs.serverUrl,esrApi:Vs.esrApi,htmlReportLinkEndpoint:Vs.htmlReportLinkEndpoint};var O8={REMOVE:\"remove\",SHOW:\"show\"};function Bs(t){return typeof t==\"function\"}function XD(t){if(Object.prototype.toStri",
+  "#e=new LC}catch{this.#e=new LC}return e()}else return Yo(()=>i)})}\\u0275internalGetDatabase(){return this.#e}static \\u0275fac=function(i){return new(i||t)(rt(ine))};static \\u0275prov=Ze({token:t,factory:t.\\u0275fac,providedIn:\"root\"})}return t})();var Vs={production:!0,environmentName:\"prod\",apiEndpoint:\"https://apps.fas.usda.gov/esrqs/api\",tokenEndpoint:\"https://apps.fas.usda.gov/esrqs/token\",logoutUrl:\"https://apps.fas.usda.gov/esrqs/\",authnEndpoint:\"https://www.eauth.usda.gov/eauth/b/usda/login?TARGET=-SM-https://apps.fas.usda.gov/esrqs/Login.aspx\",serverUrl:\"https://apps.fas.usda.gov/esrqs/\",tempTokenKey:\"ESRQS_TEMP_TOKEN\",tokenKey:\"ESRQS_OAUTH_TOKEN\",userKey:\"ESRMS_USER\",esrApi:\"https://apps.fas.usda.gov/opendatawebv2\",htmlReportLinkEndpoint:\"https://apps.fas.usda.gov/esrqs\"};var ti=class{},N8={authnEndpoint:Vs.authnEndpoint,tokenEndpoint:Vs.tokenEndpoint,apiEndpoint:Vs.apiEndpoint,tempTokenKey:Vs.tempTokenKey,tokenKey:Vs.tokenKey,userKey:Vs.userKey,logoutUrl:Vs.logoutUrl,serverUrl:Vs.serverUrl,esrApi:Vs.esrApi,htmlReportLinkEndpoint:Vs.htmlReportLinkEndpoint};var O8={REMOVE:\"remove\",SHOW:\"show\"};function Bs(t){return typeof t==\"function\"}function XD(t){if(Object.prototype.toString.call(t)!==\"[object Object]\")return!1;{let n=Object.getPrototypeOf(t);return n===null||n===Object.prototype}}function rne(t){return!!t&&typeof t==\"string\"}function L8(t){return typeof t==\"boolean\"}function one(t){return Object.prototype.toString.call(t)===\"[object Promise]\"}function UC(t){retur",
+  "this.#e=new LC}return e()}else return Yo(()=>i)})}\\u0275internalGetDatabase(){return this.#e}static \\u0275fac=function(i){return new(i||t)(rt(ine))};static \\u0275prov=Ze({token:t,factory:t.\\u0275fac,providedIn:\"root\"})}return t})();var Vs={production:!0,environmentName:\"prod\",apiEndpoint:\"https://apps.fas.usda.gov/esrqs/api\",tokenEndpoint:\"https://apps.fas.usda.gov/esrqs/token\",logoutUrl:\"https://apps.fas.usda.gov/esrqs/\",authnEndpoint:\"https://www.eauth.usda.gov/eauth/b/usda/login?TARGET=-SM-https://apps.fas.usda.gov/esrqs/Login.aspx\",serverUrl:\"https://apps.fas.usda.gov/esrqs/\",tempTokenKey:\"ESRQS_TEMP_TOKEN\",tokenKey:\"ESRQS_OAUTH_TOKEN\",userKey:\"ESRMS_USER\",esrApi:\"https://apps.fas.usda.gov/opendatawebv2\",htmlReportLinkEndpoint:\"https://apps.fas.usda.gov/esrqs\"};var ti=class{},N8={authnEndpoint:Vs.authnEndpoint,tokenEndpoint:Vs.tokenEndpoint,apiEndpoint:Vs.apiEndpoint,tempTokenKey:Vs.tempTokenKey,tokenKey:Vs.tokenKey,userKey:Vs.userKey,logoutUrl:Vs.logoutUrl,serverUrl:Vs.serverUrl,esrApi:Vs.esrApi,htmlReportLinkEndpoint:Vs.htmlReportLinkEndpoint};var O8={REMOVE:\"remove\",SHOW:\"show\"};function Bs(t){return typeof t==\"function\"}function XD(t){if(Object.prototype.toString.call(t)!==\"[object Object]\")return!1;{let n=Object.getPrototypeOf(t);return n===null||n===Object.prototype}}function rne(t){return!!t&&typeof t==\"string\"}function L8(t){return typeof t==\"boolean\"}function one(t){return Object.prototype.toString.call(t)===\"[object Promise]\"}function UC(t){return rne(t)?[t]:t}v",
+  "(e&i)!=0}static{this.\\u0275fac=function(i){return new(i||t)(rt(Mt))}}static{this.\\u0275prov=Ze({token:t,factory:t.\\u0275fac})}}return t})();var yk=(()=>{class t{constructor(e,i,r,o,s){this.appConfig=e,this.localStorage=i,this.tokenService=r,this.authUserService=o,this.authService=s}processTempToken(){return hr(this,null,function*(){return new Promise((e,i)=>hr(this,null,function*(){try{let o=yield this.getTempToken();yield this.deletePermToken();let s=yield this.authService.authenticateUser(o).then(c=>this.authUserService.getAuthUser());e(!0)}catch{if(yield this.permTokenExists())yield this.localStorage.get(this.appConfig.tokenKey).toPromise().then(c=>(this.authService.AuthToken=c,this.authUserService.getAuthUser()));else{var r=this.getFixedToken();let c=yield this.authService.authenticateUser(r).then(u=>this.authUserService.getAuthUser())}e(!0)}}))})}getTempToken(){let e=this.appConfig.tempTokenKey,i=window.location.href;e=e.replace(/[\\[\\]]/g,\"\\\\$&\");let o=new RegExp(\"[?&]\"+e+\"(=([^&#]*)|&|#|$)\").exec(i);return new Promise((s,c)=>{o&&o[2].trim()!==\"\"?s(decodeURIComponent(o[2])):c(\"Temp Token not found in the URL\")})}permTokenExists(){return hr(this,null,function*(){return!!(yield this.localStorage.get(this.appConfig.tokenKey).toPromise())})}deletePermToken(){return new Promise((e,i)=>{e(!0)})}getPermToken(e){return this.tokenService.getAuthToken(\"eAuth_Client\",e,\"client_credentials\")}storePermToken(e){let i=this.appConfig.tokenKey;return this.localStorage.set(i,e).toPromise("
+ ],
+ "ctx_tokenpost": [
+  "duction:!0,environmentName:\"prod\",apiEndpoint:\"https://apps.fas.usda.gov/esrqs/api\",tokenEndpoint:\"https://apps.fas.usda.gov/esrqs/token\",logoutUrl:\"https://apps.fas.usda.gov/esrqs/\",authnEndpoint:\"https://www.eauth.usda.gov/eauth/b/usda/login?TARGET=-SM-https://apps.fas.usda.gov/esrqs/Login.aspx\",serverUrl:\"https://apps.fas.usda.gov/esrqs/\",tempTokenKey:\"ESRQS_TEMP_TOKEN\",tokenKey:\"ESRQS_OAUTH_TOKEN\",userKey:\"ESRMS_USER\",esrApi:\"https://apps.fas.usda.gov/opendatawebv2\",htmlReportLinkEndpoint:\"https://apps.fas.usda.gov/esrqs\"};var ti=class{},N8={authnEndpoint:Vs.authnEndpoint,tokenEndpoint:Vs.tokenEndpoint,apiEndpoint:Vs.apiEndpoint,tempTokenKey:Vs.tempTokenKey,tokenKey:Vs.tokenKey,userKey:Vs.userKey,logoutUrl:Vs.logoutUrl,serverUrl:Vs.serverUrl,esrApi:Vs.esrApi,htmlReportLinkEndpoint:Vs.htmlReportLinkEndpoint};var O8={REMOVE:\"remove\",SHOW:\"show\"};function Bs(t){return typeof t==\"function\"}function XD(t){if(Object.prototype.toString.call(t)!==\"[object Object]\")return!1;{let n=Object.getPrototypeOf(t);return n===null||n===Object.prototype}}function rne(t){return!!t&&typeof t==\"string\"}function L8(t){return typeof t==\"boolean\"}function one(t){return Object.prototype.toString.call(t)=",
+  "ontent-%COMP%]{vertical-align:top}.verticalBottom[_ngcontent-%COMP%]{vertical-align:bottom}.button-wrapper[_ngcontent-%COMP%]{display:flex;gap:5px}.loading[_ngcontent-%COMP%]{display:flex;flex-direction:column;align-items:center;gap:10px}.loading[_ngcontent-%COMP%]   .help-text[_ngcontent-%COMP%]{font-weight:700;color:#888;letter-spacing:1px}p-progressSpinner[_ngcontent-%COMP%]{position:absolute}\"]})}}return t})();var Qh=(()=>{class t{constructor(e,i){this.http=e,this.appConfig=i}getAuthToken(e,i,r){let o=`client_id=${e}&client_secret=${i}&grant_type=${r}`;return this.http.post(this.appConfig.tokenEndpoint,o).toPromise()}static{this.\\u0275fac=function(i){return new(i||t)(rt(kr),rt(ti))}}static{this.\\u0275prov=Ze({token:t,factory:t.\\u0275fac})}}return t})();var zu=(()=>{class t{constructor(e,i,r){this.appConfig=e,this.localStorage=i,this.authTokenService=r,this.userLoggedIn$=new $n(!0),this.isAuthorized().subscribe(o=>this.userLoggedIn$.next(o))}isAuthorized(){return this.AuthToken&&this.AuthToken.access_token!==null?this.hasTokenExpired(this.AuthToken)?_t(!1):_t(!0):this.localStorage.get(this.appConfig.tokenKey,{type:\"object\",properties:{access_token:{type:\"string\"},expires_in:{typ"
+ ],
+ "https://apps.fas.usda.gov/export-sales/h801.htm": {
+  "status": 404,
+  "ctype": null,
+  "len": 0,
+  "head": ""
+ },
+ "https://apps.fas.usda.gov/export-sales/h901.htm": {
+  "status": 404,
+  "ctype": null,
+  "len": 0,
+  "head": ""
+ },
+ "https://apps.fas.usda.gov/export-sales/esrd1.html": {
+  "status": 404,
+  "ctype": null,
+  "len": 0,
+  "head": ""
+ },
+ "https://apps.fas.usda.gov/export-sales/highlite.htm": {
+  "status": 404,
+  "ctype": null,
+  "len": 0,
+  "head": ""
+ },
+ "https://apps.fas.usda.gov/export-sales/cmmtys.htm": {
+  "status": 404,
+  "ctype": null,
+  "len": 0,
+  "head": ""
+ },
+ "https://apps.fas.usda.gov/opendatawebv2/api/esr/exports/commodityCode/901/allCountries/marketYear/2027": {
+  "status": 404,
+  "ctype": null,
+  "len": 0,
+  "head": ""
+ },
+ "https://apps.fas.usda.gov/opendatawebv2/api/esr/commodities": {
+  "status": 404,
+  "ctype": null,
+  "len": 0,
+  "head": ""
+ },
+ "https://apps.fas.usda.gov/opendatawebv2/home": {
+  "status": 404,
+  "ctype": null,
+  "len": 0,
+  "head": ""
+ },
+ "https://apps.fas.usda.gov/EXPORT-SALES/year2026/CAM%2011-26-26.pdf": {
+  "status": 404,
+  "ctype": null,
+  "len": 0,
+  "head": ""
+ },
+ "https://apps.fas.usda.gov/export-sales/year2026/": {
+  "status": 404,
+  "ctype": null,
+  "len": 0,
+  "head": ""
+ }
+}
