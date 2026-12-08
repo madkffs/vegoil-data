@@ -1,0 +1,313 @@
+{
+ "token": "ok",
+ "ctx_format": [
+  "Flag=!0,this.IsPublished=!0,this.IsFormatSelected=!0,this.latestPublishedWeekEndingDate=new Date,this.minStartdate=new Date,this.yearRange=`1999:${new Date().getFullYear()}`,this.disableStartDate=!1,this.disableEndDate=!1,this.TrendWeeklyExportsReport=!1,this.ESRWeeklyExportsReport=!1,this.format=[{formatName:\"Select Report Format\",formatValue:\"0\"},{formatName:\"Commodity/Country/Date\",formatValue:\"Commodity/Country/WeekEndingDate/ReportingMarketingYearName\"},{formatName:\"Commodity/Date/Country\",formatValue:\"Commodity/WeekEndingDate/ReportingMarketingYearName/Country\"},{formatName:\"Country/Comm",
+  ",this.latestPublishedWeekEndingDate=new Date,this.minStartdate=new Date,this.yearRange=`1999:${new Date().getFullYear()}`,this.disableStartDate=!1,this.disableEndDate=!1,this.TrendWeeklyExportsReport=!1,this.ESRWeeklyExportsReport=!1,this.format=[{formatName:\"Select Report Format\",formatValue:\"0\"},{formatName:\"Commodity/Country/Date\",formatValue:\"Commodity/Country/WeekEndingDate/ReportingMarketingYearName\"},{formatName:\"Commodity/Date/Country\",formatValue:\"Commodity/WeekEndingDate/ReportingMarketingYearName/Country\"},{formatName:\"Country/Commodity/Date\",formatValue:\"Country/Commodity/WeekEndin",
+  "lYear()}`,this.disableStartDate=!1,this.disableEndDate=!1,this.TrendWeeklyExportsReport=!1,this.ESRWeeklyExportsReport=!1,this.format=[{formatName:\"Select Report Format\",formatValue:\"0\"},{formatName:\"Commodity/Country/Date\",formatValue:\"Commodity/Country/WeekEndingDate/ReportingMarketingYearName\"},{formatName:\"Commodity/Date/Country\",formatValue:\"Commodity/WeekEndingDate/ReportingMarketingYearName/Country\"},{formatName:\"Country/Commodity/Date\",formatValue:\"Country/Commodity/WeekEndingDate/ReportingMarketingYearName\"},{formatName:\"Country/Date/Commodity\",formatValue:\"Country/WeekEndingDate/Repo",
+  "Report=!1,this.format=[{formatName:\"Select Report Format\",formatValue:\"0\"},{formatName:\"Commodity/Country/Date\",formatValue:\"Commodity/Country/WeekEndingDate/ReportingMarketingYearName\"},{formatName:\"Commodity/Date/Country\",formatValue:\"Commodity/WeekEndingDate/ReportingMarketingYearName/Country\"},{formatName:\"Country/Commodity/Date\",formatValue:\"Country/Commodity/WeekEndingDate/ReportingMarketingYearName\"},{formatName:\"Country/Date/Commodity\",formatValue:\"Country/WeekEndingDate/ReportingMarketingYearName/Commodity\"},{formatName:\"Date/Commodity/Country\",formatValue:\"WeekEndingDate/ReportingMar",
+  "formatValue:\"Commodity/Country/WeekEndingDate/ReportingMarketingYearName\"},{formatName:\"Commodity/Date/Country\",formatValue:\"Commodity/WeekEndingDate/ReportingMarketingYearName/Country\"},{formatName:\"Country/Commodity/Date\",formatValue:\"Country/Commodity/WeekEndingDate/ReportingMarketingYearName\"},{formatName:\"Country/Date/Commodity\",formatValue:\"Country/WeekEndingDate/ReportingMarketingYearName/Commodity\"},{formatName:\"Date/Commodity/Country\",formatValue:\"WeekEndingDate/ReportingMarketingYearName/Commodity/Country\"},{formatName:\"Date/Country/Commodity\",formatValue:\"WeekEndingDate/ReportingMar",
+  "formatValue:\"Commodity/WeekEndingDate/ReportingMarketingYearName/Country\"},{formatName:\"Country/Commodity/Date\",formatValue:\"Country/Commodity/WeekEndingDate/ReportingMarketingYearName\"},{formatName:\"Country/Date/Commodity\",formatValue:\"Country/WeekEndingDate/ReportingMarketingYearName/Commodity\"},{formatName:\"Date/Commodity/Country\",formatValue:\"WeekEndingDate/ReportingMarketingYearName/Commodity/Country\"},{formatName:\"Date/Country/Commodity\",formatValue:\"WeekEndingDate/ReportingMarketingYearName/Country/Commodity\"}]}ngOnInit(){this.commoditiesTarget=[],this.LoadLookUps(),this.lookupService.g"
+ ],
+ "/lookups/ActiveCountries?WeekEndingDate=11/26/2026": {
+  "status": 200,
+  "head": "[\r\n  {\r\n    \"id\": 1,\r\n    \"countryCode\": 1010,\r\n    \"countryName\": \"GREENLD \",\r\n    \"countryLongName\": \"GREENLAND                      \",\r\n    \"effectiveStartDate\": \"1986-04-03T00:00:00\",\r\n    \"effectiveEndDate\": \"2030-01-03T00:00:00\",\r\n    \"regionId\": 11,\r\n    \"countryCodeName\": \"GREENLAND                       (1010)\",\r\n    \"createdBy\": -1,\r\n    \"createdDatetime\": \"2025-10-29T11:18:52.617\",\r\n    \"lastUpdatedBy\": -1,\r\n    \"lastUpdatedDatetime\": \"2025-10-29T11:18:52.617\",\r\n    \"isActive\": true,\r\n    \"trackingState\": 0,\r\n    \"modifiedProperties\": null\r\n  },\r\n  {\r\n    \"id\": 2,\r\n    \"countryCode\": 1220,\r\n    \"countryName\": \"CANADA  \",\r\n    \"countryLongName\": \"CANADA                         \",\r\n    \"effectiveStartDate\": \"1986-04-03T00:00:00\",\r\n    \"effectiveEndDate\": \"2030-01-03T00:00:00\",\r\n    \"regionId\": 11,\r\n    \"countryCodeName\": \"CANADA                          (1220)\",\r\n    \"createdBy\": -1,\r\n    \"createdDatetime\": \"2025-10-29T11:18:52.617\",\r\n    \"lastUpdatedBy\": -1,\r\n    \"lastUpdatedDatetime\": \"2025-10-29T11:18:52.617\",\r\n    \"isActive\": true,\r\n    \"trackingState\": 0,\r\n    \"modifiedProperties\": null\r\n  },\r\n  {\r\n    \"id\": 3,\r\n    \"countryCode\": 1610,\r\n    \"countryName\": \"MIGUEL  \",\r\n    \"countryLongName\": \"ST. PIERRE AND MIQUELON        \",\r\n    \"effectiveStartDate\": \"1986-04-03T00:00:00\",\r\n    \"effectiveEndDate\": \"2030-01-03T00:00:00\",\r\n    \"regionId\": 11,\r\n    \"countryCodeName\": \"ST. PIERRE AND MIQUELON         (1610)\",\r\n    \"createdBy\": -1,\r\n    \"createdDatetime\": \"2025-10-"
+ },
+ "/reports/GetLatestPublishedWeekEndingDate": {
+  "status": 200,
+  "head": "\"2026-11-26T00:00:00\""
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=&format=Grand Total": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=&format=Grand Total": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=&format=Known": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=&format=Known": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=&format=1": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=&format=1": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=&format=csv": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=&format=csv": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=0&format=Grand Total": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=0&format=Grand Total": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=0&format=Known": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=0&format=Known": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=0&format=1": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=0&format=1": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=0&format=csv": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=0&format=csv": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=ALL&format=Grand Total": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=ALL&format=Grand Total": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=ALL&format=Known": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=ALL&format=Known": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=ALL&format=1": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=ALL&format=1": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=ALL&format=csv": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=ALL&format=csv": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=-1&format=Grand Total": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=-1&format=Grand Total": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=-1&format=Known": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=-1&format=Known": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=-1&format=1": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=-1&format=1": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=11/05/2026&weekEndDate=11/26/2026&commodityId=15&destinationCode=-1&format=csv": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "https://apps.fas.usda.gov/esrqs/api/reports/GetCsvFile?weekStartDate=2026-11-05&weekEndDate=2026-11-26&commodityId=15&destinationCode=-1&format=csv": {
+  "status": 500,
+  "ctype": "application/json; charset=utf-8",
+  "head": "{\r\n  \"message\": \"An error has occurred.\"\r\n}"
+ },
+ "fgis": {
+  "rows": 25085,
+  "soy_rows": 13817,
+  "thursday_sample": [
+   "20260101",
+   "20260101",
+   "20260101",
+   "20260101",
+   "20260108"
+  ],
+  "grains": {
+   "SOYBEANS": 13817,
+   "CORN": 7565,
+   "WHEAT": 3129,
+   "SORGHUM": 389,
+   "CANOLA": 136,
+   "BARLEY": 21,
+   "FLAXSEED": 18,
+   "OATS": 6,
+   "SUNFLOWER": 3,
+   "MIXED": 1
+  },
+  "soy_by_week_t": {
+   "20261015": 2073149.0,
+   "20261022": 2502139.0,
+   "20261029": 2513418.0,
+   "20261105": 1915858.0,
+   "20261112": 1737313.0,
+   "20261119": 1635720.0,
+   "20261126": 1273020.0,
+   "20261203": 1420256.0
+  },
+  "cols": [
+   "Thursday",
+   "Serial No.",
+   "Type Shipm",
+   "Type Serv",
+   "Cert Date",
+   "Type Carrier",
+   "Carrier Name",
+   "Grade",
+   "Grain",
+   "Class",
+   "SubClass",
+   "Spec Gr 1",
+   "Spec Gr 2",
+   "Pounds",
+   "Destination",
+   "Subl/Carrs",
+   "Field Office",
+   "Port",
+   "AMS Reg",
+   "FGIS Reg",
+   "City",
+   "State",
+   "MKT YR",
+   "DKG HIGH",
+   "DKG LOW"
+  ],
+  "sample": [
+   {
+    "Thursday": "20260101",
+    "Serial No.": "682527",
+    "Type Shipm": "BU",
+    "Type Serv": "IW",
+    "Cert Date": "20260101",
+    "Type Carrier": "6",
+    "Carrier Name": "262109653-A",
+    "Grade": "1",
+    "Grain": "SOYBEANS",
+    "Class": "YSB",
+    "SubClass": NaN,
+    "Spec Gr 1": NaN,
+    "Spec Gr 2": NaN,
+    "Pounds": "1080000",
+    "Destination": "INDONESIA",
+    "Subl/Carrs": "20",
+    "Field Office": "DIOO",
+    "Port": "INTERIOR",
+    "AMS Reg": "INTERIOR",
+    "FGIS Reg": "INTERIOR",
+    "City": NaN,
+    "State": "IL"
+   },
+   {
+    "Thursday": "20260101",
+    "Serial No.": "682528",
+    "Type Shipm": "BU",
+    "Type Serv": "IW",
+    "Cert Date": "20260101",
+    "Type Carrier": "6",
+    "Carrier Name": "262109653-B",
+    "Grade": "1",
+    "Grain": "SOYBEANS",
+    "Class": "YSB",
+    "SubClass": NaN,
+    "Spec Gr 1": NaN,
+    "Spec Gr 2": NaN,
+    "Pounds": "1026000",
+    "Destination": "INDONESIA",
+    "Subl/Carrs": "19",
+    "Field Office": "DIOO",
+    "Port": "INTERIOR",
+    "AMS Reg": "INTERIOR",
+    "FGIS Reg": "INTERIOR",
+    "City": NaN,
+    "State": "IL"
+   },
+   {
+    "Thursday": "20260101",
+    "Serial No.": "682529",
+    "Type Shipm": "BU",
+    "Type Serv": "IW",
+    "Cert Date": "20260101",
+    "Type Carrier": "6",
+    "Carrier Name": "262899869-A",
+    "Grade": "1",
+    "Grain": "SOYBEANS",
+    "Class": "YSB",
+    "SubClass": NaN,
+    "Spec Gr 1": NaN,
+    "Spec Gr 2": NaN,
+    "Pounds": "594000",
+    "Destination": "INDONESIA",
+    "Subl/Carrs": "11",
+    "Field Office": "DIOO",
+    "Port": "INTERIOR",
+    "AMS Reg": "INTERIOR",
+    "FGIS Reg": "INTERIOR",
+    "City": NaN,
+    "State": "IL"
+   }
+  ]
+ }
+}
