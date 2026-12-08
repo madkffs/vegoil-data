@@ -2109,6 +2109,12 @@ def probe_esr_alt():
             out[u] = {"error": str(ex)[:300]}
     with open(os.path.join(d, "esr_alt.json"), "w") as fh: json.dump(out, fh, indent=1)
 
+def probe_esr_token():
+    d = os.path.join(DATA, "probe_usda"); os.makedirs(d, exist_ok=True)
+    t = requests.get("https://apps.fas.usda.gov/esrqs/main-WLKZ33AV.js", headers=UA, timeout=60).text
+    out = {"ctx": [t[max(0, i.start() - 1200): i.start() + 400] for i in re.finditer(r"\.getAuthToken\(", t)][:6]}
+    with open(os.path.join(d, "esr_token.json"), "w") as fh: json.dump(out, fh, indent=1)
+
 def main(mode):
     if mode == "bernama_debug":
         d = os.path.join(DATA, "probe"); os.makedirs(d, exist_ok=True)
@@ -2133,6 +2139,8 @@ def main(mode):
         probe_esrqs_csv(); return
     if mode == "probe_esr_alt":
         probe_esr_alt(); return
+    if mode == "probe_esr_token":
+        probe_esr_token(); return
     if mode == "tanker":
         for name, fn in (("tc14_weekly", lambda: tc14_weekly(backfill=True)), ("optima_clean_daily", lambda: optima_clean_daily(backfill=True)), ("bunker_g20_history", bunker_g20_history), ("mabux_global", lambda: mabux_global(backfill=True))):
             try:
