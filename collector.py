@@ -2041,6 +2041,23 @@ def probe_esrqs_js():
                       "ctx": [tc[max(0, i.start() - 200): i.start() + 300] for i in re.finditer(r'apiUrl|baseUrl|/api/|http\.get|http\.post', tc)][:40]}
     with open(os.path.join(d, "esrqs_js.json"), "w") as fh: json.dump(out, fh, indent=1)
 
+def probe_esrqs_api():
+    d = os.path.join(DATA, "probe_usda"); os.makedirs(d, exist_ok=True)
+    B = "https://apps.fas.usda.gov/esrqs/api"
+    out = {}
+    t = requests.get("https://apps.fas.usda.gov/esrqs/main-WLKZ33AV.js", headers=UA, timeout=60).text
+    out["ctx"] = {k: [t[max(0, i.start() - 500): i.start() + 500] for i in re.finditer(re.escape(k), t)][:3]
+                  for k in ("GetCsvFile", "WeeklyHistorialReportData", "GetTrendCsvFile", "GetExportsByMarketingYear", "ESRQueryStartDate", "Comparison5YearReport")}
+    for path in ("/lookups/Commodities", "/lookups/GetWeekEndingDates", "/reports/GetLatestPublishedWeekEndingDate", "/lookups/ESRQueryStartDate",
+                 "/reports/WeeklyHistorialReportData?WeekEndingDate=2026-11-26", "/reports/WeeklyHistorialReportData?WeekEndingDate=11/26/2026",
+                 "/reports/WeeklyHighlightsData?WeekEndingDate=2026-11-26"):
+        try:
+            r = requests.get(B + path, headers=dict(UA, Accept="application/json"), timeout=90)
+            out[path] = {"status": r.status_code, "ctype": r.headers.get("content-type"), "len": len(r.text), "head": r.text[:4000]}
+        except Exception as ex:
+            out[path] = {"error": str(ex)[:300]}
+    with open(os.path.join(d, "esrqs_api.json"), "w") as fh: json.dump(out, fh, indent=1)
+
 def main(mode):
     if mode == "bernama_debug":
         d = os.path.join(DATA, "probe"); os.makedirs(d, exist_ok=True)
@@ -2059,6 +2076,8 @@ def main(mode):
         probe_usda_exports(); return
     if mode == "probe_esrqs":
         probe_esrqs_js(); return
+    if mode == "probe_esrqs_api":
+        probe_esrqs_api(); return
     if mode == "tanker":
         for name, fn in (("tc14_weekly", lambda: tc14_weekly(backfill=True)), ("optima_clean_daily", lambda: optima_clean_daily(backfill=True)), ("bunker_g20_history", bunker_g20_history), ("mabux_global", lambda: mabux_global(backfill=True))):
             try:
