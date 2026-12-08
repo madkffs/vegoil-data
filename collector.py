@@ -2155,6 +2155,67 @@ def probe_esr_csv2():
                    "sample": sb.head(3).iloc[:, :22].astype(str).to_dict("records")}
     with open(os.path.join(d, "esr_csv2.json"), "w") as fh: json.dump(out, fh, indent=1, default=str)
 
+def usda_exports():
+    """US soybean export inspections (FGIS certificate data, weekly by destination and port region) and
+    export sales for soybeans and soybean meal (FAS ESRQS public query, weekly by destination)."""
+    import io
+    import pandas as pd
+    d = os.path.join(DATA, "usda"); os.makedirs(d, exist_ok=True)
+    log = {"run": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
+    # --- inspections ---
+    ip = os.path.join(d, "inspections_soy.csv")
+    old = pd.read_csv(ip, dtype={"week": str}) if os.path.exists(ip) else pd.DataFrame(columns=["week", "destination", "region", "tonnes"])
+    this_year = dt.date.today().year
+    years = [this_year] + ([this_year - 1] if not (old["week"].astype(str).str[:4] == str(this_year - 1)).any() else [])
+    if dt.date.today().month == 1: years.append(this_year - 1)
+    parts = [old[~old["week"].astype(str).str[:4].isin([str(y) for y in years])]]
+    for y in sorted(set(years)):
+        try:
+            r = requests.get(f"https://fgisonline.ams.usda.gov/ExportGrainReport/CY{y}.csv", headers=UA, timeout=240); r.raise_for_status()
+            df = pd.read_csv(io.StringIO(r.text), low_memory=False, dtype=str); df.columns = [c.strip() for c in df.columns]
+            sb = df[df["Grain"].str.strip().str.upper() == "SOYBEANS"].copy()
+            sb["tonnes"] = pd.to_numeric(sb["Pounds"], errors="coerce") / 2204.6226
+            sb["week"] = pd.to_datetime(sb["Thursday"].str.strip(), format="%Y%m%d").dt.strftime("%Y-%m-%d")
+            sb["destination"] = sb["Destination"].fillna("UNKNOWN").str.strip().str.title()
+            sb["region"] = sb["AMS Reg"].fillna("").str.strip().str.title()
+            parts.append(sb.groupby(["week", "destination", "region"], as_index=False)["tonnes"].sum().round(1))
+            log[f"fgis_{y}"] = int(len(sb))
+        except Exception as ex:
+            log[f"fgis_{y}"] = "failed: " + str(ex)[:200]
+    pd.concat(parts, ignore_index=True).sort_values(["week", "destination", "region"]).to_csv(ip, index=False)
+    # --- export sales ---
+    B = "https://apps.fas.usda.gov/esrqs/api"
+    try:
+        S = esrqs_session()
+        cs = S.get(B + "/lookups/ActiveCountries?WeekEndingDate=" + dt.date.today().strftime("%m/%d/%Y"), timeout=90).json()
+        codes = ",".join(str(c["countryCode"]) for c in cs)
+        latest = S.get(B + "/reports/GetLatestPublishedWeekEndingDate", timeout=60).json()[:10]
+        log["esr_latest"] = latest
+        end = dt.date.fromisoformat(latest); start = end - dt.timedelta(days=7 * 62)
+        fmts = ["Commodity/WeekEndingDate/ReportingMarketingYearName/Country", "Commodity/Country/WeekEndingDate/ReportingMarketingYearName"]
+        for cid, code, name in ((14, 801, "soybeans"), (15, 901, "soymeal")):
+            got = None
+            for cparam in (str(cid), str(code)):
+                for fmt in fmts:
+                    for ds in (start.strftime("%m/%d/%Y"), start.isoformat()):
+                        de = end.strftime("%m/%d/%Y") if "/" in ds else end.isoformat()
+                        u = f"{B}/reports/GetCsvFile?weekStartDate={ds}&weekEndDate={de}&commodityId={cparam}&destinationCode={codes}&format={fmt}"
+                        try:
+                            r = S.get(u, timeout=300)
+                            log[f"{name}|{cparam}|{fmt[:20]}|{ds}"] = [r.status_code, r.text[:300]]
+                            if r.status_code == 200 and len(r.text) > 500:
+                                got = r.text; break
+                        except Exception as ex:
+                            log[f"{name}|{cparam}|{fmt[:20]}|{ds}"] = str(ex)[:200]
+                    if got: break
+                if got: break
+            if got:
+                with open(os.path.join(d, f"esr_{name}.csv"), "w") as fh: fh.write(got)
+    except Exception as ex:
+        log["esr"] = "failed: " + str(ex)[:300]
+    with open(os.path.join(d, "usda_exports_log.json"), "w") as fh: json.dump(log, fh, indent=1)
+    return log
+
 def main(mode):
     if mode == "bernama_debug":
         d = os.path.join(DATA, "probe"); os.makedirs(d, exist_ok=True)
@@ -2183,6 +2244,8 @@ def main(mode):
         probe_esr_token(); return
     if mode == "probe_esr_csv2":
         probe_esr_csv2(); return
+    if mode == "usda_exports":
+        print(usda_exports()); return
     if mode == "tanker":
         for name, fn in (("tc14_weekly", lambda: tc14_weekly(backfill=True)), ("optima_clean_daily", lambda: optima_clean_daily(backfill=True)), ("bunker_g20_history", bunker_g20_history), ("mabux_global", lambda: mabux_global(backfill=True))):
             try:
