@@ -807,10 +807,11 @@ print("correlations", [(s_["pair"], s_.get("corr_returns_6m"), s_.get("corr30_no
 D5_BN = 0.28
 RFS = {  # year: {scenario: (advanced incl. reallocation, cellulosic)}, billion RINs
     2025: {"final": (7.33 - 0.17, 1.21)},  # Set 1 advanced 7.33, cellulosic waived 1.38 -> 1.21 (advanced cut by the same)
-    2026: {"current": (11.10, 1.36), "fifty": (11.22, 1.36), "all2027": (11.10, 1.36)},
-    2027: {"current": (11.32, 1.43), "fifty": (11.45, 1.43), "all2027": (11.57, 1.43)},
+    # "none" also strips the Set 2 rule's 70% reallocation of 2023-25 SREs (advanced 10.82 / 10.98bn before reallocation)
+    2026: {"none": (10.82, 1.36), "current": (11.10, 1.36), "fifty": (11.22, 1.36), "all2027": (11.10, 1.36)},
+    2027: {"none": (10.98, 1.43), "current": (11.32, 1.43), "fifty": (11.45, 1.43), "all2027": (11.57, 1.43)},
 }
-SCN = {"final": "Final rule", "current": "Current rule (no extra reallocation)", "fifty": "Proposal: 50/50 to 2026 and 2027", "all2027": "Proposal: all to 2027"}
+SCN = {"final": "Final rule", "none": "No reallocation at all", "current": "Current rule (no extra reallocation)", "fifty": "Proposal: 50/50 to 2026 and 2027", "all2027": "Proposal: all to 2027"}
 emts_p = os.path.join(D, "rins", "emts_generation.csv")
 if os.path.exists(emts_p):
     em = pd.read_csv(emts_p)
@@ -846,7 +847,8 @@ if os.path.exists(emts_p):
                         "import_share_pct": None if pd.isna(v) or not v else round(float(imon[fm_] / v * 100), 1),
                         "req_current_mn": round(nd.get("current", nd.get("final", float("nan"))) * 1000 / 12, 1) if nd else None,
                         "req_fifty_mn": round(nd.get("fifty", nd.get("final", float("nan"))) * 1000 / 12, 1) if nd else None,
-                        "req_all2027_mn": round(nd.get("all2027", nd.get("final", float("nan"))) * 1000 / 12, 1) if nd else None})
+                        "req_all2027_mn": round(nd.get("all2027", nd.get("final", float("nan"))) * 1000 / 12, 1) if nd else None,
+                        "req_none_mn": round(nd.get("none", nd.get("final", float("nan"))) * 1000 / 12, 1) if nd else None})
     last_m = mon.dropna().index.max()
     pace3 = float(mon.dropna().iloc[-3:].mean())  # million RINs a month, last 3 reported months
     for y in sorted(RFS):
