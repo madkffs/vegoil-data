@@ -1,0 +1,14 @@
+{
+ "run": "2026-12-08T13:44Z",
+ "fgis_2025": 14492,
+ "fgis_2026": 13817,
+ "esr_latest": "2026-11-26",
+ "soybeans|14|Commodity/WeekEnding|09/18/2025": [
+  200,
+  "Commodity,WeekEndingDate(WeekNumber),ReportingMarketingYearName,CountryName(CountryCode),WeekendingDate,WeekNumber,CommodityCode,CountryName,CountryCode2,GrossNewSales,NetSales,WeeklyExports,OutstandingSales,AccumulatedExports,TotalCommitment,NextMYNetSales,NextMYOutstandingSales,TotalGrossNewSales,"
+ ],
+ "soymeal|15|Commodity/WeekEnding|09/18/2025": [
+  200,
+  "Commodity,WeekEndingDate(WeekNumber),ReportingMarketingYearName,CountryName(CountryCode),WeekendingDate,WeekNumber,CommodityCode,CountryName,CountryCode2,GrossNewSales,NetSales,WeeklyExports,OutstandingSales,AccumulatedExports,TotalCommitment,NextMYNetSales,NextMYOutstandingSales,TotalGrossNewSales,"
+ ]
+}
