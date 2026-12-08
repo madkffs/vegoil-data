@@ -2058,6 +2058,39 @@ def probe_esrqs_api():
             out[path] = {"error": str(ex)[:300]}
     with open(os.path.join(d, "esrqs_api.json"), "w") as fh: json.dump(out, fh, indent=1)
 
+def probe_esrqs_csv():
+    d = os.path.join(DATA, "probe_usda"); os.makedirs(d, exist_ok=True)
+    B = "https://apps.fas.usda.gov/esrqs/api"
+    out = {}
+    t = requests.get("https://apps.fas.usda.gov/esrqs/main-WLKZ33AV.js", headers=UA, timeout=60).text
+    out["ctx_token"] = [t[max(0, i.start() - 700): i.start() + 700] for i in re.finditer(r"tokenEndpoint", t)][:4]
+    out["ctx_csv_caller"] = [t[max(0, i.start() - 900): i.start() + 300] for i in re.finditer(r"getCsvFile\$\(", t)][:4]
+    out["ctx_anon"] = [t[max(0, i.start() - 400): i.start() + 400] for i in re.finditer(r"grant_type|anonymous|guest|public", t)][:8]
+    com = requests.get(B + "/lookups/Commodities", headers=UA, timeout=60).json()
+    out["commodities"] = [{k: c.get(k) for k in ("id", "commodityCode", "commodityName", "marketingYearTypeId", "myStartDate")} for c in com if c.get("commodityCode") in (801, 901, 902)]
+    S = requests.Session(); S.headers.update(UA)
+    tok = None
+    for body in ({"grant_type": "client_credentials"}, {"grant_type": "password", "username": "public", "password": "public"}, {"grant_type": "anonymous"}):
+        try:
+            r = S.post("https://apps.fas.usda.gov/esrqs/token", data=body, timeout=60)
+            out["token_" + body["grant_type"]] = {"status": r.status_code, "head": r.text[:500]}
+            if r.status_code == 200 and "access_token" in r.text: tok = r.json()["access_token"]
+        except Exception as ex:
+            out["token_" + body["grant_type"]] = str(ex)[:300]
+    ids = [c["id"] for c in out["commodities"]]
+    for cid in ids[:1]:
+        for ws, we in (("2026-11-01", "2026-11-26"), ("11/01/2026", "11/26/2026")):
+            for fmt in ("csv", "CSV", "1"):
+                u = f"{B}/reports/GetCsvFile?weekStartDate={ws}&weekEndDate={we}&commodityId={cid}&destinationCode=0&format={fmt}"
+                for h in ({}, {"Authorization": "Bearer " + tok} if tok else None):
+                    if h is None: continue
+                    try:
+                        r = S.get(u, headers=h, timeout=90)
+                        out[u + (" +tok" if h else "")] = {"status": r.status_code, "ctype": r.headers.get("content-type"), "head": r.text[:1500]}
+                    except Exception as ex:
+                        out[u] = str(ex)[:300]
+    with open(os.path.join(d, "esrqs_csv.json"), "w") as fh: json.dump(out, fh, indent=1)
+
 def main(mode):
     if mode == "bernama_debug":
         d = os.path.join(DATA, "probe"); os.makedirs(d, exist_ok=True)
@@ -2078,6 +2111,8 @@ def main(mode):
         probe_esrqs_js(); return
     if mode == "probe_esrqs_api":
         probe_esrqs_api(); return
+    if mode == "probe_esrqs_csv":
+        probe_esrqs_csv(); return
     if mode == "tanker":
         for name, fn in (("tc14_weekly", lambda: tc14_weekly(backfill=True)), ("optima_clean_daily", lambda: optima_clean_daily(backfill=True)), ("bunker_g20_history", bunker_g20_history), ("mabux_global", lambda: mabux_global(backfill=True))):
             try:
