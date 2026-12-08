@@ -2146,6 +2146,7 @@ def probe_esr_csv2():
                     out[u] = str(ex)[:200]
     r = requests.get("https://fgisonline.ams.usda.gov/ExportGrainReport/CY2026.csv", headers=UA, timeout=180)
     import io
+    import pandas as pd
     df = pd.read_csv(io.StringIO(r.text), low_memory=False)
     df.columns = [c.strip() for c in df.columns]
     sb = df[df["Grain"].astype(str).str.strip().str.upper() == "SOYBEANS"]
