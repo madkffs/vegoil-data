@@ -869,6 +869,81 @@ if os.path.exists(emts_p):
     print("d4", last_m, round(pace3, 1), [(r_["id"], r_.get("surplus_bn")) for r_ in rows_d4 if r_["kind"] == "year"])
 
 
+# ---------- US soybean and soybean meal exports: inspections (FGIS) and export sales (FAS), vs a year ago ----------
+# Weekly rows for the last 26 weeks with the same week a year earlier (52 weeks back); destination rows of marketing-year
+# commitments (shipped + sold, not yet shipped) at the latest week vs the same week a year earlier.
+def _us_exports():
+    U = os.path.join(D, "usda")
+    out = []
+    def esr(name, my_start_month):
+        f = os.path.join(U, f"esr_{name}.csv")
+        if not os.path.exists(f): return None
+        e = pd.read_csv(f, thousands=",")
+        e["wk"] = pd.to_datetime(e["WeekendingDate"])
+        e["my0"] = e["ReportingMarketingYearName"].str.extract(r"(\d{4})/")[0].astype(int)
+        e["cur"] = e["wk"].dt.year - (e["wk"].dt.month < my_start_month).astype(int)
+        e["country"] = e["CountryName"].astype(str).str.strip().str.title()
+        return e[e["my0"] == e["cur"]]
+    ins_f = os.path.join(U, "inspections_soy.csv")
+    ins = pd.read_csv(ins_f) if os.path.exists(ins_f) else None
+    for prod, name, msm in (("Soybeans", "soybeans", 9), ("Soybean meal", "soymeal", 10)):
+        e = esr(name, msm)
+        if e is None: continue
+        g = e.groupby("wk")[["NetSales", "WeeklyExports", "AccumulatedExports", "OutstandingSales", "TotalCommitment"]].sum()
+        if prod == "Soybeans" and ins is not None:
+            iw = ins.groupby("week")["tonnes"].sum(); iw.index = pd.to_datetime(iw.index)
+            weeks = sorted(set(iw.index) | set(g.index))
+        else:
+            iw = None; weeks = sorted(g.index)
+        last = max(weeks); weeks = [w for w in weeks if w > last - pd.Timedelta(days=7 * 26)]
+        def my_start(w):
+            y = w.year - (1 if w.month < msm else 0); return pd.Timestamp(y, msm, 1)
+        for w in weeks:
+            ya = w - pd.Timedelta(days=364)
+            r = {"id": f"w-{name}-{w:%Y-%m-%d}", "kind": "week", "product": prod, "week": f"{w:%Y-%m-%d}", "week_ya": f"{ya:%Y-%m-%d}"}
+            if iw is not None:
+                r["ship_t"] = None if w not in iw.index else round(float(iw[w]))
+                r["ship_ya_t"] = None if ya not in iw.index else round(float(iw[ya]))
+                r["ship_mytd_t"] = round(float(iw[(iw.index >= my_start(w)) & (iw.index <= w)].sum())) if w in iw.index else None
+                r["ship_mytd_ya_t"] = round(float(iw[(iw.index >= my_start(ya)) & (iw.index <= ya)].sum())) if ya in iw.index else None
+                r["ship_source"] = "Inspections (USDA AMS/FGIS)"
+            else:
+                r["ship_t"] = None if w not in g.index else round(float(g.loc[w, "WeeklyExports"]))
+                r["ship_ya_t"] = None if ya not in g.index else round(float(g.loc[ya, "WeeklyExports"]))
+                r["ship_mytd_t"] = None if w not in g.index else round(float(g.loc[w, "AccumulatedExports"]))
+                r["ship_mytd_ya_t"] = None if ya not in g.index else round(float(g.loc[ya, "AccumulatedExports"]))
+                r["ship_source"] = "Export sales: exports (USDA FAS)"
+            for k, c in (("net", "NetSales"), ("commit", "TotalCommitment"), ("esr_exports", "WeeklyExports"), ("outstanding", "OutstandingSales")):
+                r[k + "_t"] = None if w not in g.index else round(float(g.loc[w, c]))
+                r[k + "_ya_t"] = None if ya not in g.index else round(float(g.loc[ya, c]))
+            out.append(r)
+        lw = g.index.max(); lya = lw - pd.Timedelta(days=364)
+        cur = e[e["wk"] == lw].groupby("country")[["TotalCommitment", "AccumulatedExports", "OutstandingSales", "NetSales"]].sum()
+        prv = e[e["wk"] == lya].groupby("country")[["TotalCommitment", "AccumulatedExports", "OutstandingSales"]].sum()
+        both = cur.join(prv, rsuffix="_ya", how="outer").fillna(0)
+        both = both[both.index.str.upper() != "UNKNOWN"].sort_values("TotalCommitment", ascending=False) if False else both.sort_values("TotalCommitment", ascending=False)
+        top = both.head(10); rest = both.iloc[10:].sum()
+        rows = list(top.iterrows()) + ([("All other", rest)] if len(both) > 10 else [])
+        for i, (cty, v) in enumerate(rows):
+            out.append({"id": f"d-{name}-{i:02d}", "kind": "dest", "product": prod, "rank": i, "destination": cty, "week": f"{lw:%Y-%m-%d}", "week_ya": f"{lya:%Y-%m-%d}",
+                        "commit_t": round(float(v["TotalCommitment"])), "commit_ya_t": round(float(v["TotalCommitment_ya"])),
+                        "shipped_t": round(float(v["AccumulatedExports"])), "shipped_ya_t": round(float(v["AccumulatedExports_ya"])),
+                        "unshipped_t": round(float(v["OutstandingSales"])), "unshipped_ya_t": round(float(v["OutstandingSales_ya"])),
+                        "net_week_t": round(float(v.get("NetSales", 0)))})
+        tot = both.sum()
+        out.append({"id": f"d-{name}-total", "kind": "dest", "product": prod, "rank": 99, "destination": "Total", "week": f"{lw:%Y-%m-%d}", "week_ya": f"{lya:%Y-%m-%d}",
+                    "commit_t": round(float(tot["TotalCommitment"])), "commit_ya_t": round(float(tot["TotalCommitment_ya"])),
+                    "shipped_t": round(float(tot["AccumulatedExports"])), "shipped_ya_t": round(float(tot["AccumulatedExports_ya"])),
+                    "unshipped_t": round(float(tot["OutstandingSales"])), "unshipped_ya_t": round(float(tot["OutstandingSales_ya"])), "net_week_t": round(float(tot["NetSales"]))})
+    return out
+try:
+    _ux = _us_exports()
+    dump("us_exports.json", _ux)
+    print("us_exports", len(_ux), [(r["product"], r["week"], r.get("ship_t"), r.get("net_t")) for r in _ux if r["kind"] == "week"][-2:])
+except Exception as _e:
+    print("us_exports failed", _e)
+
+
 # ---------- RIN generation by D code, fuel and producer type (EPA EMTS dashboard) ----------
 det_p = os.path.join(D, "rins", "epa_generation_detail.csv")
 if os.path.exists(det_p):

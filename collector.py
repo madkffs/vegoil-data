@@ -2191,7 +2191,7 @@ def usda_exports():
         codes = ",".join(str(c["countryCode"]) for c in cs)
         latest = S.get(B + "/reports/GetLatestPublishedWeekEndingDate", timeout=60).json()[:10]
         log["esr_latest"] = latest
-        end = dt.date.fromisoformat(latest); start = end - dt.timedelta(days=7 * 62)
+        end = dt.date.fromisoformat(latest); start = end - dt.timedelta(days=7 * 82)
         fmts = ["Commodity/WeekEndingDate/ReportingMarketingYearName/Country", "Commodity/Country/WeekEndingDate/ReportingMarketingYearName"]
         for cid, code, name in ((14, 801, "soybeans"), (15, 901, "soymeal")):
             got = None
@@ -2415,6 +2415,16 @@ def main(mode):
                 fn()
             except Exception as e:
                 status["errors"][name] = str(e)[:200]
+    # US export inspections (Mon ~16:00 UTC) and export sales (Thu 13:30 UTC): once a day, plus a late run on those release days
+    try:
+        ulog = os.path.join(DATA, "usda", "usda_exports_log.json")
+        last_u = json.load(open(ulog)).get("run", "") if os.path.exists(ulog) else ""
+        now = dt.datetime.utcnow()
+        release_slot = now.strftime("%Y-%m-%dT") + ("17" if now.weekday() in (0, 3) and now.hour >= 17 else "06")
+        if mode in ("backfill", "daily") or (now.hour >= 6 and last_u[:13] < release_slot):
+            usda_exports()
+    except Exception as e:
+        status["errors"]["usda_exports"] = str(e)[:200]
     marker = os.path.join(DATA, "daily_last_run.txt")
     today_s = dt.datetime.utcnow().strftime("%Y-%m-%d")
     last_daily = open(marker).read().strip() if os.path.exists(marker) else ""
