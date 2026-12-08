@@ -1984,6 +1984,47 @@ def probe_epa_qlik():
         import traceback; out["error"] = traceback.format_exc()[-1500:]
     with open(os.path.join(d, "qlik.json"), "w") as fh: json.dump(out, fh, indent=1, default=str)
 
+def probe_usda_exports():
+    """One-off probe: FGIS export inspection CSVs and the ESRQS (export sales) API."""
+    d = os.path.join(DATA, "probe_usda"); os.makedirs(d, exist_ok=True)
+    out = {}
+    for y in (2026, 2025):
+        u = f"https://fgisonline.ams.usda.gov/ExportGrainReport/CY{y}.csv"
+        try:
+            r = requests.get(u, headers=UA, timeout=120)
+            out[f"fgis_{y}"] = {"status": r.status_code, "len": len(r.content), "head": r.text[:1500]}
+            if r.status_code == 200:
+                with open(os.path.join(d, f"fgis_CY{y}_head.csv"), "w") as fh: fh.write("\n".join(r.text.splitlines()[:30]))
+        except Exception as ex:
+            out[f"fgis_{y}"] = {"error": str(ex)[:300]}
+    for u in ("https://www.ams.usda.gov/mnreports/wa_gr101.txt", "https://apps.fas.usda.gov/esrqs/", "https://apps.fas.usda.gov/esrqs/#/home"):
+        try:
+            r = requests.get(u, headers=UA, timeout=60)
+            out[u] = {"status": r.status_code, "len": len(r.text), "head": r.text[:3000]}
+            if "esrqs" in u and r.status_code == 200:
+                js = re.findall(r'src="([^"]+\.js)"', r.text)
+                out["esrqs_js"] = js
+                hits = {}
+                for j in js[:8]:
+                    ju = j if j.startswith("http") else "https://apps.fas.usda.gov/esrqs/" + j.lstrip("/")
+                    try:
+                        t = requests.get(ju, headers=UA, timeout=60).text
+                        hits[ju] = sorted(set(re.findall(r'["\'`](/?(?:esrqs/)?api/[A-Za-z0-9_/{}\-.?=&$]+)["\'`]', t)))[:200]
+                        hits[ju + "#urls"] = sorted(set(re.findall(r'https?://[A-Za-z0-9_./-]*fas\.usda\.gov[A-Za-z0-9_./{}?=&-]*', t)))[:80]
+                    except Exception as ex:
+                        hits[ju] = str(ex)[:200]
+                out["esrqs_api_strings"] = hits
+        except Exception as ex:
+            out[u] = {"error": str(ex)[:300]}
+    for u in ("https://apps.fas.usda.gov/esrqs/api/commodities", "https://apps.fas.usda.gov/esrqs/api/esr/commodities",
+              "https://apps.fas.usda.gov/OpenData/api/esr/commodities", "https://api.fas.usda.gov/api/esr/commodities"):
+        try:
+            r = requests.get(u, headers=dict(UA, Accept="application/json"), timeout=60)
+            out[u] = {"status": r.status_code, "head": r.text[:800]}
+        except Exception as ex:
+            out[u] = {"error": str(ex)[:300]}
+    with open(os.path.join(d, "probe.json"), "w") as fh: json.dump(out, fh, indent=1)
+
 def main(mode):
     if mode == "bernama_debug":
         d = os.path.join(DATA, "probe"); os.makedirs(d, exist_ok=True)
@@ -1998,6 +2039,8 @@ def main(mode):
             i0 = t.find("RM4"); out["excerpt"] = t[max(0, i0 - 1500): i0 + 2500]
         json.dump(out, open(os.path.join(d, "bernama_debug.json"), "w"), indent=1)
         return
+    if mode == "probe_usda":
+        probe_usda_exports(); return
     if mode == "tanker":
         for name, fn in (("tc14_weekly", lambda: tc14_weekly(backfill=True)), ("optima_clean_daily", lambda: optima_clean_daily(backfill=True)), ("bunker_g20_history", bunker_g20_history), ("mabux_global", lambda: mabux_global(backfill=True))):
             try:
