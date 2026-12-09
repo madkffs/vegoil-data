@@ -1808,12 +1808,17 @@ def climate_indices():
     return {"nino": len(nino), "iod": len(iod), "oni": len(oni)}
 
 def climate_hist():
-    """Long histories for the ENSO/IOD vs palm chart: monthly DMI (NOAA PSL, HadISST) and MPOB monthly CPO production."""
+    """Long histories for the ENSO/IOD vs palm chart: monthly DMI (NOAA PSL, HadISST), MPOB monthly CPO production
+    (bepi web_report1 yearly summaries, fetched in parallel with a time budget) and the MPOB statistics PDF as an annual fallback."""
     import pandas as pd
+    from concurrent.futures import ThreadPoolExecutor, as_completed
     out = {}
     d = os.path.join(DATA, "climate"); os.makedirs(d, exist_ok=True)
+    rawdir = os.path.join(DATA, "probe_mpob"); os.makedirs(rawdir, exist_ok=True)
+    def save_log():
+        with open(os.path.join(rawdir, "log.json"), "w") as fh: json.dump(out, fh, indent=1, default=str)
     try:
-        t = requests.get("https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data", headers=UA, timeout=60).text
+        t = requests.get("https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data", headers=UA, timeout=(15, 60)).text
         rows = []
         for line in t.splitlines():
             p = line.split()
@@ -1826,44 +1831,73 @@ def climate_hist():
         out["dmi"] = {"rows": len(dmi), "last": dmi["month"].iloc[-1] if len(dmi) else None}
     except Exception as ex:
         out["dmi"] = {"error": str(ex)[:300]}
-    pdir = os.path.join(DATA, "palm"); rawdir = os.path.join(DATA, "probe_mpob"); os.makedirs(rawdir, exist_ok=True)
+    print("dmi", out["dmi"], flush=True); save_log()
+    # annual fallback: MPOB statistics yearbook PDF (annual production 1975 onward)
+    try:
+        u = "https://prestasisawit.mpob.gov.my/storage/publication/Malaysian%20Oil%20Palm%20Statistics%202025,%2045th%20Edition.pdf"
+        t0 = time.time(); r = requests.get(u, headers=UA, timeout=(15, 120))
+        out["stats_pdf"] = {"status": r.status_code, "bytes": len(r.content), "secs": round(time.time() - t0, 1), "ctype": r.headers.get("content-type")}
+        if r.status_code == 200 and r.content[:4] == b"%PDF":
+            import pdfplumber, io
+            keep = []
+            with pdfplumber.open(io.BytesIO(r.content)) as pdf:
+                for i, pg in enumerate(pdf.pages[:120]):
+                    tx = pg.extract_text() or ""
+                    if re.search(r"Annual Production of Oil Palm Products", tx, re.I):
+                        keep.append(f"=== page {i + 1}\n{tx}")
+            with open(os.path.join(rawdir, "stats_annual_production.txt"), "w") as fh: fh.write("\n".join(keep))
+            out["stats_pdf"]["pages"] = len(keep)
+    except Exception as ex:
+        out["stats_pdf"] = {"error": str(ex)[:300]}
+    print("stats_pdf", out.get("stats_pdf"), flush=True); save_log()
     MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-    prod, log = [], {}
     def clean(x):
         return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x).replace("&nbsp;", " ")).strip()
-    for y in range(1988, dt.date.today().year + 1):
+    def one(y):
         u = f"https://bepi.mpob.gov.my/stat/web_report1.php?val={y}84"
-        try:
-            r = requests.get(u, headers=UA, timeout=60)
-            h = r.text
-            trs = [[clean(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S | re.I)] for tr in re.split(r"</tr>", h, flags=re.I)]
-            hdr = next((row for row in trs if sum(1 for c in row if c[:3] in MON) >= 6), None)
-            seen_prod, vals = False, None
-            for row in trs:
-                j = " ".join(row).upper()
-                if "PRODUCTION" in j: seen_prod = True
-                if seen_prod and row and row[0].lower().startswith("crude palm oil"):
-                    vals = [float(c.replace(",", "")) for c in row[1:] if re.fullmatch(r"[\d,]+(\.\d+)?", c)]
-                    break
-            months = [c for c in (hdr or []) if c[:3] in MON]
-            log[y] = {"status": r.status_code, "len": len(h), "title_year": str(y) in h[:5000], "months": months, "n_vals": len(vals or [])}
-            if not vals or not months or len(vals) != len(months):
-                with open(os.path.join(rawdir, f"{y}.html"), "w") as fh: fh.write(h)
-                continue
+        t0 = time.time()
+        r = requests.get(u, headers=UA, timeout=(15, 90))
+        h = r.text
+        trs = [[clean(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S | re.I)] for tr in re.split(r"</tr>", h, flags=re.I)]
+        hdr = next((row for row in trs if sum(1 for c in row if c[:3] in MON) >= 6), None)
+        seen_prod, vals = False, None
+        for row in trs:
+            if "PRODUCTION" in " ".join(row).upper(): seen_prod = True
+            if seen_prod and row and row[0].lower().startswith("crude palm oil"):
+                vals = [float(c.replace(",", "")) for c in row[1:] if re.fullmatch(r"[\d,]+(\.\d+)?", c)]
+                break
+        months = [c for c in (hdr or []) if c[:3] in MON]
+        info = {"status": r.status_code, "len": len(h), "secs": round(time.time() - t0, 1), "months": months, "n_vals": len(vals or [])}
+        rows = []
+        if vals and months and len(vals) == len(months):
             start = dt.date(y - 1, 12, 1) if months[0].startswith("Dec") else dt.date(y, MON.index(months[0][:3]) + 1, 1)
             for i, v in enumerate(vals):
                 mm = start.month - 1 + i
-                prod.append({"month": f"{start.year + mm // 12}-{mm % 12 + 1:02d}", "cpo_t": v, "report_year": y})
-        except Exception as ex:
-            log[y] = {"error": str(ex)[:300]}
-        time.sleep(0.7)
+                rows.append({"month": f"{start.year + mm // 12}-{mm % 12 + 1:02d}", "cpo_t": v, "report_year": y})
+        elif y % 5 == 0 or y >= 2024:
+            with open(os.path.join(rawdir, f"{y}.html"), "w") as fh: fh.write(h)
+        return y, info, rows
+    prod, log, t_start = [], {}, time.time()
+    years = list(range(dt.date.today().year, 1985, -1))
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        futs = {ex.submit(one, y): y for y in years}
+        for f in as_completed(futs):
+            y = futs[f]
+            try:
+                y, info, rows = f.result(); prod += rows; log[y] = info
+            except Exception as e:
+                log[y] = {"error": str(e)[:200]}
+            print(y, log[y], flush=True)
+            if time.time() - t_start > 900:
+                print("time budget reached", flush=True); break
+        ex.shutdown(wait=False, cancel_futures=True)
+    out["mpob_log"] = {k: log[k] for k in sorted(log)}
     if prod:
         p = pd.DataFrame(prod).sort_values(["month", "report_year"]).drop_duplicates("month", keep="last")
-        p.to_csv(os.path.join(pdir, "mpob_cpo_production_monthly.csv"), index=False)
+        p.to_csv(os.path.join(DATA, "palm", "mpob_cpo_production_monthly.csv"), index=False)
         out["mpob"] = {"rows": len(p), "first": p["month"].iloc[0], "last": p["month"].iloc[-1]}
-    out["mpob_log"] = log
-    with open(os.path.join(rawdir, "log.json"), "w") as fh: json.dump(out, fh, indent=1)
-    return out
+    save_log()
+    return {k: v for k, v in out.items() if k != "mpob_log"}
 
 def probe_cme_options():
     """Check whether CME's public option settlement endpoints answer through curl_cffi (as the volume/OI feed does)."""
