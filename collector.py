@@ -1807,6 +1807,64 @@ def climate_indices():
     if len(oni) > 100: oni.to_csv(os.path.join(d, "oni.csv"), index=False)
     return {"nino": len(nino), "iod": len(iod), "oni": len(oni)}
 
+def climate_hist():
+    """Long histories for the ENSO/IOD vs palm chart: monthly DMI (NOAA PSL, HadISST) and MPOB monthly CPO production."""
+    import pandas as pd
+    out = {}
+    d = os.path.join(DATA, "climate"); os.makedirs(d, exist_ok=True)
+    try:
+        t = requests.get("https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data", headers=UA, timeout=60).text
+        rows = []
+        for line in t.splitlines():
+            p = line.split()
+            if len(p) == 13 and re.fullmatch(r"\d{4}", p[0]):
+                for m, v in enumerate(p[1:], 1):
+                    v = float(v)
+                    if v > -99: rows.append({"month": f"{p[0]}-{m:02d}", "dmi": v})
+        dmi = pd.DataFrame(rows)
+        if len(dmi) > 500: dmi.to_csv(os.path.join(d, "dmi_monthly.csv"), index=False)
+        out["dmi"] = {"rows": len(dmi), "last": dmi["month"].iloc[-1] if len(dmi) else None}
+    except Exception as ex:
+        out["dmi"] = {"error": str(ex)[:300]}
+    pdir = os.path.join(DATA, "palm"); rawdir = os.path.join(DATA, "probe_mpob"); os.makedirs(rawdir, exist_ok=True)
+    MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    prod, log = [], {}
+    def clean(x):
+        return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x).replace("&nbsp;", " ")).strip()
+    for y in range(1988, dt.date.today().year + 1):
+        u = f"https://bepi.mpob.gov.my/stat/web_report1.php?val={y}84"
+        try:
+            r = requests.get(u, headers=UA, timeout=60)
+            h = r.text
+            trs = [[clean(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S | re.I)] for tr in re.split(r"</tr>", h, flags=re.I)]
+            hdr = next((row for row in trs if sum(1 for c in row if c[:3] in MON) >= 6), None)
+            seen_prod, vals = False, None
+            for row in trs:
+                j = " ".join(row).upper()
+                if "PRODUCTION" in j: seen_prod = True
+                if seen_prod and row and row[0].lower().startswith("crude palm oil"):
+                    vals = [float(c.replace(",", "")) for c in row[1:] if re.fullmatch(r"[\d,]+(\.\d+)?", c)]
+                    break
+            months = [c for c in (hdr or []) if c[:3] in MON]
+            log[y] = {"status": r.status_code, "len": len(h), "title_year": str(y) in h[:5000], "months": months, "n_vals": len(vals or [])}
+            if not vals or not months or len(vals) != len(months):
+                with open(os.path.join(rawdir, f"{y}.html"), "w") as fh: fh.write(h)
+                continue
+            start = dt.date(y - 1, 12, 1) if months[0].startswith("Dec") else dt.date(y, MON.index(months[0][:3]) + 1, 1)
+            for i, v in enumerate(vals):
+                mm = start.month - 1 + i
+                prod.append({"month": f"{start.year + mm // 12}-{mm % 12 + 1:02d}", "cpo_t": v, "report_year": y})
+        except Exception as ex:
+            log[y] = {"error": str(ex)[:300]}
+        time.sleep(0.7)
+    if prod:
+        p = pd.DataFrame(prod).sort_values(["month", "report_year"]).drop_duplicates("month", keep="last")
+        p.to_csv(os.path.join(pdir, "mpob_cpo_production_monthly.csv"), index=False)
+        out["mpob"] = {"rows": len(p), "first": p["month"].iloc[0], "last": p["month"].iloc[-1]}
+    out["mpob_log"] = log
+    with open(os.path.join(rawdir, "log.json"), "w") as fh: json.dump(out, fh, indent=1)
+    return out
+
 def probe_cme_options():
     """Check whether CME's public option settlement endpoints answer through curl_cffi (as the volume/OI feed does)."""
     from curl_cffi import requests as cr
@@ -2244,6 +2302,8 @@ def main(mode):
         probe_esr_token(); return
     if mode == "probe_esr_csv2":
         probe_esr_csv2(); return
+    if mode == "climate_hist":
+        print(json.dumps(climate_hist(), indent=1)[:3000]); return
     if mode == "usda_exports":
         print(usda_exports()); return
     if mode == "tanker":
