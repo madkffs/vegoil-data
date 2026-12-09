@@ -1850,6 +1850,20 @@ def climate_hist():
     except Exception as ex:
         out["stats_pdf"] = {"error": str(ex)[:300]}
     print("stats_pdf", out.get("stats_pdf"), flush=True); save_log()
+    # annual history back to the 1960s: USDA PSD palm oil production, Malaysia and Indonesia (Oct/Sep marketing years)
+    try:
+        import zipfile, io, csv
+        r = requests.get("https://apps.fas.usda.gov/psdonline/downloads/psd_oilseeds_csv.zip", headers=UA, timeout=(15, 180))
+        z = zipfile.ZipFile(io.BytesIO(r.content)); name = [n for n in z.namelist() if n.lower().endswith(".csv")][0]
+        rows = [x for x in csv.DictReader(io.TextIOWrapper(z.open(name), encoding="utf-8-sig"))
+                if x.get("Commodity_Description") == "Oil, Palm" and x.get("Country_Name") in ("Malaysia", "Indonesia") and x.get("Attribute_Description") == "Production"]
+        ps = pd.DataFrame([{"country": x["Country_Name"], "market_year": int(x["Market_Year"]), "production_kt": float(x["Value"])} for x in rows])
+        ps = ps.sort_values(["country", "market_year"]).drop_duplicates(["country", "market_year"], keep="last")
+        ps.to_csv(os.path.join(DATA, "palm", "psd_palm_production_annual.csv"), index=False)
+        out["psd"] = {"rows": len(ps), "first": int(ps.market_year.min()), "last": int(ps.market_year.max())}
+    except Exception as ex:
+        out["psd"] = {"error": str(ex)[:300]}
+    print("psd", out.get("psd"), flush=True); save_log()
     MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
     def clean(x):
         return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x).replace("&nbsp;", " ")).strip()
@@ -1869,7 +1883,7 @@ def climate_hist():
         months = [c for c in (hdr or []) if c[:3] in MON]
         info = {"status": r.status_code, "len": len(h), "secs": round(time.time() - t0, 1), "months": months, "n_vals": len(vals or [])}
         rows = []
-        if vals and months and len(vals) == len(months):
+        if vals and months and len(vals) <= len(months):
             start = dt.date(y - 1, 12, 1) if months[0].startswith("Dec") else dt.date(y, MON.index(months[0][:3]) + 1, 1)
             for i, v in enumerate(vals):
                 mm = start.month - 1 + i
