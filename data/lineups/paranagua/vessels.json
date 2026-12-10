@@ -157,7 +157,7 @@
  },
  "81268_STI QUEENS_OLEO DE SOJA": {
   "first_seen": "2026-11-19 01:15",
-  "section": "ESPERADOS",
+  "section": "PROGRAMADOS",
   "prog": "81268",
   "vessel": "STI QUEENS",
   "imo": "9707273",
@@ -167,8 +167,9 @@
   "terminal": "CATTALINI",
   "product": "OLEO DE SOJA",
   "eta": "06/12/2026 08:00",
-  "tons": 25000.0,
-  "last_seen": "2026-12-01 10:13"
+  "tons": 13915.0,
+  "last_seen": "2026-12-10 09:05",
+  "arrival": "05/12/2026 23:06"
  },
  "81256_BANGLAR AGRAJATRA_OLEO DE SOJA": {
   "first_seen": "2026-11-19 01:15",
@@ -219,18 +220,20 @@
  },
  "81308_PS IMABARI_OLEO DE SOJA": {
   "first_seen": "2026-11-25 00:07",
-  "section": "ESPERADOS",
+  "section": "ATRACADOS",
   "prog": "81308",
   "vessel": "PS IMABARI",
   "imo": "9908504",
-  "berth": "143",
+  "berth": "144",
   "direction": "Exp",
   "agency": "FERTIMPORT",
   "terminal": "CATTALINI",
   "product": "OLEO DE SOJA",
   "eta": "01/12/2026 00:00",
-  "tons": 30000.0,
-  "last_seen": "2026-12-01 10:13"
+  "tons": 33000.0,
+  "last_seen": "2026-12-10 09:05",
+  "arrival": "03/12/2026 10:24",
+  "berthed": "07/12/2026 09:50"
  },
  "81344_JAG PRANESH_OLEO DE SOJA": {
   "first_seen": "2026-11-27 13:06",
@@ -243,8 +246,38 @@
   "agency": "CARGILL AGRICOLA",
   "terminal": "CATTALINI",
   "product": "OLEO DE SOJA",
-  "eta": "06/12/2026 16:00",
+  "eta": "12/12/2026 07:00",
   "tons": 15050.0,
-  "last_seen": "2026-12-01 10:13"
+  "last_seen": "2026-12-10 09:05"
+ },
+ "81452_BOCHEM MUMBAI_OLEO DE SOJA": {
+  "first_seen": "2026-12-10 09:05",
+  "section": "ESPERADOS",
+  "prog": "81452",
+  "vessel": "BOCHEM MUMBAI",
+  "imo": "9565637",
+  "berth": "144",
+  "direction": "Exp",
+  "agency": "TRANSATLANTICA",
+  "terminal": "CATTALINI",
+  "product": "OLEO DE SOJA",
+  "eta": "15/12/2026 08:00",
+  "tons": 6500.0,
+  "last_seen": "2026-12-10 09:05"
+ },
+ "81396_JIPRO NEFTIS_OLEO DE SOJA": {
+  "first_seen": "2026-12-10 09:05",
+  "section": "ESPERADOS",
+  "prog": "81396",
+  "vessel": "JIPRO NEFTIS",
+  "imo": "9459292",
+  "berth": "143",
+  "direction": "Exp",
+  "agency": "CARGONAVE",
+  "terminal": "CATTALINI",
+  "product": "OLEO DE SOJA",
+  "eta": "09/12/2026 01:00",
+  "tons": 3000.0,
+  "last_seen": "2026-12-10 09:05"
  }
 }
