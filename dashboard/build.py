@@ -874,6 +874,114 @@ if os.path.exists(emts_p):
     print("d4", last_m, round(pace3, 1), [(r_["id"], r_.get("surplus_bn")) for r_ in rows_d4 if r_["kind"] == "year"])
 
 
+# ---------- soybean oil delivery economics: territories, full carry, cash basis vs the cancel/issue line ----------
+def _soyoil_delivery():
+    import datetime as _dt
+    HOL = lambda d: (d.month, d.day) in ((1, 1), (7, 4), (12, 25))
+    def bday(d): return d.weekday() < 5 and not HOL(d)
+    def first_bd(y, m):
+        d = _dt.date(y, m, 1)
+        while not bday(d): d += _dt.timedelta(days=1)
+        return d
+    def ltd(y, m):
+        d = _dt.date(y, m, 15) - _dt.timedelta(days=1)
+        while not bday(d): d -= _dt.timedelta(days=1)
+        return d
+    def add_bd(d, n):
+        while n:
+            d += _dt.timedelta(days=1)
+            if bday(d): n -= 1
+        return d
+    MCODE = {"F": 1, "H": 3, "K": 5, "N": 7, "Q": 8, "U": 9, "V": 10, "Z": 12}
+    LABEL = {1: "Jan", 3: "Mar", 5: "May", 7: "Jul", 8: "Aug", 9: "Sep", 10: "Oct", 12: "Dec"}
+    rows = []
+    # futures by contract
+    fut = {}
+    for f in os.listdir(os.path.join(D, "daily")):
+        m = re.match(r"ZL([FHKNQUVZ])(\d\d)_CBT\.csv$", f)
+        if not m: continue
+        s_ = load(f)
+        if not len(s_): continue
+        y, mo = 2000 + int(m.group(2)), MCODE[m.group(1)]
+        t = ltd(y, mo)
+        fut[(y, mo)] = {"code": "ZL" + m.group(1) + m.group(2), "label": f"{LABEL[mo]} {m.group(2)}", "s": s_, "first_dlv": first_bd(y, mo), "ltd": t, "last_dlv": add_bd(t, 2)}
+    today = pd.Timestamp.utcnow().date()
+    keys = sorted(k for k, v in fut.items() if v["last_dlv"] >= today and v["s"].index.max() >= pd.Timestamp(today) - pd.Timedelta(days=10))
+    for k in keys:
+        v = fut[k]; s_ = v["s"]; wk = s_[s_.index <= s_.index.max() - pd.Timedelta(days=7)]
+        rows.append({"id": "f-" + v["code"], "kind": "fut", "code": v["code"], "label": v["label"], "first_dlv": str(v["first_dlv"]), "ltd": str(v["ltd"]), "last_dlv": str(v["last_dlv"]),
+                     "close": round(float(s_.iloc[-1]), 2), "date": f"{s_.index[-1]:%Y-%m-%d}", "close_wk": round(float(wk.iloc[-1]), 2) if len(wk) else None})
+    for a, b in zip(keys, keys[1:]):
+        A, B = fut[a]["s"], fut[b]["s"]; j = A.index.intersection(B.index)
+        if not len(j): continue
+        sp = (B.loc[j] - A.loc[j]); last = j.max(); wk = sp[sp.index <= last - pd.Timedelta(days=7)]
+        rows.append({"id": f"s-{fut[a]['code']}-{fut[b]['code']}", "kind": "spr", "near": fut[a]["code"], "far": fut[b]["code"], "label": f"{fut[a]['label'][:3]}/{fut[b]['label'][:3]}",
+                     "near_label": fut[a]["label"], "far_label": fut[b]["label"], "date": f"{last:%Y-%m-%d}", "near_close": round(float(A.loc[last]), 2), "far_close": round(float(B.loc[last]), 2),
+                     "value": round(float(sp.loc[last]), 2), "value_wk": round(float(wk.iloc[-1]), 2) if len(wk) else None,
+                     "days": (fut[b]["first_dlv"] - fut[a]["first_dlv"]).days, "near_year": a[0], "far_year": b[0],
+                     "hist": [[f"{d:%Y-%m-%d}", round(float(v), 2)] for d, v in sp[sp.index >= last - pd.Timedelta(days=120)].items()]})
+    # SOFR
+    sofr, sofr_d = None, None
+    sp_ = os.path.join(D, "cme_delivery", "sofr.csv")
+    if os.path.exists(sp_):
+        q = pd.read_csv(sp_).dropna()
+        if len(q): sofr, sofr_d = float(q.iloc[-1]["sofr"]), str(q.iloc[-1]["date"])
+    rows.append({"id": "meta", "kind": "meta", "asof": max((r["date"] for r in rows if r["kind"] == "fut"), default=None), "sofr": sofr, "sofr_date": sofr_d,
+                 "storage_c_lb_day": 0.005, "storage_next": {"c_lb_day": 0.006, "from": "2028-12-19"}, "reg_asof": "2026-12-09", "dlv_note": "Deliveries for 11 Dec (intent 9 Dec): 257 lots, ADM house 229 issued, JP Morgan customer 254 stopped; 1,447 lots month to date."})
+    # territories (CBOT Rule 12106; 2027 values from CME's Sep-2026 filing)
+    TER = [("Illinois", 0.00, 0.00, "Illinois north of 38°00′N", "Illinois", None),
+           ("Eastern", 0.10, 0.10, "Indiana and Kentucky west of the Ohio–Indiana line, north of 38°00′N", "Indiana/Ohio", None),
+           ("Eastern Iowa", -1.30, -1.30, "Iowa east of 93°50′W", "Iowa", None),
+           ("Western", 0.15, 0.05, "Iowa west of 93°50′W and Nebraska east of 97°00′W", "Iowa", "Iowa"),
+           ("Southwest", 2.05, 2.05, "Missouri and Kansas north of 38°00′N and east of 97°00′W", None, None),
+           ("Northern", -1.25, -1.45, "Minnesota south of 45°10′N, and South Dakota south of 45°10′N and east of 97°00′W", "Minnesota", None)]
+    for n_, a_, b_, df_, ams, proxy in TER:
+        rows.append({"id": "t-" + n_, "kind": "terr", "name": n_, "d2026": a_, "d2027": b_, "definition": df_, "ams_region": ams, "proxy": proxy})
+    # weekly cash crude soybean oil (USDA AMS) as basis to the front futures, averaged over the report week
+    ap = os.path.join(D, "usda", "ams_crude_soyoil_weekly.csv")
+    if os.path.exists(ap):
+        a = pd.read_csv(ap); a["report_date"] = pd.to_datetime(a["report_date"])
+        a = a[a["report_date"] >= a["report_date"].max() - pd.Timedelta(days=380)]
+        front = zl
+        for _, r in a.iterrows():
+            w = front[(front.index > r["report_date"] - pd.Timedelta(days=7)) & (front.index <= r["report_date"])]
+            if not len(w): continue
+            fm = float(w.mean())
+            rows.append({"id": f"b-{r['region']}-{r['report_date']:%Y%m%d}", "kind": "basis", "region": r["region"], "date": f"{r['report_date']:%Y-%m-%d}",
+                         "low": float(r["low"]), "high": float(r["high"]), "fut_week": round(fm, 2), "basis_mid": round((r["low"] + r["high"]) / 2 - fm, 2),
+                         "basis_lo": round(r["low"] - fm, 2), "basis_hi": round(r["high"] - fm, 2)})
+    # registered receipts by plant: CBOT soybean oil registrations report, 9 Dec 2026 (balance, previous balance, dates)
+    REG = [("ADM", "Decatur, IL", "Illinois", 0, 10, "2024-08-22", "2024-07-01"), ("ADM", "Des Moines, IA", "Eastern Iowa", 0, 39, "2025-08-14", "2025-07-18"),
+           ("ADM", "Frankfort, IN", "Eastern", 0, 20, "2013-06-21", "2013-05-01"), ("ADM", "Lincoln, NE", "Western", 92, 0, "2026-12-09", "2025-05-15"),
+           ("ADM", "Mexico, MO", "Southwest", 0, 125, "2025-05-01", "2025-03-10"), ("ADM", "Quincy, IL", "Illinois", 0, 251, "2025-05-01", "2025-01-06"),
+           ("AGP", "Dawson, MN", "Northern", 0, 3, "2020-12-07", "2014-08-20"), ("AGP", "Mason City, IA", "Eastern Iowa", 0, 1, "2020-12-02", "2013-06-13"),
+           ("AGP", "Omaha, NE", "Western", 0, 5, "2017-12-14", "2016-12-01"), ("AGP", "Sergeant Bluff, IA", "Western", 0, 3, "2021-01-08", "2019-08-05"),
+           ("AGP", "Emmetsburg, IA", "Western", 0, 1, "2026-07-16", "2026-07-10"), ("AGP", "Sheldon, IA", "Western", 0, 4, "2021-01-08", "2017-12-07"),
+           ("ADM Grain", "Mankato, MN", "Northern", 0, 4, "2026-04-17", "2025-04-17"), ("Bunge (East)", "Decatur, IN", "Eastern", 0, 3, "2022-03-03", "2021-09-03"),
+           ("Bunge (East)", "Logansport, IN", "Eastern", 0, 1, "2011-10-14", "2011-10-13"), ("Bunge", "Gibson City, IL", "Illinois", 0, 8, "2026-03-03", "2022-09-27"),
+           ("Bunge (OPD West)", "Emporia, KS", "Southwest", 0, 1, "2020-08-06", "2017-05-03"), ("Cargill", "Ackley, IA", "Eastern Iowa", 0, 20, "2026-12-09", "2026-09-28"),
+           ("Cargill", "Buffalo, IA", "Eastern Iowa", 0, 9, "2014-07-17", "2014-05-27"), ("Cargill", "Cedar Rapids (E), IA", "Eastern Iowa", 0, 1, "2004-02-26", "2004-02-20"),
+           ("Cargill", "Lafayette, IN", "Eastern", 0, 3, "2024-07-12", "2024-07-10"), ("Cargill", "Iowa Falls, IA", "Eastern Iowa", 0, 1, "2014-08-21", "2014-05-14"),
+           ("Cargill", "Creve Coeur, IL", "Illinois", 198, 437, "2026-12-09", "2026-12-04"), ("Cargill", "Kansas City, MO", "Southwest", 0, 4, "2020-12-11", "2015-12-08"),
+           ("Cargill", "Camanche, IA", "Eastern Iowa", 3, 6, "2026-12-07", "2026-12-04"), ("Incobrasa", "Gilman, IL", "Illinois", 0, 50, "2026-04-23", "2024-10-09"),
+           ("Minnesota Soybean Processors", "Brewster, MN", "Northern", 0, 334, "2026-06-12", "2026-02-26"), ("Bunge Milling", "Danville, IL", "Illinois", 0, 271, "2014-07-16", "2014-07-01"),
+           ("South Dakota Soybean Processors", "Volga, SD", "Northern", 1, 56, "2026-11-02", "2026-10-09"), ("Zeeland Farm Services", "Portage, IN", "Eastern", 0, 33, "2014-09-10", "2014-09-03")]
+    ACT = {"Lincoln, NE": ("+92 registered on 9 Dec; all 92 delivered for 11 Dec", 92), "Creve Coeur, IL": ("239 cancelled by Cargill on 9 Dec; 163 delivered for 11 Dec", 163),
+           "Ackley, IA": ("20 cancelled by Cargill on 9 Dec", 0), "Camanche, IA": ("3 cancelled on 7 Dec; 2 delivered for 11 Dec", 2)}
+    for firm, loc, ter, now, prev, chg, pchg in REG:
+        act = ACT.get(loc, (None, 0))
+        rows.append({"id": "p-" + loc, "kind": "plant", "firm": firm, "loc": loc, "territory": ter, "now": now, "prev": prev, "changed": chg, "prev_date": pchg, "act": act[0], "delivered": act[1]})
+    gp = os.path.join(ROOT, "dashboard", "dlv_geo.json")   # pre-projected map: territories, states, defining lines, plant positions
+    if os.path.exists(gp):
+        rows.append({"id": "geo", "kind": "geo", "geo": json.load(open(gp))})
+    dump("soyoil_delivery.json", rows)
+    return len(rows)
+
+try:
+    print("soyoil_delivery rows", _soyoil_delivery())
+except Exception as _e:
+    print("soyoil_delivery failed", _e)
+
 # ---------- US soybean and soybean meal exports: inspections (FGIS) and export sales (FAS), vs a year ago ----------
 # Weekly rows for the last 26 weeks with the same week a year earlier (52 weeks back); destination rows of marketing-year
 # commitments (shipped + sold, not yet shipped) at the latest week vs the same week a year earlier.
