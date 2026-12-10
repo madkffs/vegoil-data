@@ -1497,6 +1497,7 @@ def investing_history(days=420):
     """Daily history for ICE gasoil and MATIF rapeseed (front month) from Investing.com, which Yahoo does not carry."""
     from curl_cffi import requests as cr
     today = dt.date.today()
+    failed = []
     for name, (pid, _) in INVESTING.items():
         u = (f"https://api.investing.com/api/financialdata/historical/{pid}?start-date={today - dt.timedelta(days=days):%Y-%m-%d}"
              f"&end-date={today:%Y-%m-%d}&time-frame=Daily&add-missing-rows=false")
@@ -1506,9 +1507,12 @@ def investing_history(days=420):
         rows = [{"time_utc": x["rowDateTimestamp"][:10] + " 00:00", "open": num(x.get("last_open")), "high": num(x.get("last_max")),
                  "low": num(x.get("last_min")), "close": num(x.get("last_close")), "volume": x.get("volumeRaw") or 0} for x in data if x.get("rowDateTimestamp")]
         if not rows:
-            raise ValueError(f"{name}: no rows (HTTP {r.status_code})")
+            failed.append(f"{name}: no rows (HTTP {r.status_code})")   # keep going: one blocked series must not stop the rest
+            time.sleep(1); continue
         append_csv(os.path.join(DATA, "daily", name + ".csv"), sorted(rows, key=lambda x: x["time_utc"]), key="time_utc")
         time.sleep(1)
+    if failed:
+        raise ValueError("; ".join(failed))
 
 def probe_second_month():
     """Test Investing.com second-month continuation ids and look for soy/rapeseed ones."""

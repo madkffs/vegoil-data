@@ -206,6 +206,11 @@ for code, (k, lab, f2, f1) in EST.items():
     for f in (f2, f1):
         if f and os.path.exists(os.path.join(D, "daily", f)):
             px = load(f); px = px[px.index.dayofweek < 5]; break
+    # a stale 2nd-month series would freeze the estimate at the report figure: use the front month when it is more than 3 days behind
+    if f2 and f == f2 and os.path.exists(os.path.join(D, "daily", f1)):
+        p1 = load(f1); p1 = p1[p1.index.dayofweek < 5]
+        if len(p1) and p1.index[-1] - px.index[-1] > pd.Timedelta(days=3):
+            px, f2 = p1, None
     x = c_fo[c_fo.code.str.lstrip("0") == code.lstrip("0")].sort_values("date").set_index("date")
     xf = c_fu[c_fu.code.str.lstrip("0") == code.lstrip("0")].sort_values("date").set_index("date")
     net = (x["mm_long"] - x["mm_short"]); net = net[net.index >= net.index.max() - pd.Timedelta(days=730)]
