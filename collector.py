@@ -2099,7 +2099,7 @@ def ams_agenergy(start="2025-01-01"):
     return {"tried": len(urls), "new_rows": len(rows), "weeks": int(df["report_date"].nunique()), "last": str(df["report_date"].max()) if len(df) else None}
 
 def delivery_data():
-    """SOFR (NY Fed) and CME Deliverable Commodities Under Registration (soybean oil receipts by plant), where reachable."""
+    """SOFR (NY Fed), used to finance the soybean oil carry calculations."""
     out = {}
     d = os.path.join(DATA, "cme_delivery"); os.makedirs(d, exist_ok=True)
     try:
@@ -2112,18 +2112,7 @@ def delivery_data():
         out["sofr"] = rows[0] if rows else None
     except Exception as ex:
         out["sofr_error"] = str(ex)[:200]
-    hdr = dict(UA); hdr.update({"Accept": "*/*", "Referer": "https://www.cmegroup.com/clearing/operations-and-deliveries/registrar-reports.html"})
-    for u in ["https://www.cmegroup.com/delivery_reports/deliverable-commodities-under-registration.xls",
-              "https://www.cmegroup.com/delivery_reports/Deliverable_Commodities_Under_Registration.xls",
-              "https://www.cmegroup.com/delivery_reports/deliverable-commodities-under-registration.xlsx"]:
-        try:
-            r = requests.get(u, headers=hdr, timeout=(10, 60))
-            out[u] = {"status": r.status_code, "bytes": len(r.content), "ctype": r.headers.get("content-type"), "head": r.content[:8].hex()}
-            if r.status_code == 200 and len(r.content) > 2000 and r.content[:2] in (b"\xd0\xcf", b"PK"):
-                with open(os.path.join(d, "dcur_latest" + (".xlsx" if r.content[:2] == b"PK" else ".xls")), "wb") as fh: fh.write(r.content)
-                out["saved"] = u; break
-        except Exception as ex:
-            out[u] = {"error": str(ex)[:200]}
+    out["run"] = dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")
     with open(os.path.join(d, "delivery_log.json"), "w") as fh: json.dump(out, fh, indent=1)
     return out
 
@@ -2761,6 +2750,22 @@ def main(mode):
             status["cme_delivery"] = cme_delivery_reports()
         except Exception as e:
             status["errors"]["cme_delivery"] = str(e)[:200]
+    try:
+        dlog = os.path.join(DATA, "cme_delivery", "delivery_log.json")
+        last_s = json.load(open(dlog)).get("run", "") if os.path.exists(dlog) else ""
+        if mode == "daily" or last_s[:10] < dt.datetime.utcnow().strftime("%Y-%m-%d"):
+            delivery_data()
+    except Exception as e:
+        status["errors"]["sofr"] = str(e)[:200]
+    try:
+        af = os.path.join(DATA, "usda", "ams_crude_soyoil_weekly.csv")
+        now_a = dt.datetime.utcnow()
+        last_a = open(af).read().strip().splitlines()[-1].split(",")[0] if os.path.exists(af) else ""
+        due = (now_a.weekday() == 4 and now_a.hour >= 21) or now_a.weekday() in (5, 6, 0)
+        if mode == "daily" or (due and last_a < (now_a.date() - dt.timedelta(days=(now_a.weekday() - 4) % 7)).isoformat()):
+            ams_agenergy(start=(now_a.date() - dt.timedelta(days=21)).isoformat())
+    except Exception as e:
+        status["errors"]["ams_agenergy"] = str(e)[:200]
     marker = os.path.join(DATA, "daily_last_run.txt")
     today_s = dt.datetime.utcnow().strftime("%Y-%m-%d")
     last_daily = open(marker).read().strip() if os.path.exists(marker) else ""
