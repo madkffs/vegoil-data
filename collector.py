@@ -1917,6 +1917,37 @@ def climate_hist():
     save_log()
     return {k: v for k, v in out.items() if k != "mpob_log"}
 
+def faostat_palm():
+    """FAOSTAT calendar-year palm oil production (item 257) for Indonesia and Malaysia, from the QCL bulk download."""
+    import zipfile, io, csv
+    out = {}
+    urls = ["https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+            "https://fenixservices.fao.org/faostat/static/bulkdownloads/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+            "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_Asia_(Normalized).zip"]
+    rows = []
+    for u in urls:
+        try:
+            t0 = time.time(); r = requests.get(u, headers=UA, timeout=(20, 300))
+            out[u] = {"status": r.status_code, "bytes": len(r.content), "secs": round(time.time() - t0, 1)}
+            if r.status_code != 200 or r.content[:2] != b"PK": continue
+            z = zipfile.ZipFile(io.BytesIO(r.content))
+            name = [n for n in z.namelist() if n.lower().endswith(".csv") and "flag" not in n.lower() and "itemcode" not in n.lower() and "areacode" not in n.lower() and "element" not in n.lower()][0]
+            out[u]["file"] = name
+            with z.open(name) as fh:
+                rd = csv.DictReader(io.TextIOWrapper(fh, encoding="latin-1"))
+                for x in rd:
+                    if x.get("Item Code") == "257" and x.get("Area") in ("Indonesia", "Malaysia") and x.get("Element") == "Production":
+                        rows.append({"country": x["Area"], "year": int(x["Year"]), "tonnes": float(x["Value"] or 0), "flag": x.get("Flag", "")})
+            if rows: break
+        except Exception as ex:
+            out[u] = {"error": str(ex)[:300]}
+    if rows:
+        import pandas as pd
+        df = pd.DataFrame(rows).sort_values(["country", "year"])
+        df.to_csv(os.path.join(DATA, "palm", "faostat_palm_oil.csv"), index=False)
+        out["rows"] = len(df); out["last"] = int(df.year.max())
+    return out
+
 def probe_cme_options():
     """Check whether CME's public option settlement endpoints answer through curl_cffi (as the volume/OI feed does)."""
     from curl_cffi import requests as cr
@@ -2354,6 +2385,8 @@ def main(mode):
         probe_esr_token(); return
     if mode == "probe_esr_csv2":
         probe_esr_csv2(); return
+    if mode == "faostat_palm":
+        print(json.dumps(faostat_palm(), indent=1)); return
     if mode == "climate_hist":
         print(json.dumps(climate_hist(), indent=1)[:3000]); return
     if mode == "usda_exports":
