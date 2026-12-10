@@ -29,6 +29,7 @@ def contract_symbols(today=None, n=6):
     for root, cyc in CYCLES.items():
         y, m = today.year, today.month
         got = 0
+        nn = 9 if root == "ZL" else n
         start = 0 if today.day <= 14 else 1   # CBOT soy complex months expire around mid-month
         for k in range(start, 36):
             mm = (m - 1 + k) % 12 + 1
@@ -37,7 +38,7 @@ def contract_symbols(today=None, n=6):
             if code in cyc:
                 out.append(f"{root}{code}{str(yy)[-2:]}.CBT")
                 got += 1
-            if got == n:
+            if got == nn:
                 break
     return out
 
@@ -1948,6 +1949,82 @@ def faostat_palm():
         out["rows"] = len(df); out["last"] = int(df.year.max())
     return out
 
+def ams_agenergy(start="2025-01-01"):
+    """USDA AMS National Weekly Ag Energy Round-Up: crude soybean oil cash prices (c/lb) by state.
+    History from the Barchart-hosted weekly copies, latest from AMS. Writes data/usda/ams_crude_soyoil_weekly.csv."""
+    import pandas as pd, pdfplumber, io
+    from concurrent.futures import ThreadPoolExecutor
+    out_f = os.path.join(DATA, "usda", "ams_crude_soyoil_weekly.csv"); os.makedirs(os.path.dirname(out_f), exist_ok=True)
+    have = pd.read_csv(out_f) if os.path.exists(out_f) else pd.DataFrame(columns=["report_date", "region", "low", "high", "source"])
+    MON = {m: i for i, m in enumerate(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}
+    def parse(b, src):
+        with pdfplumber.open(io.BytesIO(b)) as pdf:
+            tx = "\n".join((p.extract_text() or "") for p in pdf.pages)
+        m = re.search(r"(Mon|Tue|Wed|Thu|Fri|Sat), (\w{3}) (\d{1,2}), (\d{4})", tx)
+        if not m: return []
+        d = dt.date(int(m.group(4)), MON[m.group(2)], int(m.group(3))).isoformat()
+        rows = []
+        for line in tx.splitlines():
+            mm = re.match(r"^(Illinois|Indiana/Ohio|Iowa|Minnesota)\s+(unq|[\d.]+(?:\s*-\s*[\d.]+)?)\s+.*(Soybean Processor)\s*$", line.strip())
+            if mm:
+                v = mm.group(2)
+                if v == "unq": continue
+                p = [float(x) for x in re.findall(r"[\d.]+", v)]
+                rows.append({"report_date": d, "region": mm.group(1), "low": p[0], "high": p[-1], "source": src})
+        return rows
+    urls = []
+    d0 = dt.date.fromisoformat(start)
+    seen = set(have["report_date"].astype(str)) if len(have) else set()
+    day = d0
+    while day <= dt.date.today():
+        if day.weekday() in (3, 4, 5) and not any(abs((dt.date.fromisoformat(x) - day).days) <= 2 for x in seen if x):
+            urls.append(f"https://s3.amazonaws.com/barchart-news-store-prod/external_links/USDA/{day:%Y%m%d}-lswagenergy.pdf")
+        day += dt.timedelta(days=1)
+    def get(u):
+        try:
+            r = requests.get(u, headers=UA, timeout=(10, 60))
+            if r.status_code == 200 and r.content[:4] == b"%PDF": return parse(r.content, u.split("/")[-1])
+        except Exception as ex:
+            return [{"error": str(ex)[:120], "u": u}]
+        return []
+    rows = []
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for res in ex.map(get, urls): rows += [r for r in res if "error" not in r]
+    rows += get("https://www.ams.usda.gov/mnreports/LSWAgEnergy.pdf")
+    df = pd.concat([have, pd.DataFrame(rows)], ignore_index=True) if rows else have
+    df = df.drop_duplicates(["report_date", "region"], keep="last").sort_values(["report_date", "region"])
+    df.to_csv(out_f, index=False)
+    return {"tried": len(urls), "new_rows": len(rows), "weeks": int(df["report_date"].nunique()), "last": str(df["report_date"].max()) if len(df) else None}
+
+def delivery_data():
+    """SOFR (NY Fed) and CME Deliverable Commodities Under Registration (soybean oil receipts by plant), where reachable."""
+    out = {}
+    d = os.path.join(DATA, "cme_delivery"); os.makedirs(d, exist_ok=True)
+    try:
+        j = requests.get("https://markets.newyorkfed.org/api/rates/secured/sofr/last/30.json", headers=UA, timeout=30).json()
+        rows = [{"date": x["effectiveDate"], "sofr": x["percentRate"]} for x in j.get("refRates", [])]
+        import pandas as pd
+        f = os.path.join(d, "sofr.csv")
+        old = pd.read_csv(f) if os.path.exists(f) else pd.DataFrame(columns=["date", "sofr"])
+        pd.concat([old, pd.DataFrame(rows)]).drop_duplicates("date", keep="last").sort_values("date").to_csv(f, index=False)
+        out["sofr"] = rows[0] if rows else None
+    except Exception as ex:
+        out["sofr_error"] = str(ex)[:200]
+    hdr = dict(UA); hdr.update({"Accept": "*/*", "Referer": "https://www.cmegroup.com/clearing/operations-and-deliveries/registrar-reports.html"})
+    for u in ["https://www.cmegroup.com/delivery_reports/deliverable-commodities-under-registration.xls",
+              "https://www.cmegroup.com/delivery_reports/Deliverable_Commodities_Under_Registration.xls",
+              "https://www.cmegroup.com/delivery_reports/deliverable-commodities-under-registration.xlsx"]:
+        try:
+            r = requests.get(u, headers=hdr, timeout=(10, 60))
+            out[u] = {"status": r.status_code, "bytes": len(r.content), "ctype": r.headers.get("content-type"), "head": r.content[:8].hex()}
+            if r.status_code == 200 and len(r.content) > 2000 and r.content[:2] in (b"\xd0\xcf", b"PK"):
+                with open(os.path.join(d, "dcur_latest" + (".xlsx" if r.content[:2] == b"PK" else ".xls")), "wb") as fh: fh.write(r.content)
+                out["saved"] = u; break
+        except Exception as ex:
+            out[u] = {"error": str(ex)[:200]}
+    with open(os.path.join(d, "delivery_log.json"), "w") as fh: json.dump(out, fh, indent=1)
+    return out
+
 def probe_cme_options():
     """Check whether CME's public option settlement endpoints answer through curl_cffi (as the volume/OI feed does)."""
     from curl_cffi import requests as cr
@@ -2385,6 +2462,10 @@ def main(mode):
         probe_esr_token(); return
     if mode == "probe_esr_csv2":
         probe_esr_csv2(); return
+    if mode == "ams_agenergy":
+        print(json.dumps(ams_agenergy(), indent=1)); return
+    if mode == "delivery_data":
+        print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
     if mode == "climate_hist":
