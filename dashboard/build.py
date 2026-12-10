@@ -971,6 +971,21 @@ def _soyoil_delivery():
     for firm, loc, ter, now, prev, chg, pchg in REG:
         act = ACT.get(loc, (None, 0))
         rows.append({"id": "p-" + loc, "kind": "plant", "firm": firm, "loc": loc, "territory": ter, "now": now, "prev": prev, "changed": chg, "prev_date": pchg, "act": act[0], "delivered": act[1]})
+    # other crush plants in the region (not on the delivery-plant list), with the territory their town falls in
+    def _terr_of(stt, la, lo):
+        if stt == "IL" and la >= 38: return "Illinois"
+        if stt == "IN" and la >= 38: return "Eastern"
+        if stt == "KY" and la >= 38 and lo <= -84.82: return "Eastern"
+        if stt == "IA": return "Eastern Iowa" if lo >= -93.8333 else "Western"
+        if stt == "NE" and lo >= -97.0: return "Western"
+        if (stt == "MO" and la >= 38) or (stt == "KS" and la >= 38 and lo >= -97.0): return "Southwest"
+        if (stt == "MN" and la <= 45.1667) or (stt == "SD" and la <= 45.1667 and lo >= -97.0): return "Northern"
+        return None
+    cp_ = os.path.join(ROOT, "dashboard", "dlv_crush.json")
+    if os.path.exists(cp_):
+        for firm, loc, la, lo, src in json.load(open(cp_))["plants"]:
+            rows.append({"id": "c-" + firm + "|" + loc, "kind": "crush", "firm": firm, "loc": loc, "lat": la, "lon": lo,
+                         "territory": _terr_of(loc.split(", ")[-1], la, lo), "source": src})
     gp = os.path.join(ROOT, "dashboard", "dlv_geo.json")   # pre-projected map: territories, states, defining lines, plant positions
     if os.path.exists(gp):
         rows.append({"id": "geo", "kind": "geo", "geo": json.load(open(gp))})

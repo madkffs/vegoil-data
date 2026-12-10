@@ -1,5 +1,5 @@
-// Builds dashboard/dlv_geo.json: the pre-projected map for the soybean oil delivery card (states, territories, defining lines, plants).
-// Run from a folder with: npm i topojson-client topojson-simplify d3-geo @turf/bbox-clip us-atlas ; then: node dlv_geo_build.mjs dlv_geo.json
+// Builds dashboard/dlv_geo.json: the pre-projected map for the soybean oil delivery card (states, territories, defining lines, plants, other crush plants).
+// Run from a folder with: npm i topojson-client topojson-simplify d3-geo @turf/bbox-clip us-atlas ; then: node dlv_geo_build.mjs dlv_geo.json dlv_crush.json
 import fs from 'fs';
 import {feature} from 'topojson-client';
 import {presimplify, simplify, quantile} from 'topojson-simplify';
@@ -58,6 +58,8 @@ const PL={'Decatur, IL':[39.84,-88.95],'Des Moines, IA':[41.59,-93.62],'Frankfor
 'Camanche, IA':[41.79,-90.26],'Gilman, IL':[40.77,-87.99],'Brewster, MN':[43.70,-95.47],'Danville, IL':[40.12,-87.63],'Volga, SD':[44.32,-96.93],'Portage, IN':[41.58,-87.18]};
 const plants=Object.fromEntries(Object.entries(PL).map(([k,[la,lo]])=>[k,P(lo,la)]));
 const cities=[['Chicago',41.88,-87.63],['St. Louis',38.63,-90.2],['Minneapolis',44.98,-93.27]].map(([n,la,lo])=>[n,P(lo,la)]);
-const out={v:2,W,H,st,abbr:ABBR,lab,terr,tlab,lines,plants,cities};
+const CR=JSON.parse(fs.readFileSync(process.argv[3]||'/home/claude/vegoil-repo/dashboard/dlv_crush.json')).plants;
+const crush=Object.fromEntries(CR.map(([f,loc,la,lo])=>[f+'|'+loc,P(lo,la)]));
+const out={v:2,W,H,st,abbr:ABBR,lab,terr,tlab,lines,plants,cities,crush};
 fs.writeFileSync(process.argv[2],JSON.stringify(out));
 console.log('W',W,'H',H,'bytes',JSON.stringify(out).length,'states',st.length);
