@@ -256,6 +256,108 @@ def cme_volume_oi():
         df.to_csv(p, index=False)
     return len(rows)
 
+CME_DELIVERY_FILES = {
+    "receipts_shipments": "https://www.cmegroup.com/delivery_reports/daily-receipts-and-shipments.xls",
+    "under_registration": "https://www.cmegroup.com/delivery_reports/deliverable-commodities-under-registration.xls",
+    "issues_stops": "https://www.cmegroup.com/delivery_reports/IssuesAndStopsReport.pdf",
+    "issues_stops_mtd": "https://www.cmegroup.com/delivery_reports/IssuesAndStopsMTDReport.pdf",
+}
+
+def _soyoil_block_xls(path):
+    """Every sheet: the rows from a 'SOYBEAN OIL' header down to the next commodity header (or 40 rows), as text cells."""
+    import pandas as pd
+    out = []
+    sheets = pd.read_excel(path, sheet_name=None, header=None, dtype=str)
+    for name, df in sheets.items():
+        df = df.fillna("")
+        rows = [[str(c).strip() for c in r] for r in df.values.tolist()]
+        date_hint = next((" ".join(c for c in r if c) for r in rows[:8] if re.search(r"\d{1,2}/\d{1,2}/\d{2,4}|20\d\d", " ".join(r))), "")
+        i = 0
+        while i < len(rows):
+            line = " ".join(c for c in rows[i] if c)
+            if re.search(r"SOYBEAN\s+OIL|SOY\s*OIL", line, re.I) and not re.search(r"MEAL", line, re.I):
+                block = [rows[i]]
+                j = i + 1
+                while j < len(rows) and j < i + 40:
+                    nxt = " ".join(c for c in rows[j] if c)
+                    if re.search(r"^(CORN|WHEAT|SOYBEANS?\b(?!\s+OIL)|SOYBEAN MEAL|OATS|ROUGH RICE|ETHANOL|KC |HRW|SRW|MINI|SORGHUM)", nxt, re.I):
+                        break
+                    block.append(rows[j]); j += 1
+                out.append({"sheet": name, "date_hint": date_hint, "rows": [[c for c in r if c] for r in block if any(r)]})
+                i = j
+            else:
+                i += 1
+    return out
+
+def _soyoil_block_pdf(path):
+    """Text lines of the SOYBEAN OIL contract section(s) of a CME Issues and Stops PDF, plus the business date."""
+    import pdfplumber
+    lines = []
+    with pdfplumber.open(path) as pdf:
+        for pg in pdf.pages:
+            lines += (pg.extract_text() or "").splitlines()
+    bdate = next((m.group(1) for l in lines[:15] for m in [re.search(r"BUSINESS DATE:?\s*(\d{1,2}/\d{1,2}/\d{2,4})", l, re.I)] if m), "")
+    secs, cur = [], None
+    for l in lines:
+        if re.search(r"CONTRACT:", l, re.I):
+            if cur: secs.append(cur)
+            cur = {"header": l.strip(), "lines": []} if re.search(r"SOYBEAN OIL", l, re.I) else None
+            continue
+        if cur is not None:
+            cur["lines"].append(l.rstrip())
+    if cur: secs.append(cur)
+    for s in secs:
+        tot = [l for l in s["lines"] if re.match(r"\s*TOTAL", l, re.I)]
+        nums = [re.findall(r"[\d,]+", t) for t in tot]
+        s["total_lines"] = tot
+        s["totals"] = [[int(x.replace(",", "")) for x in n if x.replace(",", "").isdigit()] for n in nums]
+    return {"business_date": bdate, "sections": secs}
+
+def cme_delivery_reports():
+    """CME registrar (soybean oil receipts registered/cancelled/outstanding) and CBOT Issues & Stops (soybean oil notices).
+    Keeps each distinct file under data/cme_delivery/raw and a parsed soybean oil log in data/cme_delivery/soyoil_log.json."""
+    from curl_cffi import requests as cr
+    import hashlib
+    base = os.path.join(DATA, "cme_delivery"); raw = os.path.join(base, "raw")
+    os.makedirs(raw, exist_ok=True)
+    logp = os.path.join(base, "soyoil_log.json")
+    log = json.load(open(logp)) if os.path.exists(logp) else []
+    seen = {e.get("sha256") for e in log}
+    stamp = dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")
+    status = {}
+    for key, url in CME_DELIVERY_FILES.items():
+        try:
+            r = cr.get(url, impersonate="chrome", timeout=60, headers={"Referer": "https://www.cmegroup.com/"})
+        except Exception as e:
+            status[key] = f"error {str(e)[:120]}"; continue
+        if r.status_code != 200 or len(r.content) < 500:
+            status[key] = f"http {r.status_code} {len(r.content)}b"; continue
+        sha = hashlib.sha256(r.content).hexdigest()
+        if sha in seen:
+            status[key] = "unchanged"; continue
+        ext = url.rsplit(".", 1)[-1]
+        fp = os.path.join(raw, f"{stamp[:10]}_{stamp[11:13]}{stamp[14:16]}_{key}.{ext}")
+        with open(fp, "wb") as fh: fh.write(r.content)
+        entry = {"fetched_utc": stamp, "report": key, "url": url, "file": os.path.relpath(fp, DATA), "sha256": sha}
+        try:
+            entry["soyoil"] = _soyoil_block_pdf(fp) if ext == "pdf" else _soyoil_block_xls(fp)
+        except Exception as e:
+            entry["parse_error"] = str(e)[:200]
+        log.append(entry); seen.add(sha)
+        status[key] = "new"
+    log = log[-600:]
+    with open(logp, "w") as fh: json.dump(log, fh, indent=1, ensure_ascii=False)
+    latest = {}
+    for e in log:
+        latest[e["report"]] = e
+    with open(os.path.join(base, "soyoil_latest.json"), "w") as fh:
+        json.dump({"updated_utc": stamp, "status": status, "latest": latest}, fh, indent=1, ensure_ascii=False)
+    # keep raw files for 120 days
+    cutoff = (dt.datetime.utcnow() - dt.timedelta(days=120)).strftime("%Y-%m-%d")
+    for f in os.listdir(raw):
+        if f[:10] < cutoff: os.remove(os.path.join(raw, f))
+    return status
+
 def cot_agri(dataset="72hh-3qpy"):
     """CFTC disaggregated report for every agricultural market (commodity group AGRICULTURE), weekly, from mid-2024.
     72hh-3qpy = futures only; kh3c-gbw2 = futures and options combined (the figure most market commentary quotes)."""
@@ -2472,6 +2574,8 @@ def main(mode):
         print(json.dumps(climate_hist(), indent=1)[:3000]); return
     if mode == "usda_exports":
         print(usda_exports()); return
+    if mode == "cme_delivery":
+        print(json.dumps(cme_delivery_reports(), indent=1)); return
     if mode == "tanker":
         for name, fn in (("tc14_weekly", lambda: tc14_weekly(backfill=True)), ("optima_clean_daily", lambda: optima_clean_daily(backfill=True)), ("bunker_g20_history", bunker_g20_history), ("mabux_global", lambda: mabux_global(backfill=True))):
             try:
@@ -2651,6 +2755,12 @@ def main(mode):
             usda_exports()
     except Exception as e:
         status["errors"]["usda_exports"] = str(e)[:200]
+    # CME soybean oil registrar receipts and delivery notices: hourly (files change once or twice a day; unchanged files are skipped)
+    if mode in ("cme_delivery", "backfill", "daily") or dt.datetime.utcnow().minute < 15:
+        try:
+            status["cme_delivery"] = cme_delivery_reports()
+        except Exception as e:
+            status["errors"]["cme_delivery"] = str(e)[:200]
     marker = os.path.join(DATA, "daily_last_run.txt")
     today_s = dt.datetime.utcnow().strftime("%Y-%m-%d")
     last_daily = open(marker).read().strip() if os.path.exists(marker) else ""
