@@ -1,13 +1,9 @@
 {
- "run_utc": "2026-12-10 09:02",
+ "run_utc": "2026-12-10 15:57",
  "mode": "update",
  "errors": {
   "MWE=F": "no data",
-  "RS=F": "no data",
-  "investing_history": "BZ_2: no rows (HTTP 403)",
-  "bernama_cpo_curve": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "ec_taxud_vegoil": "taxud: no rows {\"2024\": [500, \"{\\n  \\\"error\\\" : \\\"Internal Server Error\\\",\\n  \\\"status\\\" : \\\"500\\\",\\n  \\\"message\\\" : \\\"An internal error occurred on the server.\\\",\\n  \\\"technicalErrorMessage\\\" : \\\"Ple",
-  "optima_clean_daily": "could not convert string to float: ''"
+  "RS=F": "no data"
  },
  "nabsa_rows": {
   "sailed": 789,
@@ -30,5 +26,5 @@
    "sailed_update: BAHIA BLANCA LDC GRAIN TERMINAL PUERTO GALVAN ARVIKA SAILED 04/12/2026 1.500,00 WHEAT ARGENTINA UGANDA LDC LDC"
   ]
  },
- "ok": 55
+ "ok": 58
 }
