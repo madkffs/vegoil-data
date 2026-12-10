@@ -1,0 +1,24 @@
+{
+ "sofr": {
+  "date": "2026-12-09",
+  "sofr": 3.91
+ },
+ "https://www.cmegroup.com/delivery_reports/deliverable-commodities-under-registration.xls": {
+  "status": 403,
+  "bytes": 602,
+  "ctype": "application/json",
+  "head": "7b226d6573736167"
+ },
+ "https://www.cmegroup.com/delivery_reports/Deliverable_Commodities_Under_Registration.xls": {
+  "status": 403,
+  "bytes": 602,
+  "ctype": "application/json",
+  "head": "7b226d6573736167"
+ },
+ "https://www.cmegroup.com/delivery_reports/deliverable-commodities-under-registration.xlsx": {
+  "status": 403,
+  "bytes": 602,
+  "ctype": "application/json",
+  "head": "7b226d6573736167"
+ }
+}
