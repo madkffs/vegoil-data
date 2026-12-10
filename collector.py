@@ -2527,9 +2527,9 @@ def main(mode):
     try:
         ulog = os.path.join(DATA, "usda", "usda_exports_log.json")
         last_u = json.load(open(ulog)).get("run", "") if os.path.exists(ulog) else ""
-        now = dt.datetime.utcnow()
-        release_slot = now.strftime("%Y-%m-%dT") + ("17" if now.weekday() in (0, 3) and now.hour >= 17 else "06")
-        if mode in ("backfill", "daily") or (now.hour >= 6 and last_u[:13] < release_slot):
+        now_u = dt.datetime.utcnow()
+        release_slot = now_u.strftime("%Y-%m-%dT") + ("17" if now_u.weekday() in (0, 3) and now_u.hour >= 17 else "06")
+        if mode in ("backfill", "daily") or (now_u.hour >= 6 and last_u[:13] < release_slot):
             usda_exports()
     except Exception as e:
         status["errors"]["usda_exports"] = str(e)[:200]
