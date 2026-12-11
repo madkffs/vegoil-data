@@ -157,7 +157,7 @@
  },
  "81268_STI QUEENS_OLEO DE SOJA": {
   "first_seen": "2026-11-19 01:15",
-  "section": "PROGRAMADOS",
+  "section": "ATRACADOS",
   "prog": "81268",
   "vessel": "STI QUEENS",
   "imo": "9707273",
@@ -168,8 +168,9 @@
   "product": "OLEO DE SOJA",
   "eta": "06/12/2026 08:00",
   "tons": 13915.0,
-  "last_seen": "2026-12-10 09:05",
-  "arrival": "05/12/2026 23:06"
+  "last_seen": "2026-12-11 08:04",
+  "arrival": "05/12/2026 23:06",
+  "berthed": "10/12/2026 15:35"
  },
  "81256_BANGLAR AGRAJATRA_OLEO DE SOJA": {
   "first_seen": "2026-11-19 01:15",
@@ -220,7 +221,7 @@
  },
  "81308_PS IMABARI_OLEO DE SOJA": {
   "first_seen": "2026-11-25 00:07",
-  "section": "ATRACADOS",
+  "section": "DESPACHADOS",
   "prog": "81308",
   "vessel": "PS IMABARI",
   "imo": "9908504",
@@ -231,9 +232,10 @@
   "product": "OLEO DE SOJA",
   "eta": "01/12/2026 00:00",
   "tons": 33000.0,
-  "last_seen": "2026-12-10 09:05",
+  "last_seen": "2026-12-11 08:04",
   "arrival": "03/12/2026 10:24",
-  "berthed": "07/12/2026 09:50"
+  "berthed": "07/12/2026 09:50",
+  "sailed": "10/12/2026 12:00"
  },
  "81344_JAG PRANESH_OLEO DE SOJA": {
   "first_seen": "2026-11-27 13:06",
@@ -248,7 +250,7 @@
   "product": "OLEO DE SOJA",
   "eta": "12/12/2026 07:00",
   "tons": 15050.0,
-  "last_seen": "2026-12-10 09:05"
+  "last_seen": "2026-12-11 08:04"
  },
  "81452_BOCHEM MUMBAI_OLEO DE SOJA": {
   "first_seen": "2026-12-10 09:05",
@@ -276,8 +278,8 @@
   "agency": "CARGONAVE",
   "terminal": "CATTALINI",
   "product": "OLEO DE SOJA",
-  "eta": "09/12/2026 01:00",
+  "eta": "12/12/2026 01:00",
   "tons": 3000.0,
-  "last_seen": "2026-12-10 09:05"
+  "last_seen": "2026-12-11 08:04"
  }
 }

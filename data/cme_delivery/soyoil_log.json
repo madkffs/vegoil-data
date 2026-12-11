@@ -361,5 +361,370 @@
     }
    ]
   }
+ },
+ {
+  "fetched_utc": "2026-12-11T08:04Z",
+  "report": "receipts_shipments",
+  "url": "https://www.cmegroup.com/delivery_reports/daily-receipts-and-shipments.xls",
+  "file": "cme_delivery/raw/2026-12-11_0804_receipts_shipments.xls",
+  "sha256": "1a6c87a1d4fabf579e2ef4d50cbea4c705b81e67393a2889f52be823a0f10318",
+  "soyoil": []
+ },
+ {
+  "fetched_utc": "2026-12-11T08:04Z",
+  "report": "under_registration",
+  "url": "https://www.cmegroup.com/delivery_reports/deliverable-commodities-under-registration.xls",
+  "file": "cme_delivery/raw/2026-12-11_0804_under_registration.xls",
+  "sha256": "df38f84b138be0abbe5197bf3e125e3dc39a416db5d05cc8c7791405d87b063e",
+  "soyoil": [
+   {
+    "sheet": "CBOT",
+    "date_hint": "Report as of 4:00 pm on: 12/10/2026",
+    "rows": [
+     [
+      "SOYBEAN OIL FUTURES",
+      "Previous"
+     ],
+     [
+      "Firm",
+      "Location",
+      "EASTERN",
+      "EASTERN IOWA",
+      "ILLINOIS",
+      "NORTHERN",
+      "SOUTHWEST",
+      "WESTERN",
+      "Date",
+      "Balance",
+      "Date"
+     ],
+     [
+      "ARCHER DANIELS MIDLAND CO.",
+      "DECATUR, IL",
+      "0",
+      "2024-08-22 00:00:00",
+      "10",
+      "2024-07-01 00:00:00"
+     ],
+     [
+      "DES MOINES, IA",
+      "0",
+      "2025-08-14 00:00:00",
+      "39",
+      "2025-07-18 00:00:00"
+     ],
+     [
+      "FRANKFORT, IN",
+      "0",
+      "2013-06-21 00:00:00",
+      "20",
+      "2013-05-01 00:00:00"
+     ],
+     [
+      "LINCOLN, NE",
+      "129",
+      "2026-12-10 00:00:00",
+      "92",
+      "2026-12-09 00:00:00"
+     ],
+     [
+      "MEXICO, MO",
+      "0",
+      "2025-05-01 00:00:00",
+      "125",
+      "2025-03-10 00:00:00"
+     ],
+     [
+      "QUINCY, IL",
+      "0",
+      "2025-05-01 00:00:00",
+      "251",
+      "2025-01-06 00:00:00"
+     ],
+     [
+      "AG PROCESSING",
+      "DAWSON, MN",
+      "0",
+      "2020-12-07 00:00:00",
+      "3",
+      "2014-08-20 00:00:00"
+     ],
+     [
+      "MASON CITY, IA",
+      "0",
+      "2020-12-02 00:00:00",
+      "1",
+      "2013-06-13 00:00:00"
+     ],
+     [
+      "OMAHA, NE",
+      "0",
+      "2017-12-14 00:00:00",
+      "5",
+      "2016-12-01 00:00:00"
+     ],
+     [
+      "SERGEANT BLUFF, IA",
+      "0",
+      "2021-01-08 00:00:00",
+      "3",
+      "2019-08-05 00:00:00"
+     ],
+     [
+      "EMMETSBURG, IA",
+      "0",
+      "2026-07-16 00:00:00",
+      "1",
+      "2026-07-10 00:00:00"
+     ],
+     [
+      "SHELDON, IA",
+      "0",
+      "2021-01-08 00:00:00",
+      "4",
+      "2017-12-07 00:00:00"
+     ],
+     [
+      "ADM GRAIN COMPANY",
+      "MANKATO, MN",
+      "0",
+      "2026-04-17 00:00:00",
+      "4",
+      "2025-04-17 00:00:00"
+     ],
+     [
+      "BUNGE NORTH AMERICA (EAST), INC.",
+      "DECATUR, IN",
+      "0",
+      "2022-03-03 00:00:00",
+      "3",
+      "2021-09-03 00:00:00"
+     ],
+     [
+      "LOGANSPORT, IN",
+      "0",
+      "2011-10-14 00:00:00",
+      "1",
+      "2011-10-13 00:00:00"
+     ],
+     [
+      "BUNGE NORTH AMERICA, INC.",
+      "GIBSON CITY, IL",
+      "0",
+      "2026-03-03 00:00:00",
+      "8",
+      "2022-09-27 00:00:00"
+     ],
+     [
+      "BUNGE NORTH AMERICA (OPD WEST)",
+      "EMPORIA, KS",
+      "0",
+      "2020-08-06 00:00:00",
+      "1",
+      "2017-05-03 00:00:00"
+     ],
+     [
+      "CARGILL, INC.",
+      "ACKLEY, IA",
+      "0",
+      "2026-12-09 00:00:00",
+      "20",
+      "2026-09-28 00:00:00"
+     ],
+     [
+      "BUFFALO, IA",
+      "0",
+      "2014-07-17 00:00:00",
+      "9",
+      "2014-05-27 00:00:00"
+     ],
+     [
+      "CEDAR RAPIDS(E), IA",
+      "0",
+      "2004-02-26 00:00:00",
+      "1",
+      "2004-02-20 00:00:00"
+     ],
+     [
+      "LAFAYETTE, IN",
+      "0",
+      "2024-07-12 00:00:00",
+      "3",
+      "2024-07-10 00:00:00"
+     ],
+     [
+      "IOWA FALLS, IA",
+      "0",
+      "2014-08-21 00:00:00",
+      "1",
+      "2014-05-14 00:00:00"
+     ],
+     [
+      "CREVE COEUR, IL",
+      "198",
+      "2026-12-09 00:00:00",
+      "437",
+      "2026-12-04 00:00:00"
+     ],
+     [
+      "KANSAS CITY, MO",
+      "0",
+      "2020-12-11 00:00:00",
+      "4",
+      "2015-12-08 00:00:00"
+     ],
+     [
+      "CAMANCHE, IA",
+      "3",
+      "2026-12-07 00:00:00",
+      "6",
+      "2026-12-04 00:00:00"
+     ],
+     [
+      "INCOBRASA INDUSTRIES, LTD",
+      "GILMAN, IL",
+      "0",
+      "2026-04-23 00:00:00",
+      "50",
+      "2024-10-09 00:00:00"
+     ],
+     [
+      "MINNESOTA SOYBEAN PROCESSORS",
+      "BREWSTER, MN",
+      "0",
+      "2026-06-12 00:00:00",
+      "334",
+      "2026-02-26 00:00:00"
+     ],
+     [
+      "BUNGE MILLING INC.",
+      "DANVILLE, IL",
+      "0",
+      "2014-07-16 00:00:00",
+      "271",
+      "2014-07-01 00:00:00"
+     ],
+     [
+      "SOUTH DAKOTA SOYBEAN PROCESSORS",
+      "VOLGA, SD",
+      "1",
+      "2026-11-02 00:00:00",
+      "56",
+      "2026-10-09 00:00:00"
+     ],
+     [
+      "ZEELAND FARM SERVICES INC",
+      "PORTAGE, IN",
+      "0",
+      "2014-09-10 00:00:00",
+      "33",
+      "2014-09-03 00:00:00"
+     ],
+     [
+      "Totals",
+      "0",
+      "3",
+      "198",
+      "1",
+      "0",
+      "129"
+     ],
+     [
+      "Total Outstanding",
+      "331"
+     ],
+     [
+      "Ratios:",
+      "12/04/2026",
+      "0.000",
+      "0.318",
+      "1.034",
+      "4.201",
+      "0.000",
+      "0.970"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "fetched_utc": "2026-12-11T08:04Z",
+  "report": "issues_stops",
+  "url": "https://www.cmegroup.com/delivery_reports/IssuesAndStopsReport.pdf",
+  "file": "cme_delivery/raw/2026-12-11_0804_issues_stops.pdf",
+  "sha256": "cf038e8175d3383d85577501516679e61abe168713a49c5af019fe8125cc1027",
+  "soyoil": {
+   "business_date": "12/10/2026",
+   "sections": [
+    {
+     "header": "CONTRACT: DECEMBER 2026 SOYBEAN OIL FUTURES",
+     "lines": [
+      "DELIVERY SETTLEMENT PRICE: 58.150000000 USD",
+      "NEXT AVAILABLE DATE: 12/10/2026",
+      "INTENT DATE: 12/10/2026 DELIVERY DATE: 12/14/2026",
+      "FIRM NBR ORIG FIRM NAME ISSUED STOPPED",
+      "______________________________________________________________________________",
+      "210 HOUS TERM COMMODITIES 1",
+      "660 CUST JP MORGAN SECURITIES 40",
+      "895 CUST PLUS500US FINANCIAL 4",
+      "905 HOUS ADM INVESTOR SERVICE 37",
+      "______________________________________________________________________________",
+      "TOTAL: 41 41",
+      "MONTH TO DATE: 1,488"
+     ],
+     "total_lines": [
+      "TOTAL: 41 41"
+     ],
+     "totals": [
+      [
+       41,
+       41
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "fetched_utc": "2026-12-11T08:04Z",
+  "report": "issues_stops_mtd",
+  "url": "https://www.cmegroup.com/delivery_reports/IssuesAndStopsMTDReport.pdf",
+  "file": "cme_delivery/raw/2026-12-11_0804_issues_stops_mtd.pdf",
+  "sha256": "412072a76f7bdd55834227411fef67798e27999f92734177a6b9f37ad4563616",
+  "soyoil": {
+   "business_date": "12/10/2026",
+   "sections": [
+    {
+     "header": "CONTRACT: DECEMBER 2026 SOYBEAN OIL FUTURES",
+     "lines": [
+      "INTENT DATE DAILY TOTAL CUMULATIVE",
+      "_____________________________________________________________________",
+      "11/27/2026 402 402",
+      "11/30/2026 323 725",
+      "DLV630-T CME CLEARING - CHICAGO BOARD OF TRADE",
+      "BUSINESS DATE: 12/10/2026 MONTH TO DATE ISSUES AND STOPS RUN DATE: 12/10/2026",
+      "PRODUCT GROUP: GRAINS RUN TIME: 08:07:30PM"
+     ],
+     "total_lines": [],
+     "totals": []
+    },
+    {
+     "header": "CONTRACT: DECEMBER 2026 SOYBEAN OIL FUTURES",
+     "lines": [
+      "INTENT DATE DAILY TOTAL CUMULATIVE",
+      "_____________________________________________________________________",
+      "12/01/2026 103 828",
+      "12/02/2026 57 885",
+      "12/03/2026 4 889",
+      "12/04/2026 1 890",
+      "12/07/2026 300 1,190",
+      "12/09/2026 257 1,447",
+      "12/10/2026 41 1,488"
+     ],
+     "total_lines": [],
+     "totals": []
+    }
+   ]
+  }
  }
 ]

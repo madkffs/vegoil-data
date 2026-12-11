@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-10T13:19Z",
+ "updated_utc": "2026-12-11T08:04Z",
  "status": {
   "receipts_shipments": "new",
   "under_registration": "new",
@@ -8,23 +8,23 @@
  },
  "latest": {
   "receipts_shipments": {
-   "fetched_utc": "2026-12-10T13:19Z",
+   "fetched_utc": "2026-12-11T08:04Z",
    "report": "receipts_shipments",
    "url": "https://www.cmegroup.com/delivery_reports/daily-receipts-and-shipments.xls",
-   "file": "cme_delivery/raw/2026-12-10_1319_receipts_shipments.xls",
-   "sha256": "4d8b1fab256957da604a1b0e280df0405ddeb20992ed98bab215c5477f887e64",
+   "file": "cme_delivery/raw/2026-12-11_0804_receipts_shipments.xls",
+   "sha256": "1a6c87a1d4fabf579e2ef4d50cbea4c705b81e67393a2889f52be823a0f10318",
    "soyoil": []
   },
   "under_registration": {
-   "fetched_utc": "2026-12-10T13:19Z",
+   "fetched_utc": "2026-12-11T08:04Z",
    "report": "under_registration",
    "url": "https://www.cmegroup.com/delivery_reports/deliverable-commodities-under-registration.xls",
-   "file": "cme_delivery/raw/2026-12-10_1319_under_registration.xls",
-   "sha256": "486a8aa26a06146c628183f57d968018f0b07765e652d6be87e14ce30b12c50a",
+   "file": "cme_delivery/raw/2026-12-11_0804_under_registration.xls",
+   "sha256": "df38f84b138be0abbe5197bf3e125e3dc39a416db5d05cc8c7791405d87b063e",
    "soyoil": [
     {
      "sheet": "CBOT",
-     "date_hint": "Report as of 4:00 pm on: 12/09/2026",
+     "date_hint": "Report as of 4:00 pm on: 12/10/2026",
      "rows": [
       [
        "SOYBEAN OIL FUTURES",
@@ -67,10 +67,10 @@
       ],
       [
        "LINCOLN, NE",
+       "129",
+       "2026-12-10 00:00:00",
        "92",
-       "2026-12-09 00:00:00",
-       "0",
-       "2025-05-15 00:00:00"
+       "2026-12-09 00:00:00"
       ],
       [
        "MEXICO, MO",
@@ -272,11 +272,11 @@
        "198",
        "1",
        "0",
-       "92"
+       "129"
       ],
       [
        "Total Outstanding",
-       "294"
+       "331"
       ],
       [
        "Ratios:",
@@ -293,36 +293,37 @@
    ]
   },
   "issues_stops": {
-   "fetched_utc": "2026-12-10T13:19Z",
+   "fetched_utc": "2026-12-11T08:04Z",
    "report": "issues_stops",
    "url": "https://www.cmegroup.com/delivery_reports/IssuesAndStopsReport.pdf",
-   "file": "cme_delivery/raw/2026-12-10_1319_issues_stops.pdf",
-   "sha256": "30cd3e80ed3511501ef92d79c62b02d1734665348c05decb9194af0d34c4734d",
+   "file": "cme_delivery/raw/2026-12-11_0804_issues_stops.pdf",
+   "sha256": "cf038e8175d3383d85577501516679e61abe168713a49c5af019fe8125cc1027",
    "soyoil": {
-    "business_date": "12/09/2026",
+    "business_date": "12/10/2026",
     "sections": [
      {
       "header": "CONTRACT: DECEMBER 2026 SOYBEAN OIL FUTURES",
       "lines": [
-       "DELIVERY SETTLEMENT PRICE: 57.640000000 USD",
-       "NEXT AVAILABLE DATE: 12/09/2026",
-       "INTENT DATE: 12/09/2026 DELIVERY DATE: 12/11/2026",
+       "DELIVERY SETTLEMENT PRICE: 58.150000000 USD",
+       "NEXT AVAILABLE DATE: 12/10/2026",
+       "INTENT DATE: 12/10/2026 DELIVERY DATE: 12/14/2026",
        "FIRM NBR ORIG FIRM NAME ISSUED STOPPED",
        "______________________________________________________________________________",
-       "660 CUST JP MORGAN SECURITIES 254",
-       "895 CUST PLUS500US FINANCIAL 28 3",
-       "905 HOUS ADM INVESTOR SERVICE 229",
+       "210 HOUS TERM COMMODITIES 1",
+       "660 CUST JP MORGAN SECURITIES 40",
+       "895 CUST PLUS500US FINANCIAL 4",
+       "905 HOUS ADM INVESTOR SERVICE 37",
        "______________________________________________________________________________",
-       "TOTAL: 257 257",
-       "MONTH TO DATE: 1,447"
+       "TOTAL: 41 41",
+       "MONTH TO DATE: 1,488"
       ],
       "total_lines": [
-       "TOTAL: 257 257"
+       "TOTAL: 41 41"
       ],
       "totals": [
        [
-        257,
-        257
+        41,
+        41
        ]
       ]
      }
@@ -330,13 +331,13 @@
    }
   },
   "issues_stops_mtd": {
-   "fetched_utc": "2026-12-10T13:19Z",
+   "fetched_utc": "2026-12-11T08:04Z",
    "report": "issues_stops_mtd",
    "url": "https://www.cmegroup.com/delivery_reports/IssuesAndStopsMTDReport.pdf",
-   "file": "cme_delivery/raw/2026-12-10_1319_issues_stops_mtd.pdf",
-   "sha256": "9de23a72468eaaad94d94ca51373422e270a010d753506fcc8fa8d17596ef72a",
+   "file": "cme_delivery/raw/2026-12-11_0804_issues_stops_mtd.pdf",
+   "sha256": "412072a76f7bdd55834227411fef67798e27999f92734177a6b9f37ad4563616",
    "soyoil": {
-    "business_date": "12/09/2026",
+    "business_date": "12/10/2026",
     "sections": [
      {
       "header": "CONTRACT: DECEMBER 2026 SOYBEAN OIL FUTURES",
@@ -345,13 +346,9 @@
        "_____________________________________________________________________",
        "11/27/2026 402 402",
        "11/30/2026 323 725",
-       "12/01/2026 103 828",
-       "12/02/2026 57 885",
-       "12/03/2026 4 889",
-       "12/04/2026 1 890",
        "DLV630-T CME CLEARING - CHICAGO BOARD OF TRADE",
-       "BUSINESS DATE: 12/09/2026 MONTH TO DATE ISSUES AND STOPS RUN DATE: 12/09/2026",
-       "PRODUCT GROUP: GRAINS RUN TIME: 08:07:36PM"
+       "BUSINESS DATE: 12/10/2026 MONTH TO DATE ISSUES AND STOPS RUN DATE: 12/10/2026",
+       "PRODUCT GROUP: GRAINS RUN TIME: 08:07:30PM"
       ],
       "total_lines": [],
       "totals": []
@@ -361,8 +358,13 @@
       "lines": [
        "INTENT DATE DAILY TOTAL CUMULATIVE",
        "_____________________________________________________________________",
+       "12/01/2026 103 828",
+       "12/02/2026 57 885",
+       "12/03/2026 4 889",
+       "12/04/2026 1 890",
        "12/07/2026 300 1,190",
-       "12/09/2026 257 1,447"
+       "12/09/2026 257 1,447",
+       "12/10/2026 41 1,488"
       ],
       "total_lines": [],
       "totals": []

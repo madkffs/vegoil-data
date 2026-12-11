@@ -1,25 +1,8 @@
 {
- "fetched_utc": "2026-12-10 09:05",
+ "fetched_utc": "2026-12-11 08:04",
  "rows": [
   {
    "section": "ATRACADOS",
-   "prog": "81308",
-   "vessel": "PS IMABARI",
-   "imo": "9908504",
-   "berth": "144",
-   "direction": "Exp",
-   "agency": "FERTIMPORT",
-   "terminal": "CATTALINI",
-   "product": "OLEO DE SOJA",
-   "arrival": "03/12/2026 10:24",
-   "berthed": "07/12/2026 09:50",
-   "etb": null,
-   "eta": null,
-   "sailed": null,
-   "tons": 33000.0
-  },
-  {
-   "section": "PROGRAMADOS",
    "prog": "81268",
    "vessel": "STI QUEENS",
    "imo": "9707273",
@@ -29,28 +12,11 @@
    "terminal": "CATTALINI",
    "product": "OLEO DE SOJA",
    "arrival": "05/12/2026 23:06",
-   "berthed": null,
-   "etb": "",
+   "berthed": "10/12/2026 15:35",
+   "etb": null,
    "eta": null,
    "sailed": null,
    "tons": 13915.0
-  },
-  {
-   "section": "ESPERADOS",
-   "prog": "81452",
-   "vessel": "BOCHEM MUMBAI",
-   "imo": "9565637",
-   "berth": "144",
-   "direction": "Exp",
-   "agency": "TRANSATLANTICA",
-   "terminal": "CATTALINI",
-   "product": "OLEO DE SOJA",
-   "arrival": null,
-   "berthed": null,
-   "etb": null,
-   "eta": "15/12/2026 08:00",
-   "sailed": null,
-   "tons": 6500.0
   },
   {
    "section": "ESPERADOS",
@@ -82,9 +48,26 @@
    "arrival": null,
    "berthed": null,
    "etb": null,
-   "eta": "09/12/2026 01:00",
+   "eta": "12/12/2026 01:00",
    "sailed": null,
    "tons": 3000.0
+  },
+  {
+   "section": "DESPACHADOS",
+   "prog": "81308",
+   "vessel": "PS IMABARI",
+   "imo": "9908504",
+   "berth": "144",
+   "direction": "Exp",
+   "agency": "FERTIMPORT",
+   "terminal": "CATTALINI",
+   "product": "OLEO DE SOJA",
+   "arrival": "03/12/2026 10:24",
+   "berthed": null,
+   "etb": null,
+   "eta": null,
+   "sailed": "10/12/2026 12:00",
+   "tons": 33000.0
   }
  ]
 }
