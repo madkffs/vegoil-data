@@ -1,13 +1,5 @@
 {
- "run": "2026-12-10T14:14Z",
+ "run": "2026-12-11T06:13Z",
  "fgis_2026": 13817,
- "esr_latest": "2026-12-03",
- "soybeans|14|Commodity/WeekEnding|05/08/2025": [
-  200,
-  "Commodity,WeekEndingDate(WeekNumber),ReportingMarketingYearName,CountryName(CountryCode),WeekendingDate,WeekNumber,CommodityCode,CountryName,CountryCode2,GrossNewSales,NetSales,WeeklyExports,OutstandingSales,AccumulatedExports,TotalCommitment,NextMYNetSales,NextMYOutstandingSales,TotalGrossNewSales,"
- ],
- "soymeal|15|Commodity/WeekEnding|05/08/2025": [
-  200,
-  "Commodity,WeekEndingDate(WeekNumber),ReportingMarketingYearName,CountryName(CountryCode),WeekendingDate,WeekNumber,CommodityCode,CountryName,CountryCode2,GrossNewSales,NetSales,WeeklyExports,OutstandingSales,AccumulatedExports,TotalCommitment,NextMYNetSales,NextMYOutstandingSales,TotalGrossNewSales,"
- ]
+ "esr": "failed: HTTPSConnectionPool(host='esrqs.fas.usda.gov', port=443): Max retries exceeded with url: /api/lookups/ActiveCountries (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
 }
