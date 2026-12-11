@@ -1,5 +1,5 @@
 {
- "run": "2026-12-11T06:13Z",
+ "run": "2026-12-11T06:41Z",
  "fgis_2026": 13817,
  "esr": "failed: HTTPSConnectionPool(host='esrqs.fas.usda.gov', port=443): Max retries exceeded with url: /api/lookups/ActiveCountries (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
 }
