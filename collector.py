@@ -1062,7 +1062,7 @@ MONTHS_EN = {m: i for i, m in enumerate(["January", "February", "March", "April"
 def pfl_rin_recap():
     """PFL Petroleum's public weekly RIN recap (Mondays): daily D4 and D6 RIN closes, LCFS credits and Argo ethanol for the prior week.
     Appends to data/rins/pfl_daily.csv (date, d4, d6, lcfs, ethanol, source)."""
-    import pdfplumber, io, csv
+    import csv
     d = os.path.join(DATA, "rins"); os.makedirs(d, exist_ok=True)
     path = os.path.join(d, "pfl_daily.csv")
     have = {}
@@ -1078,32 +1078,13 @@ def pfl_rin_recap():
             continue
         if r.status_code != 200 or r.content[:4] != b"%PDF":
             continue
-        with pdfplumber.open(io.BytesIO(r.content)) as pdf:
-            txt = " ".join((p.extract_text() or "") for p in pdf.pages[:2])
-        txt = re.sub(r"\s+", " ", txt)
-        m = re.search(r"(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}) to (?:(January|February|March|April|May|June|July|August|September|October|November|December) )?(\d{1,2}), (\d{4})", txt)
-        if not m: continue
-        y = int(m.group(5)); start = dt.date(y, MONTHS_EN[m.group(1)], int(m.group(2)))
-        if start > day: start = start.replace(year=y - 1)
-        days = {"Monday": 0, "Tuesday": 1, "Wednesday": 2, "Thursday": 3, "Friday": 4}
-        # split the narrative into sentences/paragraph chunks per weekday
-        parts = re.split(r"(?=\b(?:on|On) (?:a |an )?[^.]{0,40}?(?:Monday|Tuesday|Wednesday|Thursday|Friday) of last week)", txt)
-        cur = None
-        vals = {}
-        for p in re.split(r"(?<=[.])\s+", txt):
-            wd = re.search(r"\b(Monday|Tuesday|Wednesday|Thursday|Friday) of last week", p)
-            if wd: cur = wd.group(1)
-            if cur is None: continue
-            rec = vals.setdefault(cur, {})
-            for key, pat in (("d4", r"D4 RINs? closed(?: out the day(?: \(and the week\))?)? at \$([\d.]+)"), ("d6", r"D6 RINs? closed(?: out the day(?: \(and the week\))?)? at \$([\d.]+)"),
-                             ("lcfs", r"LCFS credits in California closed(?: out the day(?: \(and the week\))?)?,? at \$([\d.]+)"), ("ethanol", r"Ethanol at Argo closed(?: out the day(?: \(and the week\))?)?(?: on \w+ of last week)? at \$([\d.]+)")):
-                mm = re.search(pat, p, re.I)
-                if mm and key not in rec: rec[key] = float(mm.group(1))
-        for wd, rec in vals.items():
-            date = start + dt.timedelta(days=days[wd])
-            if rec.get("d4") or rec.get("d6"):
-                have[date.isoformat()] = {"date": date.isoformat(), "d4": rec.get("d4", ""), "d6": rec.get("d6", ""), "lcfs": rec.get("lcfs", ""), "ethanol": rec.get("ethanol", ""), "source": u}
-                got += 1
+        try:
+            rows, txt = _pfl_parse(r.content)
+        except Exception:
+            continue
+        for k_, rec in rows.items():
+            have[k_] = {"date": k_, "d4": rec.get("d4", ""), "d6": rec.get("d6", ""), "lcfs": rec.get("lcfs", ""), "ethanol": rec.get("ethanol", ""), "source": u}
+            got += 1
     if have:
         with open(path, "w", newline="") as fh:
             w = csv.DictWriter(fh, fieldnames=["date", "d4", "d6", "lcfs", "ethanol", "source"]); w.writeheader()
@@ -1114,27 +1095,54 @@ def pfl_rin_recap():
 PFL_PATS = (("d4", r"D4 RINs? (?:closed|settled|finished|ended)[^$.]{0,60}?\$([\d.]+)"), ("d6", r"D6 RINs? (?:closed|settled|finished|ended)[^$.]{0,60}?\$([\d.]+)"),
             ("lcfs", r"LCFS credits in California (?:closed|settled|finished|ended)[^$.]{0,60}?\$([\d.]+)"), ("ethanol", r"Ethanol at Argo (?:closed|settled|finished|ended)[^$.]{0,60}?\$([\d.]+)"))
 
-def _pfl_parse(content):
-    """Daily closes from one PFL RIN recap PDF: {date: {d4, d6, lcfs, ethanol}} plus the extracted text."""
-    import pdfplumber, io
-    with pdfplumber.open(io.BytesIO(content)) as pdf:
-        txt = " ".join((p.extract_text() or "") for p in pdf.pages[:3])
-    txt = re.sub(r"\s+", " ", txt)
-    m = re.search(r"(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}),? (?:\d{4} )?(?:to|-|–|through) (?:(January|February|March|April|May|June|July|August|September|October|November|December) )?(\d{1,2}),? (\d{4})", txt)
+FRAC = {"½": 0.5, "1/2": 0.5, "¼": 0.25, "1/4": 0.25, "¾": 0.75, "3/4": 0.75}
+_PX = re.compile(r"\$\s?(?P<d>\d+(?:\.\d+)?)(?:\s+and\s+(?P<fd>½|¼|¾|1/2|1/4|3/4)(?:\s+of\s+a)?)?\s*(?:cents?\s+)?per RIN"
+                 r"|(?<![\$\d.])(?P<c>\d+(?:\.\d+)?)(?:\s+and\s+(?P<fc>½|¼|¾|1/2|1/4|3/4)(?:\s+of\s+a)?)?\s+cents?\s+per RIN", re.I)
+
+def _pfl_rin_price(seg):
+    """The closing price in one D4 or D6 clause: '$1.90 per RIN', '$0.93 cents per RIN', '$1.01 and ½ cents per RIN',
+    '81 cents per RIN', '81 and ½ of a cent per RIN'. An intraday high or low quoted first is skipped in favour of the
+    price followed by the day's change."""
+    found = []
+    for m in _PX.finditer(seg):
+        if m.group("d") is not None:
+            v = float(m.group("d")) + FRAC.get(m.group("fd") or "", 0) / 100
+        else:
+            v = (float(m.group("c")) + FRAC.get(m.group("fc") or "", 0)) / 100
+        tail = seg[m.end():m.end() + 25].lower()
+        found.append((v, bool(re.match(r"\s*[,.]?\s*(up|down|no change|flat|unchanged|even|$)", tail))))
+    if not found:
+        return None
+    for v, ok in found:
+        if ok:
+            return round(v, 4)
+    return round(found[0][0], 4)
+
+def _pfl_parse_text(txt):
+    """Daily closes from the text of one PFL RIN recap: {date: {d4, d6, lcfs, ethanol}}."""
+    m = re.search(r"(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}),? (?:\d{4},? )?(?:to|-|–|through) (?:(January|February|March|April|May|June|July|August|September|October|November|December) )?(\d{1,2}),? (\d{4})", txt, re.I)
     if not m:
-        return {}, txt
-    y = int(m.group(5)); start = dt.date(y, MONTHS_EN[m.group(1)], int(m.group(2)))
-    end_m = MONTHS_EN[m.group(3)] if m.group(3) else MONTHS_EN[m.group(1)]
+        return {}
+    y = int(m.group(5)); mo = lambda s_: MONTHS_EN[s_[0].upper() + s_[1:].lower()]
+    start = dt.date(y, mo(m.group(1)), int(m.group(2)))
+    end_m = mo(m.group(3)) if m.group(3) else mo(m.group(1))
     if start > dt.date(y, end_m, int(m.group(4))):
         start = start.replace(year=y - 1)
     days = {"Monday": 0, "Tuesday": 1, "Wednesday": 2, "Thursday": 3, "Friday": 4}
     cur, vals = None, {}
-    for p in re.split(r"(?<=[.])\s+", txt):
+    for p in re.split(r"(?<=[.])\s+(?=[A-Z])", txt[m.end():]):
         wd = re.search(r"\b(Monday|Tuesday|Wednesday|Thursday|Friday) of (?:last|the) week", p) or re.search(r"\b[Oo]n (?:a |an )?(?:\w+ )?(Monday|Tuesday|Wednesday|Thursday|Friday)\b", p)
         if wd: cur = wd.group(1)
         if cur is None: continue
         rec = vals.setdefault(cur, {})
-        for key, pat in PFL_PATS:
+        for key, lab in (("d4", "D4"), ("d6", "D6")):
+            mm = re.search(lab + r" RINs? (?:closed|settled|finished|ended)", p, re.I)
+            if mm and key not in rec:
+                seg = p[mm.end():]
+                cut = re.search(r"\b(?:D4|D6) RIN|LCFS|Ethanol at Argo", seg, re.I)
+                v = _pfl_rin_price(seg[:cut.start()] if cut else seg)
+                if v is not None and 0.05 < v < 5: rec[key] = v
+        for key, pat in PFL_PATS[2:]:
             mm = re.search(pat, p, re.I)
             if mm and key not in rec:
                 try: rec[key] = float(mm.group(1).rstrip("."))
@@ -1143,7 +1151,15 @@ def _pfl_parse(content):
     for wd, rec in vals.items():
         if rec.get("d4") or rec.get("d6"):
             out[(start + dt.timedelta(days=days[wd])).isoformat()] = rec
-    return out, txt
+    return out
+
+def _pfl_parse(content):
+    """Daily closes from one PFL RIN recap PDF, plus the extracted text."""
+    import pdfplumber, io
+    with pdfplumber.open(io.BytesIO(content)) as pdf:
+        txt = " ".join((p.extract_text() or "") for p in pdf.pages[:3])
+    txt = re.sub(r"\s+", " ", txt)
+    return _pfl_parse_text(txt), txt
 
 def pfl_rin_backfill(since="2024-01-01", max_pdfs=220):
     """One-off history for data/rins/pfl_daily.csv: lists PFL's RIN recap PDFs (WordPress media search, then a Monday/Tuesday
@@ -1204,6 +1220,32 @@ def pfl_rin_backfill(since="2024-01-01", max_pdfs=220):
                 "rows": len(have), "earliest": min(have) if have else None, "added_last_run": got, "fetched_last_run": n})
     json.dump(stt, open(sp, "w"), indent=0)
     return {"added": got, "fetched": n, "rows": len(have), "earliest": stt["earliest"], "done": stt["done"]}
+
+def pfl_reparse(since="2026-01-01"):
+    """Download again every PFL recap behind rows dated from `since`, parse it with the current parser and overwrite those rows."""
+    import csv
+    d = os.path.join(DATA, "rins"); path = os.path.join(d, "pfl_daily.csv"); os.makedirs(os.path.join(d, "pfl_text"), exist_ok=True)
+    have = {r["date"]: r for r in csv.DictReader(open(path))}
+    urls = sorted({r["source"] for r in have.values() if r["date"] >= since and r.get("source")})
+    n = changed = 0
+    for u in urls:
+        try:
+            r = requests.get(u, headers=UA, timeout=30)
+            if r.status_code != 200 or r.content[:4] != b"%PDF": continue
+            rows, txt = _pfl_parse(r.content)
+        except Exception:
+            continue
+        n += 1
+        open(os.path.join(d, "pfl_text", os.path.basename(u)[:-4] + ".txt"), "w").write(u + "\n" + txt[:20000])
+        for k_, rec in rows.items():
+            new = {"date": k_, "d4": rec.get("d4", ""), "d6": rec.get("d6", ""), "lcfs": rec.get("lcfs", ""), "ethanol": rec.get("ethanol", ""), "source": u}
+            old = have.get(k_)
+            if not old or any(str(old.get(f, "")) != str(new[f]) for f in ("d4", "d6")): changed += 1
+            have[k_] = new
+    with open(path, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=["date", "d4", "d6", "lcfs", "ethanol", "source"]); w.writeheader()
+        for k_ in sorted(have): w.writerow({f: have[k_].get(f, "") for f in ["date", "d4", "d6", "lcfs", "ethanol", "source"]})
+    return {"recaps": n, "of": len(urls), "rows_changed": changed, "rows": len(have)}
 
 def bernama_cpo_curve():
     """Bursa Malaysia CPO futures settlements by contract month, parsed from Bernama's daily 'CPO Futures End ...' close articles.
@@ -2673,6 +2715,8 @@ def main(mode):
             except Exception as e:
                 print(name, "failed", e)
         return
+    if mode == "pfl_reparse":
+        print(pfl_reparse()); return
     if mode == "pfl_backfill":
         print(pfl_rin_backfill(max_pdfs=700)); return
     if mode == "probe_pfl":
