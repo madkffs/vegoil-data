@@ -2674,7 +2674,7 @@ def main(mode):
                 print(name, "failed", e)
         return
     if mode == "pfl_backfill":
-        print(pfl_rin_backfill()); return
+        print(pfl_rin_backfill(max_pdfs=700)); return
     if mode == "probe_pfl":
         probe_pfl_bursa(); return
     if mode == "official":
