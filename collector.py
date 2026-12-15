@@ -1111,12 +1111,14 @@ def _pfl_rin_price(seg):
             v = (float(m.group("c")) + FRAC.get(m.group("fc") or "", 0)) / 100
         tail = seg[m.end():m.end() + 25].lower()
         found.append((v, bool(re.match(r"\s*[,.]?\s*(up|down|no change|flat|unchanged|even|$)", tail))))
-    if not found:
-        return None
     for v, ok in found:
         if ok:
             return round(v, 4)
-    return round(found[0][0], 4)
+    # PDF text can lose the space after a price ("$2.39also up 12 cents per RIN"): a dollar figure beats a bare cents change
+    md = re.search(r"\$\s?(\d+\.\d+)(?:\s+and\s+(½|¼|¾|1/2|1/4|3/4))?", seg)
+    if md:
+        return round(float(md.group(1)) + FRAC.get(md.group(2) or "", 0) / 100, 4)
+    return round(found[0][0], 4) if found else None
 
 def _pfl_parse_text(txt):
     """Daily closes from the text of one PFL RIN recap: {date: {d4, d6, lcfs, ethanol}}."""
@@ -1136,10 +1138,10 @@ def _pfl_parse_text(txt):
         if cur is None: continue
         rec = vals.setdefault(cur, {})
         for key, lab in (("d4", "D4"), ("d6", "D6")):
-            mm = re.search(lab + r" RINs? (?:closed|settled|finished|ended)", p, re.I)
+            mm = re.search(lab + r"\s*RINs?\s*(?:closed|settled|finished|ended)", p, re.I)
             if mm and key not in rec:
                 seg = p[mm.end():]
-                cut = re.search(r"\b(?:D4|D6) RIN|LCFS|Ethanol at Argo", seg, re.I)
+                cut = re.search(r"(?:D4|D6)\s*RIN|LCFS|Ethanol at Argo", seg, re.I)
                 v = _pfl_rin_price(seg[:cut.start()] if cut else seg)
                 if v is not None and 0.05 < v < 5: rec[key] = v
         for key, pat in PFL_PATS[2:]:
