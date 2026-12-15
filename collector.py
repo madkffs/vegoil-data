@@ -1111,6 +1111,100 @@ def pfl_rin_recap():
     if not got:
         raise ValueError("PFL: no recap parsed")
 
+PFL_PATS = (("d4", r"D4 RINs? (?:closed|settled|finished|ended)[^$.]{0,60}?\$([\d.]+)"), ("d6", r"D6 RINs? (?:closed|settled|finished|ended)[^$.]{0,60}?\$([\d.]+)"),
+            ("lcfs", r"LCFS credits in California (?:closed|settled|finished|ended)[^$.]{0,60}?\$([\d.]+)"), ("ethanol", r"Ethanol at Argo (?:closed|settled|finished|ended)[^$.]{0,60}?\$([\d.]+)"))
+
+def _pfl_parse(content):
+    """Daily closes from one PFL RIN recap PDF: {date: {d4, d6, lcfs, ethanol}} plus the extracted text."""
+    import pdfplumber, io
+    with pdfplumber.open(io.BytesIO(content)) as pdf:
+        txt = " ".join((p.extract_text() or "") for p in pdf.pages[:3])
+    txt = re.sub(r"\s+", " ", txt)
+    m = re.search(r"(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}),? (?:\d{4} )?(?:to|-|–|through) (?:(January|February|March|April|May|June|July|August|September|October|November|December) )?(\d{1,2}),? (\d{4})", txt)
+    if not m:
+        return {}, txt
+    y = int(m.group(5)); start = dt.date(y, MONTHS_EN[m.group(1)], int(m.group(2)))
+    end_m = MONTHS_EN[m.group(3)] if m.group(3) else MONTHS_EN[m.group(1)]
+    if start > dt.date(y, end_m, int(m.group(4))):
+        start = start.replace(year=y - 1)
+    days = {"Monday": 0, "Tuesday": 1, "Wednesday": 2, "Thursday": 3, "Friday": 4}
+    cur, vals = None, {}
+    for p in re.split(r"(?<=[.])\s+", txt):
+        wd = re.search(r"\b(Monday|Tuesday|Wednesday|Thursday|Friday) of (?:last|the) week", p) or re.search(r"\b[Oo]n (?:a |an )?(?:\w+ )?(Monday|Tuesday|Wednesday|Thursday|Friday)\b", p)
+        if wd: cur = wd.group(1)
+        if cur is None: continue
+        rec = vals.setdefault(cur, {})
+        for key, pat in PFL_PATS:
+            mm = re.search(pat, p, re.I)
+            if mm and key not in rec:
+                try: rec[key] = float(mm.group(1).rstrip("."))
+                except ValueError: pass
+    out = {}
+    for wd, rec in vals.items():
+        if rec.get("d4") or rec.get("d6"):
+            out[(start + dt.timedelta(days=days[wd])).isoformat()] = rec
+    return out, txt
+
+def pfl_rin_backfill(since="2024-01-01", max_pdfs=220):
+    """One-off history for data/rins/pfl_daily.csv: lists PFL's RIN recap PDFs (WordPress media search, then a Monday/Tuesday
+    URL scan from `since`), parses each one not yet used, and records progress in data/rins/pfl_backfill.json.
+    Recaps whose text gave no D4 or D6 close are saved under data/rins/pfl_text/ to fix the parser."""
+    import csv
+    d = os.path.join(DATA, "rins"); os.makedirs(os.path.join(d, "pfl_text"), exist_ok=True)
+    path, sp = os.path.join(d, "pfl_daily.csv"), os.path.join(d, "pfl_backfill.json")
+    stt = json.load(open(sp)) if os.path.exists(sp) else {"tried": [], "done": False}
+    tried = set(stt.get("tried", []))
+    have = {}
+    if os.path.exists(path):
+        for r in csv.DictReader(open(path)): have[r["date"]] = r
+    used = {r.get("source") for r in have.values()}
+    urls = set()
+    try:
+        for page in range(1, 15):
+            r = requests.get("https://pflpetroleum.com/reports/wp-json/wp/v2/media", params={"search": "RIN_RECAP", "per_page": 100, "page": page, "_fields": "source_url,date"}, headers=UA, timeout=40)
+            if r.status_code != 200: break
+            js = r.json()
+            if not js: break
+            urls.update(x["source_url"] for x in js if str(x.get("source_url", "")).lower().endswith(".pdf"))
+            if len(js) < 100: break
+        stt["wp_api"] = len(urls)
+    except Exception as e:
+        stt["wp_api_error"] = str(e)[:200]
+    day = dt.date.fromisoformat(since)
+    while day <= dt.date.today():
+        if day.weekday() in (0, 1):
+            urls.add(f"https://pflpetroleum.com/reports/wp-content/uploads/{day:%Y}/{day:%m}/PFL_RIN_RECAP_V6_{day.year}_{day.month}_{day.day}.pdf")
+        day += dt.timedelta(days=1)
+    todo = sorted(u for u in urls if u not in used and u not in tried)
+    n = got = 0
+    for u in todo[:max_pdfs]:
+        tried.add(u); n += 1
+        try:
+            r = requests.get(u, headers=UA, timeout=30)
+        except Exception:
+            continue
+        if r.status_code != 200 or r.content[:4] != b"%PDF":
+            continue
+        try:
+            rows, txt = _pfl_parse(r.content)
+        except Exception:
+            continue
+        if not rows:
+            open(os.path.join(d, "pfl_text", os.path.basename(u)[:-4] + ".txt"), "w").write(u + "\n" + txt[:20000])
+        for k_, rec in rows.items():
+            if k_ in have and have[k_].get("d4"):
+                continue
+            have[k_] = {"date": k_, "d4": rec.get("d4", ""), "d6": rec.get("d6", ""), "lcfs": rec.get("lcfs", ""), "ethanol": rec.get("ethanol", ""), "source": u}
+            got += 1
+    if have:
+        with open(path, "w", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=["date", "d4", "d6", "lcfs", "ethanol", "source"]); w.writeheader()
+            for k_ in sorted(have): w.writerow(have[k_])
+    stt.update({"tried": sorted(tried), "done": len(todo) <= max_pdfs, "last_run": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z",
+                "rows": len(have), "earliest": min(have) if have else None, "added_last_run": got, "fetched_last_run": n})
+    json.dump(stt, open(sp, "w"), indent=0)
+    return {"added": got, "fetched": n, "rows": len(have), "earliest": stt["earliest"], "done": stt["done"]}
+
 def bernama_cpo_curve():
     """Bursa Malaysia CPO futures settlements by contract month, parsed from Bernama's daily 'CPO Futures End ...' close articles.
     Appends to data/palm/fcpo_curve.csv (date, contract YYYY-MM, settle, change, url)."""
@@ -2579,6 +2673,8 @@ def main(mode):
             except Exception as e:
                 print(name, "failed", e)
         return
+    if mode == "pfl_backfill":
+        print(pfl_rin_backfill()); return
     if mode == "probe_pfl":
         probe_pfl_bursa(); return
     if mode == "official":
@@ -2777,6 +2873,12 @@ def main(mode):
                 fn()
             except Exception as e:
                 status["errors"][name] = str(e)[:200]
+    try:
+        _bf = os.path.join(DATA, "rins", "pfl_backfill.json")
+        if not (os.path.exists(_bf) and json.load(open(_bf)).get("done")):
+            pfl_rin_backfill()
+    except Exception as e:
+        status["errors"]["pfl_backfill"] = str(e)[:200]
     try:
         b = bunkers()
         latest["_bunkers"] = b
