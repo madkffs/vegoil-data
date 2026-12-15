@@ -716,7 +716,8 @@ def matif_mask(idx):
     for y in sorted(set(idx.year) | {idx.year.max() + 1}):
         for m in (1, 4, 7, 10):
             exp = pd.offsets.BMonthEnd().rollforward(pd.Timestamp(y, m, 1))
-            before, after = idx[idx <= exp][-10:], idx[idx > exp][:2]
+            # count back in business days from the expiry itself: slicing the data would blank the latest 10 sessions all year round
+            before, after = idx[(idx <= exp) & (idx > exp - pd.offsets.BDay(10))], idx[idx > exp][:2]
             out[before] = True; out[after] = True
     return out
 RS_FRONT = first("MATIF_RS")
@@ -732,6 +733,20 @@ def rs_chain():
     e["d"] = pd.to_datetime(e["price_date"], format="%d %b %Y", errors="coerce"); e["m"] = pd.to_datetime(e["delivery"], format="%b %Y", errors="coerce")
     e = e.dropna(subset=["d", "m", "settle"])
     e = e[e["m"] >= e["d"].dt.to_period("M").dt.to_timestamp()]
+    # The table shows the previous session's settlement until the evening, stamped with the new date. From 8 Dec 2026 the
+    # collector keeps that morning copy, so move such a date back to the session it settles. An evening copy (12 Dec run) is
+    # recognised because the next date repeats the same prices.
+    piv = e.pivot_table(index="d", columns="delivery", values="settle", aggfunc="last").sort_index()
+    use = {}
+    for d_ in piv.index:
+        if d_ < pd.Timestamp("2026-12-08"): use[d_] = d_; continue
+        use[d_] = d_ - pd.offsets.BDay(1)
+    inv = {}
+    for d_, t_ in use.items():
+        nxt = piv.index[piv.index > d_]
+        if d_ != t_ and len(nxt) and piv.loc[nxt[0]].dropna().equals(piv.loc[d_].dropna()): t_ = d_
+        inv[d_] = t_
+    e["d"] = e["d"].map(inv); e = e.drop_duplicates(["d", "delivery"], keep="last")
     f2 = e.sort_values("m").groupby("d").nth(1).set_index("d")
     f2 = f2[["settle", "delivery"]].sort_index()
     ext = {}
@@ -744,14 +759,34 @@ def rs_chain():
         prev = (row["settle"], row["delivery"])
     return pd.concat([s_, pd.Series(ext, dtype=float)]).sort_index() if ext else s_
 RS_SER = rs_chain()
+def closed(name, *fallback):
+    """Investing.com second-month series without its last row: it is fetched in the morning, so that row is an intraday price."""
+    s_ = first(name)
+    return s_.iloc[:-1] if s_ is not None else first(*fallback)
+def cbot_2nd(root):
+    """CBOT second month. Investing.com's series stops when the site blocks the collector, so carry it on with the settlement of
+    the contract that is second to expire (Yahoo, one file per contract); the two are identical where they overlap."""
+    s_ = closed(root + "_2", root + "_F")
+    if s_ is None: return None
+    asof = pd.Timestamp(json.load(open(os.path.join(D, "status.json")))["run_utc"])
+    cons = []
+    for y in range(s_.index[-1].year, s_.index[-1].year + 3):
+        for c_, m in zip("FHKNQUVZ", (1, 3, 5, 7, 8, 9, 10, 12)):
+            cons.append((pd.Timestamp(y, m, 15) - pd.offsets.BDay(1), daily_close(f"{root}{c_}{y % 100}_CBT")))
+    last = asof.normalize() if asof.hour >= 21 else asof.normalize() - pd.Timedelta(days=1)   # no unsettled day
+    ext = {}
+    for d_ in pd.bdate_range(s_.index[-1] + pd.Timedelta(days=1), last):
+        live = [c_ for c_ in cons if c_[0] >= d_]
+        if len(live) > 1 and live[1][1] is not None and d_ in live[1][1].index: ext[d_] = float(live[1][1][d_])
+    return pd.concat([s_, pd.Series(ext, dtype=float)]) if ext else s_
 SER = {
-    "gasoil": ("ICE gasoil (2nd month)", "USD/t", first("ICE_GO_2", "ICE_GO")),
+    "gasoil": ("ICE gasoil (2nd month)", "USD/t", closed("ICE_GO_2", "ICE_GO")),
     "palm": ("Bursa palm, 3rd month", "MYR/t", first("FCPO")),
-    "brent": ("Brent (2nd month)", "USD/bbl", first("BZ_2", "BZ_F")),
-    "meal": ("CBOT soymeal (2nd month)", "USD/st", first("ZM_2", "ZM_F")),
-    "soyoil": ("CBOT soyoil (2nd month)", "c/lb", first("ZL_2", "ZL_F")),
+    "brent": ("Brent (2nd month)", "USD/bbl", closed("BZ_2", "BZ_F")),
+    "meal": ("CBOT soymeal (2nd month)", "USD/st", cbot_2nd("ZM")),
+    "soyoil": ("CBOT soyoil (2nd month)", "c/lb", cbot_2nd("ZL")),
     "rapeseed": ("MATIF rapeseed (nearest, expiry weeks left out)", "EUR/t", RS_SER),
-    "heatoil": ("NYMEX heating oil (2nd month)", "USD/gal", first("HO_2", "HO_F")),
+    "heatoil": ("NYMEX heating oil (2nd month)", "USD/gal", closed("HO_2", "HO_F")),
 }
 PAIRS = [("soyoil", "palm"), ("soyoil", "brent"), ("soyoil", "heatoil"), ("meal", "soyoil"), ("gasoil", "palm"), ("gasoil", "brent"), ("rapeseed", "gasoil"), ("heatoil", "brent")]
 corr_rows, corr_stats = [], []
@@ -787,8 +822,9 @@ for a, b in PAIRS:
         corr_rows.append({"pair": pid, "date": f"{d_:%Y-%m-%d}", "a": round(float(row.a), 4), "b": round(float(row.b), 4),
                           "a_idx": round(float(idx.loc[d_, "a"]), 2), "b_idx": round(float(idx.loc[d_, "b"]), 2),
                           "corr30": None if pd.isna(roll.get(d_)) else round(float(roll.get(d_)), 3)})
-    beta = float(np.cov(r["b"], r["a"])[0, 1] / np.var(r["a"])) if np.var(r["a"]) else None
+    beta = float(np.cov(r["b"], r["a"])[0, 1] / np.var(r["a"], ddof=1)) if np.var(r["a"]) else None
     last21 = r.tail(21)
+    la, lb = float(df["a"].iloc[-1]), float(df["b"].iloc[-1])   # both markets on the pair's last common close
     corr_stats.append({"pair": pid, "a": SER[a][0], "a_unit": SER[a][1], "b": SER[b][0], "b_unit": SER[b][1],
                        "start": f"{df.index[0]:%Y-%m-%d}", "end": f"{df.index[-1]:%Y-%m-%d}", "days": int(len(df)),
                        "corr_returns_6m": round(float(r["a"].corr(r["b"])), 3), "corr_returns_1m": round(float(last21["a"].corr(last21["b"])), 3),
@@ -796,9 +832,9 @@ for a, b in PAIRS:
                        "corr30_min": round(float(roll.min()), 3), "corr30_max": round(float(roll.max()), 3),
                        "beta_b_on_a": None if beta is None else round(beta, 3),
                        "roll_days_dropped": int(jumps.sum()),
-                       "a_change_pct": round(float((sa.iloc[-1] / base["a"] - 1) * 100), 1), "b_change_pct": round(float((sb.iloc[-1] / base["b"] - 1) * 100), 1),
-                       "a_start": round(float(base["a"]), 2), "b_start": round(float(base["b"]), 2), "a_last": round(float(sa.iloc[-1]), 2), "b_last": round(float(sb.iloc[-1]), 2),
-                       "a_last_date": f"{sa.index[-1]:%Y-%m-%d}", "b_last_date": f"{sb.index[-1]:%Y-%m-%d}",
+                       "a_change_pct": round(float((la / base["a"] - 1) * 100), 1), "b_change_pct": round(float((lb / base["b"] - 1) * 100), 1),
+                       "a_start": round(float(base["a"]), 2), "b_start": round(float(base["b"]), 2), "a_last": round(la, 2), "b_last": round(lb, 2),
+                       "a_last_date": f"{df.index[-1]:%Y-%m-%d}", "b_last_date": f"{df.index[-1]:%Y-%m-%d}",
                        "note": ""})
 for i, r_ in enumerate(corr_rows): r_["id"] = f"c{i:05d}"
 dump("corr_series.json", corr_rows)
