@@ -707,7 +707,7 @@ def usd(series, fx, divide=True):
 def first(*names):
     for n in names:
         s_ = daily_close(n)
-        if s_ is not None and len(s_) > 30: return s_[s_.index.dayofweek < 5]
+        if s_ is not None and len(s_) > 30: return s_[(s_.index.dayofweek < 5) & (s_.index < pd.Timestamp.now("UTC").tz_localize(None).normalize())]
     return None
 def matif_mask(idx):
     """MATIF rapeseed expires on the last business day of Jan, Apr, Jul and Oct. Flag the last 10 sessions before
@@ -716,6 +716,7 @@ def matif_mask(idx):
     for y in sorted(set(idx.year) | {idx.year.max() + 1}):
         for m in (1, 4, 7, 10):
             exp = pd.offsets.BMonthEnd().rollforward(pd.Timestamp(y, m, 1))
+            if exp > idx.max() + pd.Timedelta(days=14): continue
             before, after = idx[idx <= exp][-10:], idx[idx > exp][:2]
             out[before] = True; out[after] = True
     return out
@@ -783,6 +784,7 @@ for a, b in PAIRS:
     start = end - pd.Timedelta(days=183)
     base = pd.Series({"a": float(sa[sa.index >= start].head(5).median()), "b": float(sb[sb.index >= start].head(5).median())})
     idx = df / base * 100
+    sa, sb = sa[sa.index <= df.index[-1]], sb[sb.index <= df.index[-1]]
     for d_, row in df.iterrows():
         corr_rows.append({"pair": pid, "date": f"{d_:%Y-%m-%d}", "a": round(float(row.a), 4), "b": round(float(row.b), 4),
                           "a_idx": round(float(idx.loc[d_, "a"]), 2), "b_idx": round(float(idx.loc[d_, "b"]), 2),
