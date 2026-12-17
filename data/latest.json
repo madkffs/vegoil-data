@@ -1,77 +1,77 @@
 {
  "ZL=F": {
   "symbol": "ZL=F",
-  "last": 57.01,
+  "last": 57.69,
   "prev_close": 55.98,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZM=F": {
   "symbol": "ZM=F",
-  "last": 334.8,
+  "last": 334.0,
   "prev_close": 333.5,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZS=F": {
   "symbol": "ZS=F",
-  "last": 1237.0,
+  "last": 1248.0,
   "prev_close": 1242.0,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZC=F": {
   "symbol": "ZC=F",
-  "last": 439.5,
+  "last": 439.0,
   "prev_close": 437.75,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "HO=F": {
   "symbol": "HO=F",
-  "last": 3.3004,
+  "last": 3.3344,
   "prev_close": 3.2417,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "BZ=F": {
   "symbol": "BZ=F",
-  "last": 86.32,
+  "last": 86.57,
   "prev_close": 86.18,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "CL=F": {
   "symbol": "CL=F",
-  "last": 79.9,
+  "last": 79.86,
   "prev_close": 78.34,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "RB=F": {
   "symbol": "RB=F",
-  "last": 2.4513,
+  "last": 2.4487,
   "prev_close": 2.4068,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "CAD=X": {
   "symbol": "CAD=X",
-  "last": 1.4462,
+  "last": 1.4443,
   "prev_close": 1.4424,
   "time_utc": "2026-12-17 00:00",
   "source": "yahoo (delayed)"
  },
  "MYR=X": {
   "symbol": "MYR=X",
-  "last": 4.188,
+  "last": 4.1815,
   "prev_close": 4.1764,
   "time_utc": "2026-12-17 00:00",
   "source": "yahoo (delayed)"
  },
  "BRL=X": {
   "symbol": "BRL=X",
-  "last": 5.7613,
+  "last": 5.7326,
   "prev_close": 5.7812,
   "time_utc": "2026-12-17 00:00",
   "source": "yahoo (delayed)"
@@ -85,65 +85,65 @@
  },
  "INR=X": {
   "symbol": "INR=X",
-  "last": 92.195,
+  "last": 92.09,
   "prev_close": 92.01,
   "time_utc": "2026-12-17 00:00",
   "source": "yahoo (delayed)"
  },
  "CNY=X": {
   "symbol": "CNY=X",
-  "last": 6.7137,
+  "last": 6.6954,
   "prev_close": 6.7004,
   "time_utc": "2026-12-17 00:00",
   "source": "yahoo (delayed)"
  },
  "IDR=X": {
   "symbol": "IDR=X",
-  "last": 18442.0,
+  "last": 18425.0,
   "prev_close": 18400.9004,
   "time_utc": "2026-12-17 00:00",
   "source": "yahoo (delayed)"
  },
  "EGP=X": {
   "symbol": "EGP=X",
-  "last": 54.17,
+  "last": 54.1,
   "prev_close": 54.2066,
   "time_utc": "2026-12-17 00:00",
   "source": "yahoo (delayed)"
  },
  "EURUSD=X": {
   "symbol": "EURUSD=X",
-  "last": 1.068,
+  "last": 1.0714,
   "prev_close": 1.076,
   "time_utc": "2026-12-17 00:00",
   "source": "yahoo (delayed)"
  },
  "DX-Y.NYB": {
   "symbol": "DX-Y.NYB",
-  "last": 106.487,
+  "last": 106.266,
   "prev_close": 106.62,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZW=F": {
   "symbol": "ZW=F",
-  "last": 551.25,
+  "last": 547.75,
   "prev_close": 546.25,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "KE=F": {
   "symbol": "KE=F",
-  "last": 597.5,
+  "last": 593.75,
   "prev_close": 591.75,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZO=F": {
   "symbol": "ZO=F",
-  "last": 353.0,
-  "prev_close": 359.75,
-  "time_utc": "2026-12-16 05:00",
+  "last": 354.5,
+  "prev_close": 353.0,
+  "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZR=F": {
@@ -155,30 +155,30 @@
  },
  "CT=F": {
   "symbol": "CT=F",
-  "last": 89.61,
+  "last": 90.21,
   "prev_close": 89.38,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "SB=F": {
   "symbol": "SB=F",
-  "last": 17.55,
-  "prev_close": 17.45,
-  "time_utc": "2026-12-16 05:00",
+  "last": 17.79,
+  "prev_close": 17.55,
+  "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "KC=F": {
   "symbol": "KC=F",
-  "last": 281.0,
-  "prev_close": 280.7,
-  "time_utc": "2026-12-16 05:00",
+  "last": 277.05,
+  "prev_close": 281.0,
+  "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "CC=F": {
   "symbol": "CC=F",
-  "last": 5195.0,
-  "prev_close": 5117.0,
-  "time_utc": "2026-12-16 05:00",
+  "last": 5273.0,
+  "prev_close": 5195.0,
+  "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "OJ=F": {
@@ -218,161 +218,161 @@
  },
  "ZLF27.CBT": {
   "symbol": "ZLF27.CBT",
-  "last": 56.36,
+  "last": 57.09,
   "prev_close": 55.98,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLH27.CBT": {
   "symbol": "ZLH27.CBT",
-  "last": 57.01,
+  "last": 57.69,
   "prev_close": 56.58,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLK27.CBT": {
   "symbol": "ZLK27.CBT",
-  "last": 57.52,
+  "last": 58.23,
   "prev_close": 57.1,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLN27.CBT": {
   "symbol": "ZLN27.CBT",
-  "last": 57.86,
+  "last": 58.54,
   "prev_close": 57.42,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLQ27.CBT": {
   "symbol": "ZLQ27.CBT",
-  "last": 57.71,
+  "last": 58.4,
   "prev_close": 57.3,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLU27.CBT": {
   "symbol": "ZLU27.CBT",
-  "last": 57.54,
+  "last": 58.26,
   "prev_close": 57.13,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLV27.CBT": {
   "symbol": "ZLV27.CBT",
-  "last": 56.9,
-  "prev_close": 55.35,
-  "time_utc": "2026-12-16 05:00",
+  "last": 58.01,
+  "prev_close": 56.9,
+  "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLZ27.CBT": {
   "symbol": "ZLZ27.CBT",
-  "last": 56.95,
-  "prev_close": 55.37,
-  "time_utc": "2026-12-16 05:00",
+  "last": 57.98,
+  "prev_close": 56.95,
+  "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLF28.CBT": {
   "symbol": "ZLF28.CBT",
-  "last": 57.09,
-  "prev_close": 55.52,
-  "time_utc": "2026-12-16 05:00",
+  "last": 58.18,
+  "prev_close": 57.09,
+  "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMF27.CBT": {
   "symbol": "ZMF27.CBT",
-  "last": 333.9,
+  "last": 332.7,
   "prev_close": 333.5,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMH27.CBT": {
   "symbol": "ZMH27.CBT",
-  "last": 334.8,
+  "last": 333.8,
   "prev_close": 334.2,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMK27.CBT": {
   "symbol": "ZMK27.CBT",
-  "last": 336.7,
+  "last": 335.6,
   "prev_close": 335.9,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMN27.CBT": {
   "symbol": "ZMN27.CBT",
-  "last": 340.0,
+  "last": 338.9,
   "prev_close": 339.4,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMQ27.CBT": {
   "symbol": "ZMQ27.CBT",
-  "last": 338.1,
+  "last": 337.1,
   "prev_close": 337.5,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMU27.CBT": {
   "symbol": "ZMU27.CBT",
-  "last": 335.3,
+  "last": 334.7,
   "prev_close": 334.9,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZSF27.CBT": {
   "symbol": "ZSF27.CBT",
-  "last": 1242.5,
+  "last": 1247.75,
   "prev_close": 1242.0,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZSH27.CBT": {
   "symbol": "ZSH27.CBT",
-  "last": 1237.0,
+  "last": 1242.0,
   "prev_close": 1234.75,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZSK27.CBT": {
   "symbol": "ZSK27.CBT",
-  "last": 1238.75,
+  "last": 1244.0,
   "prev_close": 1236.75,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZSN27.CBT": {
   "symbol": "ZSN27.CBT",
-  "last": 1242.75,
+  "last": 1247.5,
   "prev_close": 1240.25,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZSQ27.CBT": {
   "symbol": "ZSQ27.CBT",
-  "last": 1222.5,
+  "last": 1227.0,
   "prev_close": 1220.0,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZSU27.CBT": {
   "symbol": "ZSU27.CBT",
-  "last": 1190.5,
+  "last": 1195.25,
   "prev_close": 1188.0,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZCH27.CBT": {
   "symbol": "ZCH27.CBT",
-  "last": 439.5,
+  "last": 439.0,
   "prev_close": 437.75,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZCK27.CBT": {
   "symbol": "ZCK27.CBT",
-  "last": 448.75,
+  "last": 448.25,
   "prev_close": 446.75,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
@@ -386,179 +386,179 @@
  },
  "ZCU27.CBT": {
   "symbol": "ZCU27.CBT",
-  "last": 456.75,
+  "last": 456.5,
   "prev_close": 454.75,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZCZ27.CBT": {
   "symbol": "ZCZ27.CBT",
-  "last": 471.5,
+  "last": 471.0,
   "prev_close": 469.5,
   "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "ZCH28.CBT": {
   "symbol": "ZCH28.CBT",
-  "last": 482.75,
-  "prev_close": 487.25,
-  "time_utc": "2026-12-16 05:00",
+  "last": 484.5,
+  "prev_close": 482.75,
+  "time_utc": "2026-12-17 05:00",
   "source": "yahoo (delayed)"
  },
  "_sina_futures": {
   "hf_BO": {
-   "last": 57.06,
-   "high": 57.06,
+   "last": 57.774,
+   "high": 57.81,
    "low": 56.62,
    "prev_settle": 56.58,
    "open": 56.62,
-   "time_beijing": "13:41:21",
+   "time_beijing": "20:53:18",
    "date": "2026-12-17"
   },
   "hf_SM": {
-   "last": 334.908,
-   "high": 335.0,
+   "last": 333.75,
+   "high": 335.3,
    "low": 333.3,
    "prev_settle": 334.2,
    "open": 334.4,
-   "time_beijing": "13:40:28",
+   "time_beijing": "20:53:18",
    "date": "2026-12-17"
   },
   "hf_S": {
-   "last": 1237.795,
-   "high": 1238.25,
+   "last": 1241.998,
+   "high": 1244.0,
    "low": 1232.25,
    "prev_settle": 1234.75,
    "open": 1235.0,
-   "time_beijing": "13:42:26",
+   "time_beijing": "20:53:21",
    "date": "2026-12-17"
   },
   "hf_C": {
-   "last": 439.75,
-   "high": 439.75,
+   "last": 438.9,
+   "high": 440.75,
    "low": 437.75,
    "prev_settle": 437.75,
    "open": 438.0,
-   "time_beijing": "13:42:20",
+   "time_beijing": "20:52:37",
    "date": "2026-12-17"
   },
   "hf_HO": {
-   "last": 3.303,
-   "high": 3.306,
+   "last": 3.342,
+   "high": 3.347,
    "low": 3.244,
    "prev_settle": 3.235,
    "open": 3.248,
-   "time_beijing": "13:41:57",
+   "time_beijing": "20:53:19",
    "date": "2026-12-17"
   },
   "hf_OIL": {
-   "last": 88.041,
-   "high": 88.14,
+   "last": 88.482,
+   "high": 88.5,
    "low": 86.45,
    "prev_settle": 86.18,
    "open": 86.48,
-   "time_beijing": "13:42:25",
+   "time_beijing": "20:53:19",
    "date": "2026-12-17"
   },
   "hf_CL": {
-   "last": 79.542,
-   "high": 79.57,
+   "last": 80.003,
+   "high": 80.12,
    "low": 78.14,
    "prev_settle": 77.94,
    "open": 78.28,
-   "time_beijing": "13:42:13",
+   "time_beijing": "20:53:20",
    "date": "2026-12-17"
   },
   "hf_FCPO": {
-   "last": 4563.2,
-   "high": 4577.0,
+   "last": 4614.54,
+   "high": 4620.0,
    "low": 4471.0,
    "prev_settle": 4459.0,
    "open": 4472.0,
-   "time_beijing": "12:29:59",
+   "time_beijing": "17:59:59",
    "date": "2026-12-17"
   }
  },
  "_sina_fx": {
   "fx_susdmyr": {
-   "last": 4.188,
-   "time": "13:34:30",
+   "last": 4.18,
+   "time": "17:45:12",
    "date": "2026-12-17"
   },
   "fx_susdbrl": {
-   "last": 5.7613,
-   "time": "07:13:14",
+   "last": 5.7366,
+   "time": "20:53:13",
    "date": "2026-12-17"
   },
   "fx_susdinr": {
-   "last": 92.22,
-   "time": "13:42:09",
+   "last": 92.296,
+   "time": "18:01:29",
    "date": "2026-12-17"
   },
   "fx_susdcny": {
-   "last": 6.7165,
-   "time": "13:41:01",
+   "last": 6.7062,
+   "time": "20:52:01",
    "date": "2026-12-17"
   },
   "fx_seurusd": {
-   "last": 1.0677,
-   "time": "13:42:17",
+   "last": 1.0711,
+   "time": "20:53:13",
    "date": "2026-12-17"
   },
   "fx_susdidr": {
-   "last": 18450.0,
-   "time": "12:36:20",
+   "last": 18420.0,
+   "time": "15:48:28",
    "date": "2026-12-17"
   }
  },
  "_dalian": {
   "Y0": {
-   "last": 8297.0,
+   "last": 8299.0,
    "open": 8175.0,
    "high": 8307.0,
    "low": 8175.0,
    "prev_settle": 8148.0,
-   "open_interest": 573810.0,
-   "volume": 244424.0,
+   "open_interest": 566530.0,
+   "volume": 295039.0,
    "date": "2026-12-17",
-   "time": "134227",
-   "raw": "豆油连续,134227,8175.000,8307.000,8175.000,0.000,8296.000,8297.000,8297.000,0.000,8148.000,5,21,573810.000,244424,连,豆油,2026-12-17,1,,,,,,,,,8252.171,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0"
+   "time": "150423",
+   "raw": "豆油连续,150423,8175.000,8307.000,8175.000,8299.000,8296.000,8300.000,8299.000,8259.000,8148.000,142,7,566530.000,295039,连,豆油,2026-12-17,1,,,,,,,,,8259.741,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0"
   },
   "P0": {
-   "last": 9219.0,
+   "last": 9193.0,
    "open": 9080.0,
    "high": 9232.0,
    "low": 9070.0,
    "prev_settle": 8945.0,
-   "open_interest": 656592.0,
-   "volume": 687568.0,
+   "open_interest": 646824.0,
+   "volume": 813580.0,
    "date": "2026-12-17",
-   "time": "134227",
-   "raw": "棕榈油连续,134227,9080.000,9232.000,9070.000,0.000,9219.000,9220.000,9219.000,0.000,8945.000,58,6,656592.000,687568,连,棕榈油,2026-12-17,1,,,,,,,,,9162.627,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0"
+   "time": "150423",
+   "raw": "棕榈油连续,150423,9080.000,9232.000,9070.000,9193.000,9193.000,9194.000,9193.000,9166.000,8945.000,68,9,646824.000,813580,连,棕榈油,2026-12-17,1,,,,,,,,,9166.676,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0"
   },
   "M0": {
-   "last": 2852.0,
+   "last": 2858.0,
    "open": 2845.0,
-   "high": 2856.0,
+   "high": 2865.0,
    "low": 2835.0,
    "prev_settle": 2841.0,
-   "open_interest": 1942568.0,
-   "volume": 688115.0,
+   "open_interest": 1948108.0,
+   "volume": 922373.0,
    "date": "2026-12-17",
-   "time": "134227",
-   "raw": "豆粕连续,134227,2845.000,2856.000,2835.000,0.000,2851.000,2852.000,2852.000,0.000,2841.000,1407,675,1942568.000,688115,连,豆粕,2026-12-17,1,,,,,,,,,2845.272,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0"
+   "time": "150423",
+   "raw": "豆粕连续,150423,2845.000,2865.000,2835.000,2858.000,2858.000,2859.000,2858.000,2848.000,2841.000,41,332,1948108.000,922373,连,豆粕,2026-12-17,1,,,,,,,,,2848.726,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0"
   },
   "A0": {
-   "last": 5142.0,
+   "last": 5153.0,
    "open": 5095.0,
    "high": 5173.0,
    "low": 5086.0,
    "prev_settle": 5082.0,
-   "open_interest": 178696.0,
-   "volume": 136312.0,
+   "open_interest": 179668.0,
+   "volume": 151703.0,
    "date": "2026-12-17",
-   "time": "134227",
-   "raw": "豆一连续,134227,5095.000,5173.000,5086.000,0.000,5141.000,5142.000,5142.000,0.000,5082.000,100,9,178696.000,136312,连,豆一,2026-12-17,1,,,,,,,,,5147.285,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0"
+   "time": "150423",
+   "raw": "豆一连续,150423,5095.000,5173.000,5086.000,5153.000,5152.000,5153.000,5153.000,5147.000,5082.000,31,19,179668.000,151703,连,豆一,2026-12-17,1,,,,,,,,,5147.398,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0,0.000,0"
   }
  },
  "_bunkers": {
@@ -579,49 +579,49 @@
   "MGO_Santos": 1384.5
  },
  "_palm_fob": {
-  "Malaysian Crude Palm Oil (CPO)": 993.0,
-  "RBD Palm Olein": 1070.0
+  "Malaysian Crude Palm Oil (CPO)": 1028.0,
+  "RBD Palm Olein": 1100.0
  },
  "_spreads": {
-  "oilshare_pct": 46.0,
-  "board_crush_usd_bu": 1.267,
-  "boho_usd_gal": -0.902,
-  "soy_minus_palm_fob_usd_t": 265.0,
-  "usdmyr": 4.188,
-  "soy_minus_fcpo_usd_t": 168.4,
+  "oilshare_pct": 46.4,
+  "board_crush_usd_bu": 1.278,
+  "boho_usd_gal": -0.916,
+  "soy_minus_palm_fob_usd_t": 245.7,
+  "usdmyr": 4.18,
+  "soy_minus_fcpo_usd_t": 169.7,
   "inputs": {
-   "zl": 57.06,
-   "zm": 334.908,
-   "zs": 1237.795,
-   "ho": 3.303,
-   "fcpo": 4563.2
+   "zl": 57.774,
+   "zm": 333.75,
+   "zs": 1241.998,
+   "ho": 3.342,
+   "fcpo": 4614.54
   }
  },
  "_percentiles": {
   "boho_usd_gal": {
-   "last": -0.901,
+   "last": -0.917,
    "date": "2026-12-17",
-   "pct_2y": 69.6,
-   "pct_1y": 57.8,
+   "pct_2y": 68.2,
+   "pct_1y": 57.0,
    "median_2y": -1.345,
    "min_2y": -2.215,
    "max_2y": 0.147,
    "n": 507
   },
   "oilshare_pct": {
-   "last": 45.987,
+   "last": 46.341,
    "date": "2026-12-17",
-   "pct_2y": 36.5,
-   "pct_1y": 12.9,
+   "pct_2y": 37.9,
+   "pct_1y": 13.3,
    "median_2y": 47.952,
    "min_2y": 38.979,
    "max_2y": 55.508,
    "n": 507
   },
   "board_crush_usd_bu": {
-   "last": 1.267,
+   "last": 1.214,
    "date": "2026-12-17",
-   "pct_2y": 21.1,
+   "pct_2y": 14.6,
    "pct_1y": 1.2,
    "median_2y": 1.729,
    "min_2y": 0.982,
@@ -629,40 +629,40 @@
    "n": 507
   },
   "soy_minus_palm_usd_t": {
-   "last": 167.551,
+   "last": 168.653,
    "date": "2026-12-17",
-   "pct_2y": 45.6,
-   "pct_1y": 13.4,
+   "pct_2y": 45.8,
+   "pct_1y": 13.8,
    "median_2y": 192.098,
    "min_2y": -166.056,
    "max_2y": 566.521,
    "n": 476
   },
   "fcpo_myr_t": {
-   "last": 4562.0,
+   "last": 4613.0,
    "date": "2026-12-17",
-   "pct_2y": 74.7,
-   "pct_1y": 54.7,
+   "pct_2y": 81.7,
+   "pct_1y": 66.4,
    "median_2y": 4415.0,
    "min_2y": 3726.0,
    "max_2y": 5019.0,
    "n": 491
   },
   "zl_cents_lb": {
-   "last": 57.01,
+   "last": 57.69,
    "date": "2026-12-17",
-   "pct_2y": 57.2,
-   "pct_1y": 15.6,
+   "pct_2y": 58.8,
+   "pct_1y": 18.4,
    "median_2y": 54.07,
    "min_2y": 39.4,
    "max_2y": 79.09,
    "n": 507
   },
   "dalian_soyoil_minus_palmolein_cny_t": {
-   "last": -872.0,
-   "date": "2026-12-16",
-   "pct_2y": 48.8,
-   "pct_1y": 52.3,
+   "last": -894.0,
+   "date": "2026-12-17",
+   "pct_2y": 47.5,
+   "pct_1y": 50.2,
    "median_2y": -854.5,
    "min_2y": -1436.0,
    "max_2y": 198.0,
