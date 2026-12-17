@@ -1,5 +1,5 @@
 {
- "run": "2026-12-17T14:34Z",
- "fgis_2026": 14237,
- "esr": "failed: HTTPSConnectionPool(host='esrqs.fas.usda.gov', port=443): Max retries exceeded with url: /api/lookups/ActiveCountries (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+ "run": "2026-12-17T14:46Z",
+ "fgis_2026": "failed: HTTPSConnectionPool(host='fgisonline.ams.usda.gov', port=443): Max retries exceeded with url: /ExportGrainReport/CY2026.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='fgisonline.ams.usda.go",
+ "esr": "failed: HTTPSConnectionPool(host='apps.fas.usda.gov', port=443): Max retries exceeded with url: /esrqs/token (Caused by ConnectTimeoutError(<HTTPSConnection(host='apps.fas.usda.gov', port=443) at 0x71ef4b94fb30>, 'Connection to apps.fas.usda.gov timed out. (connect timeout=60)'))"
 }
