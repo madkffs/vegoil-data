@@ -1,9 +1,12 @@
 {
- "run_utc": "2026-12-17 22:27",
+ "run_utc": "2026-12-18 05:07",
  "mode": "update",
  "errors": {
   "MWE=F": "no data",
-  "RS=F": "no data"
+  "RS=F": "no data",
+  "investing_history": "ICE_GO: no rows (HTTP 403); MATIF_RS: no rows (HTTP 403); ICE_GO_2: no rows (HTTP 403); BZ_2: no rows (HTTP 403); HO_2: no rows (HTTP 403); ZL_2: no rows (HTTP 403); ZM_2: no rows (HTTP 403)",
+  "bernama_cpo_curve": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "palm_fob": "could not convert string to float: ''"
  },
  "nabsa_rows": {
   "sailed": 1055,
@@ -25,6 +28,12 @@
    "sailed_prior1: BAHIA BLANCA LDC GRAIN TERMINAL PUERTO GALVAN ARVIKA SAILED 04/12/2026 1 .500,00 WHEAT ARGENTINA UGANDA LDC LDC",
    "sailed_prior1: NUEVA PALMIRA(R.O.U.) ANP (SOUTH SECTION) WHITBY SAILED 09/12/2026 2 6.200,00 FERTILIZER SOLID NOT AVAILABLE NOT AVAILABLE NOT AVAILABLE NOT AVAILABLE"
   ]
+ },
+ "cme_delivery": {
+  "receipts_shipments": "new",
+  "under_registration": "new",
+  "issues_stops": "new",
+  "issues_stops_mtd": "new"
  },
  "ok": 58
 }

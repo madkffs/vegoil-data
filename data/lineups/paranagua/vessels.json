@@ -239,7 +239,7 @@
  },
  "81344_JAG PRANESH_OLEO DE SOJA": {
   "first_seen": "2026-11-27 13:06",
-  "section": "ESPERADOS",
+  "section": "AO LARGO",
   "prog": "81344",
   "vessel": "JAG PRANESH",
   "imo": "9637117",
@@ -248,9 +248,10 @@
   "agency": "CARGILL AGRICOLA",
   "terminal": "CATTALINI",
   "product": "OLEO DE SOJA",
-  "eta": "12/12/2026 07:00",
+  "eta": "17/12/2026 01:00",
   "tons": 15050.0,
-  "last_seen": "2026-12-11 08:04"
+  "last_seen": "2026-12-18 05:10",
+  "arrival": "17/12/2026 06:00"
  },
  "81452_BOCHEM MUMBAI_OLEO DE SOJA": {
   "first_seen": "2026-12-10 09:05",
@@ -281,5 +282,20 @@
   "eta": "12/12/2026 01:00",
   "tons": 3000.0,
   "last_seen": "2026-12-11 08:04"
+ },
+ "81521_ECO CARTHAGE_OLEO DE MILHO": {
+  "first_seen": "2026-12-18 05:10",
+  "section": "ESPERADOS",
+  "prog": "81521",
+  "vessel": "ECO CARTHAGE",
+  "imo": "9724441",
+  "berth": "144",
+  "direction": "Exp",
+  "agency": "LBH BRASIL",
+  "terminal": "CATTALINI",
+  "product": "OLEO DE MILHO",
+  "eta": "22/12/2026 01:00",
+  "tons": 10850.0,
+  "last_seen": "2026-12-18 05:10"
  }
 }
