@@ -1078,5 +1078,13 @@
     }
    ]
   }
+ },
+ {
+  "fetched_utc": "2026-12-18T21:07Z",
+  "report": "receipts_shipments",
+  "url": "https://www.cmegroup.com/delivery_reports/daily-receipts-and-shipments.xls",
+  "file": "cme_delivery/raw/2026-12-18_2107_receipts_shipments.xls",
+  "sha256": "93b8b732bc5a80e7054fc200c23878ba89eef9098e46c4a48b79ef85db2b0c17",
+  "soyoil": []
  }
 ]
