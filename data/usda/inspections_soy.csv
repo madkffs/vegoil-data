@@ -2219,7 +2219,7 @@ week,destination,region,tonnes
 2026-11-26,China,Pacific,136021.7
 2026-11-26,Egypt,Gulf,174068.4
 2026-11-26,Indonesia,Gulf,25040.6
-2026-11-26,Indonesia,Interior,20868.9
+2026-11-26,Indonesia,Interior,20917.9
 2026-11-26,Italy,Gulf,55302.0
 2026-11-26,Japan,Gulf,64709.2
 2026-11-26,Japan,Interior,538.9
@@ -2255,7 +2255,7 @@ week,destination,region,tonnes
 2026-12-03,Japan,Interior,122.5
 2026-12-03,Korea Rep,Interior,1004.3
 2026-12-03,Malaysia,Atlantic,7593.1
-2026-12-03,Malaysia,Interior,23465.2
+2026-12-03,Malaysia,Interior,23734.7
 2026-12-03,Mexico,Gulf,13199.1
 2026-12-03,Mexico,Interior,77337.5
 2026-12-03,Nepal,Interior,2743.3
@@ -2266,7 +2266,7 @@ week,destination,region,tonnes
 2026-12-03,Taiwan,Gulf,70817.6
 2026-12-03,Taiwan,Interior,19693.2
 2026-12-03,Thailand,Atlantic,3429.2
-2026-12-03,Thailand,Interior,3649.6
+2026-12-03,Thailand,Interior,4017.0
 2026-12-03,Turkey,Gulf,57032.8
 2026-12-03,Venezuela,Gulf,10998.9
 2026-12-03,Vietnam,Atlantic,367.4
@@ -2281,13 +2281,13 @@ week,destination,region,tonnes
 2026-12-10,Egypt,Gulf,57589.8
 2026-12-10,Germany,Gulf,56015.4
 2026-12-10,India,Interior,244.9
-2026-12-10,Indonesia,Interior,20256.5
+2026-12-10,Indonesia,Interior,28290.6
 2026-12-10,Japan,Gulf,42339.4
-2026-12-10,Japan,Interior,293.9
+2026-12-10,Japan,Interior,930.8
 2026-12-10,Korea Rep,Gulf,59986.6
-2026-12-10,Korea Rep,Interior,2082.0
+2026-12-10,Korea Rep,Interior,2449.4
 2026-12-10,Malaysia,Atlantic,4310.9
-2026-12-10,Malaysia,Interior,13716.6
+2026-12-10,Malaysia,Interior,17807.1
 2026-12-10,Mexico,Gulf,124928.6
 2026-12-10,Mexico,Interior,43408.8
 2026-12-10,Nepal,Atlantic,2057.5
@@ -2295,11 +2295,39 @@ week,destination,region,tonnes
 2026-12-10,Philippines,Interior,1935.0
 2026-12-10,Spain,Gulf,128080.4
 2026-12-10,Taiwan,Atlantic,1641.1
-2026-12-10,Taiwan,Interior,36545.0
+2026-12-10,Taiwan,Interior,38553.5
 2026-12-10,Thailand,Atlantic,1837.0
-2026-12-10,Thailand,Interior,7593.1
+2026-12-10,Thailand,Interior,10850.8
 2026-12-10,Tunisia,Gulf,29877.1
 2026-12-10,Un Kingdom,Gulf,66002.3
 2026-12-10,Vietnam,Atlantic,979.8
 2026-12-10,Vietnam,Gulf,57057.1
-2026-12-10,Vietnam,Interior,14231.0
+2026-12-10,Vietnam,Interior,18003.1
+2026-12-17,Algeria,Gulf,45997.9
+2026-12-17,Cambodia,Interior,244.9
+2026-12-17,China,Gulf,508047.2
+2026-12-17,China,Pacific,134705.9
+2026-12-17,Colombia,Gulf,7699.8
+2026-12-17,Egypt,Atlantic,51274.3
+2026-12-17,Egypt,Gulf,56228.0
+2026-12-17,Hong Kong,Interior,49.0
+2026-12-17,Indonesia,Atlantic,489.9
+2026-12-17,Indonesia,Interior,16288.5
+2026-12-17,Japan,Gulf,39607.6
+2026-12-17,Japan,Interior,685.8
+2026-12-17,Korea Rep,Interior,171.5
+2026-12-17,Malaysia,Atlantic,6588.9
+2026-12-17,Malaysia,Interior,15798.6
+2026-12-17,Mexico,Gulf,36406.0
+2026-12-17,Mexico,Interior,68256.6
+2026-12-17,Nepal,Atlantic,2302.4
+2026-12-17,Nepal,Interior,3061.7
+2026-12-17,Netherlands,Gulf,59171.9
+2026-12-17,Philippines,Interior,4139.5
+2026-12-17,Senegal,Interior,196.0
+2026-12-17,Taiwan,Atlantic,2302.4
+2026-12-17,Taiwan,Interior,21701.7
+2026-12-17,Thailand,Atlantic,3919.0
+2026-12-17,Thailand,Interior,8376.9
+2026-12-17,Vietnam,Gulf,57255.8
+2026-12-17,Vietnam,Interior,10752.9
