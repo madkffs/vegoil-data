@@ -2069,9 +2069,7 @@ def roni():
     import pandas as pd
     d = os.path.join(DATA, "climate"); os.makedirs(d, exist_ok=True)
     log, best = [], {}
-    txt = ["https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt", "https://www.cpc.ncep.noaa.gov/data/indices/roni.ascii.txt",
-           "https://www.cpc.ncep.noaa.gov/data/indices/RONI.v6.ascii.txt", "https://psl.noaa.gov/data/correlation/roni.data",
-           "https://psl.noaa.gov/data/timeseries/month/data/roni.data"]
+    txt = ["https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt"]
     pages = {"v6": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/",
              "v5": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/v5/"}
     for u in txt:
@@ -2090,7 +2088,7 @@ def roni():
             if len(rows) > 500: best.setdefault(k + "_html", (u, rows))
         except Exception as e:
             log.append({"url": u, "error": str(e)[:200]})
-    main = best.get("v6_html") or best.get("v6") or best.get("psl")
+    main = best.get("v6") or best.get("v6_html")  # CPC RONI.ascii.txt has 2 decimals; the HTML table 1. PSL roni.data is monthly, not seasonal: logged only
     res = {"log": log, "sources": {k: (v[0], len(v[1])) for k, v in best.items()}}
     if main:
         df = pd.DataFrame(main[1]).drop_duplicates(["year", "season"], keep="last")
