@@ -2030,6 +2030,77 @@ def epa_rin_prices():
         df.to_csv(p, index=False)
     return {"rows": len(df), "latest": str(df["week"].max())[:10] if len(df) else None}
 
+RONI_SEASONS = ["DJF", "JFM", "FMA", "MAM", "AMJ", "MJJ", "JJA", "JAS", "ASO", "SON", "OND", "NDJ"]
+
+def _roni_html_rows(html):
+    """Year rows of a CPC ENSO table page: a 4-digit year then up to 12 seasonal values (blank when not yet posted)."""
+    out = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S | re.I):
+        cells = [re.sub(r"<[^>]+>|&nbsp;", " ", c).strip() for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S | re.I)]
+        if len(cells) < 2 or not re.fullmatch(r"(19[5-9]\d|20[0-4]\d)", cells[0]):
+            continue
+        vals = cells[1:13]
+        if not any(re.fullmatch(r"-?\d+(\.\d+)?", v) for v in vals):
+            continue
+        for i, v in enumerate(vals):
+            if re.fullmatch(r"-?\d+(\.\d+)?", v):
+                out.append({"season": RONI_SEASONS[i], "year": int(cells[0]), "roni": float(v)})
+    return out
+
+def _roni_text_rows(t):
+    """Plain-text ENSO index files: 'SEAS YR TOTAL ANOM' (like oni.ascii.txt) or 'YEAR v1 .. v12' grids."""
+    out = []
+    for l in t.splitlines():
+        p = l.split()
+        if len(p) in (3, 4) and p[0] in RONI_SEASONS and re.fullmatch(r"\d{4}", p[1]):
+            try: out.append({"season": p[0], "year": int(p[1]), "roni": float(p[-1])})
+            except ValueError: pass
+        elif len(p) == 13 and re.fullmatch(r"(19|20)\d\d", p[0]):
+            for i, v in enumerate(p[1:]):
+                try:
+                    f = float(v)
+                    if abs(f) < 9: out.append({"season": RONI_SEASONS[i], "year": int(p[0]), "roni": f})
+                except ValueError: pass
+    return out
+
+def roni():
+    """NOAA CPC Relative Oceanic Nino Index (official ENSO index since 1 Feb 2026), ERSSTv6, plus the v5 table for reference.
+    Tries plain-text files first, then parses the CPC table pages. Writes data/climate/roni.csv (season, year, roni)."""
+    import pandas as pd
+    d = os.path.join(DATA, "climate"); os.makedirs(d, exist_ok=True)
+    log, best = [], {}
+    txt = ["https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt", "https://www.cpc.ncep.noaa.gov/data/indices/roni.ascii.txt",
+           "https://www.cpc.ncep.noaa.gov/data/indices/RONI.v6.ascii.txt", "https://psl.noaa.gov/data/correlation/roni.data",
+           "https://psl.noaa.gov/data/timeseries/month/data/roni.data"]
+    pages = {"v6": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/",
+             "v5": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/v5/"}
+    for u in txt:
+        try:
+            r = requests.get(u, headers=UA, timeout=40); rows = _roni_text_rows(r.text) if r.ok else []
+            log.append({"url": u, "status": r.status_code, "rows": len(rows), "head": r.text[:300]})
+            if len(rows) > 500 and "v6" not in best and "psl" not in u: best["v6"] = (u, rows)
+            if len(rows) > 500 and "psl" in u: best.setdefault("psl", (u, rows))
+        except Exception as e:
+            log.append({"url": u, "error": str(e)[:200]})
+    for k, u in pages.items():
+        try:
+            r = requests.get(u, headers=UA, timeout=40); rows = _roni_html_rows(r.text) if r.ok else []
+            links = sorted(set(re.findall(r'href="([^"]+\.(?:txt|ascii|data|csv))"', r.text, re.I)))[:20]
+            log.append({"url": u, "status": r.status_code, "rows": len(rows), "links": links})
+            if len(rows) > 500: best.setdefault(k + "_html", (u, rows))
+        except Exception as e:
+            log.append({"url": u, "error": str(e)[:200]})
+    main = best.get("v6_html") or best.get("v6") or best.get("psl")
+    res = {"log": log, "sources": {k: (v[0], len(v[1])) for k, v in best.items()}}
+    if main:
+        df = pd.DataFrame(main[1]).drop_duplicates(["year", "season"], keep="last")
+        df.to_csv(os.path.join(d, "roni.csv"), index=False); res["roni_csv"] = {"source": main[0], "rows": len(df)}
+    if "v5_html" in best:
+        pd.DataFrame(best["v5_html"][1]).drop_duplicates(["year", "season"], keep="last").to_csv(os.path.join(d, "roni_v5.csv"), index=False)
+    with open(os.path.join(d, "roni_probe.json"), "w") as f:
+        json.dump(res, f, indent=1)
+    return res
+
 def climate_indices():
     """El Nino (NOAA weekly Nino 3.4 and monthly ONI) and Indian Ocean Dipole (Bureau of Meteorology weekly) indices."""
     import pandas as pd
@@ -2050,7 +2121,9 @@ def climate_indices():
     if len(nino) > 100: nino.to_csv(os.path.join(d, "nino34_weekly.csv"), index=False)
     if len(iod) > 100: iod.to_csv(os.path.join(d, "iod_weekly.csv"), index=False)
     if len(oni) > 100: oni.to_csv(os.path.join(d, "oni.csv"), index=False)
-    return {"nino": len(nino), "iod": len(iod), "oni": len(oni)}
+    try: rn = roni().get("roni_csv", {}).get("rows")
+    except Exception as e: rn = "error: " + str(e)[:100]
+    return {"nino": len(nino), "iod": len(iod), "oni": len(oni), "roni": rn}
 
 def climate_hist():
     """Long histories for the ENSO/IOD vs palm chart: monthly DMI (NOAA PSL, HadISST), MPOB monthly CPO production
@@ -2697,6 +2770,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "roni":
+        print(json.dumps(roni(), indent=1)[:4000]); return
     if mode == "climate_hist":
         print(json.dumps(climate_hist(), indent=1)[:3000]); return
     if mode == "usda_exports":
