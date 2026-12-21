@@ -1,0 +1,68 @@
+{
+ "log": [
+  {
+   "url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+   "status": 200,
+   "rows": 922,
+   "head": "SEAS   YR  ANOM\nDJF  1950 -1.19\nJFM  1950 -1.08\nFMA  1950 -0.96\nMAM  1950 -1.00\nAMJ  1950 -0.99\nMJJ  1950 -0.75\nJJA  1950 -0.38\nJAS  1950 -0.32\nASO  1950 -0.29\nSON  1950 -0.38\nOND  1950 -0.36\nNDJ  1950 -0.50\nDJF  1951 -0.28\nJFM  1951  0.09\nFMA  1951  0.48\nMAM  1951  0.63\nAMJ  1951  0.59\nMJJ  1951  0"
+  },
+  {
+   "url": "https://www.cpc.ncep.noaa.gov/data/indices/roni.ascii.txt",
+   "status": 404,
+   "rows": 0,
+   "head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  {
+   "url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.v6.ascii.txt",
+   "status": 404,
+   "rows": 0,
+   "head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  {
+   "url": "https://psl.noaa.gov/data/correlation/roni.data",
+   "status": 404,
+   "rows": 0,
+   "head": "\n\n\n\n\n\n\n\n\n<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta charset=\"ISO-8859-1\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <meta name=\"description\" content=\"US Department of Comme"
+  },
+  {
+   "url": "https://psl.noaa.gov/data/timeseries/month/data/roni.data",
+   "status": 200,
+   "rows": 924,
+   "head": " 1949 2026\n1949 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00  -1.03\n1950  -1.34  -1.19  -0.70  -0.99  -1.32  -0.66  -0.27  -0.23  -0.48  -0.16  -0.51  -0.42\n1951  -0.58   0.17   0.67   0.60   0.61   0.55   0.90   0.93   1.07   1.14   0.74   0.93\n1952   0.47   0.54  -0"
+  },
+  {
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/",
+   "status": 200,
+   "rows": 922,
+   "links": []
+  },
+  {
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/v5/",
+   "status": 200,
+   "rows": 917,
+   "links": []
+  }
+ ],
+ "sources": {
+  "v6": [
+   "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+   922
+  ],
+  "psl": [
+   "https://psl.noaa.gov/data/timeseries/month/data/roni.data",
+   924
+  ],
+  "v6_html": [
+   "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/",
+   922
+  ],
+  "v5_html": [
+   "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/v5/",
+   917
+  ]
+ },
+ "roni_csv": {
+  "source": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/",
+  "rows": 922
+ }
+}
