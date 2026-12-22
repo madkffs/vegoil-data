@@ -2388,6 +2388,23 @@ def discovery2():
     with open(os.path.join(d, "disc2_log.json"), "w") as f: json.dump(out, f, indent=1, ensure_ascii=False, default=str)
     return out
 
+def discovery3():
+    """One-off: Sina intraday for current Dalian palm/soyoil contracts (to remove roll jumps)."""
+    d = os.path.join(DATA, "disc"); os.makedirs(d, exist_ok=True)
+    H = {**UA, "Referer": "https://finance.sina.com.cn"}
+    out = {}
+    for c in ["P2701", "P2705", "Y2701", "Y2705"]:
+        for typ in [5, 15, 60]:
+            nm = f"sina_in_{c}_{typ}.txt"
+            try:
+                r = requests.get(f"https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_{c}_{typ}=/InnerFuturesNewService.getFewMinLine?symbol={c}&type={typ}", headers=H, timeout=40)
+                with open(os.path.join(d, nm), "w") as f: f.write(r.text)
+                out[nm] = {"len": len(r.text), "head": r.text[:120]}
+            except Exception as e:
+                out[nm] = str(e)[:120]
+    with open(os.path.join(d, "disc3_log.json"), "w") as f: json.dump(out, f, indent=1)
+    return out
+
 def lead_ar():
     """One-off: Argentine soybean oil FOB month-ends. Bolsa de Cereales daily FOB CSV and MAGyP official FOB API,
     queried sequentially (politely) for the last business day of each month."""
@@ -3102,6 +3119,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "discovery3":
+        print(json.dumps(discovery3())[:2000]); return
     if mode == "discovery2":
         print(json.dumps(discovery2(), ensure_ascii=False, default=str)[:3000]); return
     if mode == "discovery":
