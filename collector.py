@@ -2285,6 +2285,51 @@ def lead_data():
     with open(os.path.join(d, "lead_log.json"), "w") as f: json.dump(out, f, indent=1, default=str)
     return out
 
+def lead_ar():
+    """One-off: Argentine soybean oil FOB month-ends. Bolsa de Cereales daily FOB CSV and MAGyP official FOB API,
+    queried sequentially (politely) for the last business day of each month."""
+    import pandas as pd, calendar, io
+    d = os.path.join(DATA, "hist"); os.makedirs(d, exist_ok=True)
+    out = {"bc": 0, "mg": 0}; bc_rows, mg_rows = [], []
+    t0 = time.time()
+    months = [(y, m) for y in range(2026, 2004, -1) for m in range(12, 0, -1) if dt.date(y, m, 1) <= dt.date.today()]
+    for (y, m) in months:
+        if time.time() - t0 > 1500: out["stopped_at"] = f"{y}-{m:02d}"; break
+        last = calendar.monthrange(y, m)[1]
+        got_bc = got_mg = False
+        for back in range(0, 6):
+            dd = dt.date(y, m, last) - dt.timedelta(days=back)
+            if dd.weekday() >= 5 or dd >= dt.date.today(): continue
+            if not got_bc:
+                try:
+                    r = requests.get(f"https://www.bolsadecereales.com/admin/reportes/reportes_csv.php?reporte=fob&fecha={dd.isoformat()}", headers=UA, timeout=(10, 30))
+                    t = r.text
+                    if r.ok and re.search(r"ACEITE", t, re.I):
+                        for line in t.splitlines():
+                            if re.search(r"ACEITE DE SOJA|ACEITE SOJA", line, re.I):
+                                bc_rows.append({"date": dd.isoformat(), "line": line[:300]})
+                        got_bc = True
+                        if out["bc"] == 0: open(os.path.join(d, "bc_sample.csv"), "w").write(t[:3000])
+                        out["bc"] += 1
+                except Exception as e:
+                    out["bc_err"] = str(e)[:150]
+            if not got_mg:
+                try:
+                    r = requests.get("https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha=" + dd.strftime("%d/%m/%Y"), headers=UA, timeout=(10, 30))
+                    j = r.json() if r.ok else {}
+                    posts = j.get("posts", []) if isinstance(j, dict) else []
+                    sel = [dict(x, _date=dd.isoformat()) for x in posts if str(x.get("posicion", "")).startswith(("1507", "1201", "2304", "1512"))]
+                    if sel: mg_rows += sel; got_mg = True; out["mg"] += 1
+                except Exception as e:
+                    out["mg_err"] = str(e)[:150]
+            time.sleep(0.4)
+            if got_bc and got_mg: break
+    out["secs"] = round(time.time() - t0)
+    if bc_rows: pd.DataFrame(bc_rows).to_csv(os.path.join(d, "bc_fob_soyoil_monthend.csv"), index=False)
+    if mg_rows: pd.DataFrame(mg_rows).to_csv(os.path.join(d, "magyp_fob_monthend.csv"), index=False)
+    with open(os.path.join(d, "lead_ar_log.json"), "w") as f: json.dump(out, f, indent=1)
+    return out
+
 def climate_indices():
     """El Nino (NOAA weekly Nino 3.4 and monthly ONI) and Indian Ocean Dipole (Bureau of Meteorology weekly) indices."""
     import pandas as pd
@@ -2954,6 +2999,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "lead_ar":
+        print(json.dumps(lead_ar(), indent=1)); return
     if mode == "lead_data":
         print(json.dumps(lead_data(), indent=1, default=str)[:4000]); return
     if mode == "price_hist":
