@@ -1,33 +1,43 @@
 {
  "ZL=F": {
-  "error": "No module named 'yfinance'"
+  "rows": 275,
+  "first": "2000-03-01 05:00"
  },
  "ZS=F": {
-  "error": "No module named 'yfinance'"
+  "rows": 269,
+  "first": "2000-09-01 04:00"
  },
  "ZM=F": {
-  "error": "No module named 'yfinance'"
+  "rows": 273,
+  "first": "2000-05-01 04:00"
  },
  "BZ=F": {
-  "error": "No module named 'yfinance'"
+  "rows": 199,
+  "first": "2007-08-01 04:00"
  },
  "CL=F": {
-  "error": "No module named 'yfinance'"
+  "rows": 270,
+  "first": "2000-08-01 04:00"
  },
  "HO=F": {
-  "error": "No module named 'yfinance'"
+  "rows": 269,
+  "first": "2000-09-01 04:00"
  },
  "MYR=X": {
-  "error": "No module named 'yfinance'"
+  "rows": 277,
+  "first": "2003-12-01 00:00"
  },
  "IDR=X": {
-  "error": "No module named 'yfinance'"
+  "rows": 300,
+  "first": "2001-06-30 23:00"
  },
  "DX-Y.NYB": {
-  "error": "No module named 'yfinance'"
+  "rows": 504,
+  "first": "1985-01-01 05:00"
  },
  "INR=X": {
-  "error": "No module named 'yfinance'"
+  "rows": 277,
+  "first": "2003-12-01 00:00"
  },
  "wb_links": [
   "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
@@ -36,9 +46,24 @@
   "status": 200,
   "bytes": 588632
  },
- "wb": {
-  "error": "`Import openpyxl` failed.  Use pip, conda, or your preferred package management tool to install the openpyxl package."
- },
+ "wb_cols": [
+  "nan",
+  "Crude oil, average",
+  "Crude oil, Brent",
+  "Crude oil, Dubai",
+  "Crude oil, WTI",
+  "Coconut oil",
+  "Palm oil",
+  "Palm kernel oil",
+  "Soybeans",
+  "Soybean oil",
+  "Soybean meal",
+  "Rapeseed oil",
+  "Sunflower oil",
+  "Maize",
+  "Wheat, US SRW",
+  "Wheat, US HRW"
+ ],
  "psd": {
   "rows": 129384
  }
