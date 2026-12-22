@@ -2224,6 +2224,67 @@ def price_hist():
     with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1, default=str)
     return out
 
+def lead_data():
+    """One-off: month-end Argentine official FOB prices (MAGyP API, Ley 21.453) 2000-2026 for soy/sun products; Sina global
+    daily klines for CBOT soy complex and energy; Yahoo monthly for canola, BRL, ARS, CNY."""
+    import pandas as pd, calendar
+    from concurrent.futures import ThreadPoolExecutor
+    d = os.path.join(DATA, "hist"); os.makedirs(d, exist_ok=True)
+    out = {}
+    urls = ["https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/ws/ssma/precios_fob.php?Fecha={}",
+            "https://monitorsiogranos.magyp.gob.ar/ws/ssma/precios_fob.php?Fecha={}"]
+    keep = re.compile(r"SOJA|GIRASOL|1507|1512|2304|1201", re.I)
+    sample = {}
+    def month(ym):
+        y, m = ym
+        last = calendar.monthrange(y, m)[1]
+        for back in range(0, 8):
+            dd = dt.date(y, m, last) - dt.timedelta(days=back)
+            if dd.weekday() >= 5 or dd > dt.date.today(): continue
+            fs = dd.strftime("%d/%m/%Y")
+            for u in urls:
+                try:
+                    r = requests.get(u.format(fs), headers=UA, timeout=(10, 40))
+                    if not r.ok or len(r.text) < 50: continue
+                    j = r.json()
+                    if not sample: sample["x"] = r.text[:4000]
+                    recs = j if isinstance(j, list) else next((v for v in j.values() if isinstance(v, list)), [])
+                    if isinstance(j, dict) and not recs:
+                        for v in j.values():
+                            if isinstance(v, dict):
+                                recs = next((w for w in v.values() if isinstance(w, list)), [])
+                                if recs: break
+                    rows = [dict(x, _date=dd.isoformat()) for x in recs if isinstance(x, dict) and keep.search(json.dumps(x, ensure_ascii=False))]
+                    if rows: return rows
+                except Exception:
+                    continue
+        return []
+    t0 = time.time(); allrows = []
+    months = [(y, m) for y in range(2000, 2027) for m in range(1, 13) if dt.date(y, m, 1) <= dt.date.today()]
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        for rows in ex.map(month, months):
+            allrows += rows
+    out["fob_ar"] = {"rows": len(allrows), "months": len({r["_date"][:7] for r in allrows}), "secs": round(time.time() - t0)}
+    with open(os.path.join(d, "fob_ar_sample.txt"), "w") as f: f.write(sample.get("x", ""))
+    if allrows: pd.DataFrame(allrows).to_csv(os.path.join(d, "fob_ar_monthend.csv"), index=False)
+    for sym in ["BO", "S", "SM", "OIL", "CL", "HO", "NG", "C", "W", "RS", "GO", "FCPO", "CPO"]:
+        try:
+            rows = sina_kline("global", sym)
+            if rows:
+                pd.DataFrame(rows).to_csv(os.path.join(d, f"sina_{sym}.csv"), index=False)
+            out["sina_" + sym] = {"rows": len(rows), "first": rows[0]["time_utc"] if rows else None}
+        except Exception as e:
+            out["sina_" + sym] = {"error": str(e)[:120]}
+    for sym in ["RS=F", "BRL=X", "ARS=X", "CNY=X", "KE=F", "ZC=F"]:
+        try:
+            _, rows = yahoo_chart(sym, interval="1mo", rng="max")
+            pd.DataFrame(rows).to_csv(os.path.join(d, "yahoo_" + re.sub(r"[^A-Za-z0-9]", "_", sym) + "_monthly.csv"), index=False)
+            out[sym] = {"rows": len(rows), "first": rows[0]["time_utc"]}
+        except Exception as e:
+            out[sym] = {"error": str(e)[:120]}
+    with open(os.path.join(d, "lead_log.json"), "w") as f: json.dump(out, f, indent=1, default=str)
+    return out
+
 def climate_indices():
     """El Nino (NOAA weekly Nino 3.4 and monthly ONI) and Indian Ocean Dipole (Bureau of Meteorology weekly) indices."""
     import pandas as pd
@@ -2893,6 +2954,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "lead_data":
+        print(json.dumps(lead_data(), indent=1, default=str)[:4000]); return
     if mode == "price_hist":
         print(json.dumps(price_hist(), indent=1, default=str)[:4000]); return
     if mode == "palm_prices":
