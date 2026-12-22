@@ -1,12 +1,9 @@
 {
- "run_utc": "2026-12-22 06:35",
+ "run_utc": "2026-12-22 14:36",
  "mode": "update",
  "errors": {
   "MWE=F": "no data",
   "RS=F": "no data",
-  "usda_psd_oils": "HTTPSConnectionPool(host='apps.fas.usda.gov', port=443): Max retries exceeded with url: /psdonline/downloads/psd_oilseeds_csv.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='apps.fas.usda.go",
-  "eia_biofuel_feedstock": "EIA feedstock: no file",
-  "ec_taxud_vegoil": "taxud: no rows {\"2024\": [500, \"{\\n  \\\"error\\\" : \\\"Internal Server Error\\\",\\n  \\\"status\\\" : \\\"500\\\",\\n  \\\"message\\\" : \\\"An internal error occurred on the server.\\\",\\n  \\\"technicalErrorMessage\\\" : \\\"Ple",
   "palm_fob": "could not convert string to float: ''"
  },
  "nabsa_rows": {
