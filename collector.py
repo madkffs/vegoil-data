@@ -2363,6 +2363,31 @@ def discovery():
     with open(os.path.join(d, "disc_log.json"), "w") as f: json.dump(out, f, indent=1, ensure_ascii=False, default=str)
     return out
 
+def discovery2():
+    """One-off: Eastmoney intraday klines, fetched slowly, for BMD palm (110.MPM*), DCE palm/soyoil (114.*), CBOT soyoil (103.ZL*)."""
+    d = os.path.join(DATA, "disc"); os.makedirs(d, exist_ok=True)
+    EH = {**UA, "Referer": "https://quote.eastmoney.com/"}
+    out = {}
+    secs = ["110.MPM27H", "110.MPM27G", "110.MPM27F", "110.MPM27J", "110.MPM27K", "110.MPM00Y",
+            "114.p2705", "114.p2701", "114.y2705", "114.y2701", "114.pm", "114.ym", "103.ZL27H", "103.ZL27K"]
+    for sid in secs:
+        for klt in [5, 1, 15, 60, 101]:
+            nm = f"em_{sid.replace('.', '_')}_{klt}.json"
+            for attempt in range(4):
+                time.sleep(2.5 + attempt * 4)
+                try:
+                    r = requests.get("https://push2his.eastmoney.com/api/qt/stock/kline/get", params={"secid": sid, "klt": klt, "fqt": 0, "beg": "0", "end": "20500101", "lmt": "100000",
+                                     "fields1": "f1,f2,f3,f4,f5,f6", "fields2": "f51,f52,f53,f54,f55,f56,f57,f58"}, headers=EH, timeout=40)
+                    j = r.json().get("data") or {}
+                    kl = j.get("klines") or []
+                    with open(os.path.join(d, nm), "w") as f: f.write(r.text)
+                    out[nm] = {"n": len(kl), "name": j.get("name"), "first": kl[0] if kl else None, "last": kl[-1] if kl else None}
+                    break
+                except Exception as e:
+                    out[nm] = {"error": str(e)[:100], "attempt": attempt}
+    with open(os.path.join(d, "disc2_log.json"), "w") as f: json.dump(out, f, indent=1, ensure_ascii=False, default=str)
+    return out
+
 def lead_ar():
     """One-off: Argentine soybean oil FOB month-ends. Bolsa de Cereales daily FOB CSV and MAGyP official FOB API,
     queried sequentially (politely) for the last business day of each month."""
@@ -3077,6 +3102,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "discovery2":
+        print(json.dumps(discovery2(), ensure_ascii=False, default=str)[:3000]); return
     if mode == "discovery":
         print(json.dumps(discovery(), default=str)[:3000]); return
     if mode == "lead_ar":
