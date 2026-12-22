@@ -2153,6 +2153,30 @@ def palm_hist():
     with open(os.path.join(d, "palm_hist_log.json"), "w") as f: json.dump(out, f, indent=1)
     return out
 
+def palm_prices():
+    """One-off: MPOB monthly local-delivered CPO prices (price.mpob.gov.my yearly PDFs) and BNM table VIII.7 (monthly
+    PORLA/MPOB local-delivered CPO average), saved as extracted text for parsing."""
+    import pdfplumber, io
+    d = os.path.join(DATA, "palm", "prices_raw"); os.makedirs(d, exist_ok=True)
+    out = {}
+    urls = {f"mpob_{y}": f"https://price.mpob.gov.my/pdf/monthly/palm_product/{y}-12-01" for y in range(2013, 2026)}
+    urls["mpob_2026"] = "https://price.mpob.gov.my/pdf/monthly/palm_product/2026-11-01"
+    urls["bnm_a"] = "https://www.bnm.gov.my/documents/20124/74952/viii_07.pdf"
+    urls["bnm_b"] = "https://www.bnm.gov.my/media/zp1g4nwd/viii_07.pdf"
+    for k, u in urls.items():
+        try:
+            r = requests.get(u, headers=UA, timeout=(15, 90))
+            info = {"status": r.status_code, "bytes": len(r.content), "ctype": r.headers.get("content-type")}
+            if r.ok and r.content[:4] == b"%PDF":
+                with pdfplumber.open(io.BytesIO(r.content)) as pdf:
+                    txt = "\n".join(f"=== page {i + 1}\n" + (pg.extract_text() or "") for i, pg in enumerate(pdf.pages[:40]))
+                open(os.path.join(d, k + ".txt"), "w").write(txt); info["pages"] = txt.count("=== page")
+            out[k] = info
+        except Exception as e:
+            out[k] = {"error": str(e)[:200]}
+    with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1)
+    return out
+
 def climate_indices():
     """El Nino (NOAA weekly Nino 3.4 and monthly ONI) and Indian Ocean Dipole (Bureau of Meteorology weekly) indices."""
     import pandas as pd
@@ -2822,6 +2846,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "palm_prices":
+        print(json.dumps(palm_prices(), indent=1)[:4000]); return
     if mode == "palm_hist":
         print(json.dumps(palm_hist(), indent=1)[:4000]); return
     if mode == "roni":
