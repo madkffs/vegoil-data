@@ -2177,6 +2177,53 @@ def palm_prices():
     with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1)
     return out
 
+def price_hist():
+    """One-off: long monthly histories for palm price-driver analysis. Yahoo monthly (max) for soyoil, crude, heating oil,
+    ringgit, rupiah, dollar index; World Bank Pink Sheet monthly prices; USDA PSD vegetable-oil balances (palm, soy, rapeseed,
+    sunflower) for all countries."""
+    import pandas as pd, zipfile, io, csv
+    d = os.path.join(DATA, "hist"); os.makedirs(d, exist_ok=True)
+    out = {}
+    for sym in ["ZL=F", "ZS=F", "ZM=F", "BZ=F", "CL=F", "HO=F", "MYR=X", "IDR=X", "DX-Y.NYB", "INR=X"]:
+        try:
+            _, rows = yahoo_chart(sym, interval="1mo", rng="max")
+            pd.DataFrame(rows).to_csv(os.path.join(d, "yahoo_" + re.sub(r"[^A-Za-z0-9]", "_", sym) + "_monthly.csv"), index=False)
+            out[sym] = {"rows": len(rows), "first": rows[0]["time_utc"]}
+        except Exception as e:
+            out[sym] = {"error": str(e)[:200]}
+    try:
+        pg = requests.get("https://www.worldbank.org/en/research/commodity-markets", headers=UA, timeout=(15, 60)).text
+        links = re.findall(r'href="([^"]+CMO-Historical-Data-Monthly\.xlsx)"', pg)
+        out["wb_links"] = links[:3]
+        if links:
+            u = links[0] if links[0].startswith("http") else "https://www.worldbank.org" + links[0]
+            r = requests.get(u, headers=UA, timeout=(15, 120))
+            out["wb_xlsx"] = {"status": r.status_code, "bytes": len(r.content)}
+            x = pd.read_excel(io.BytesIO(r.content), sheet_name="Monthly Prices", header=None)
+            hdr_row = next(i for i in range(10) if any(str(v).strip().lower().startswith("crude oil") for v in x.iloc[i].values))
+            cols = [str(v).strip() for v in x.iloc[hdr_row].values]
+            body = x.iloc[hdr_row + 3:].copy(); body.columns = cols
+            keep = [c for c in cols if re.search(r"palm|soybean|rapeseed|sunflower|crude oil|coconut|maize|wheat|^nan$", c, re.I)]
+            body = body[keep]; body = body.rename(columns={keep[0]: "month"})
+            body.to_csv(os.path.join(d, "worldbank_monthly.csv"), index=False)
+            out["wb_cols"] = keep
+    except Exception as e:
+        out["wb"] = {"error": str(e)[:300]}
+    try:
+        r = requests.get("https://apps.fas.usda.gov/psdonline/downloads/psd_oilseeds_csv.zip", headers=UA, timeout=(15, 180))
+        z = zipfile.ZipFile(io.BytesIO(r.content)); name = [n for n in z.namelist() if n.lower().endswith(".csv")][0]
+        want = {"Oil, Palm", "Oil, Soybean", "Oil, Rapeseed", "Oil, Sunflowerseed", "Oil, Palm Kernel"}
+        attrs = {"Beginning Stocks", "Production", "Imports", "Exports", "Domestic Consumption", "Ending Stocks", "Industrial Dom. Cons.", "Food Use Dom. Cons."}
+        rows = [x for x in csv.DictReader(io.TextIOWrapper(z.open(name), encoding="utf-8-sig"))
+                if x.get("Commodity_Description") in want and x.get("Attribute_Description") in attrs]
+        df = pd.DataFrame([{"commodity": x["Commodity_Description"], "country": x["Country_Name"], "my": int(x["Market_Year"]),
+                            "attr": x["Attribute_Description"], "kt": float(x["Value"])} for x in rows])
+        df.to_csv(os.path.join(d, "psd_vegoils.csv"), index=False); out["psd"] = {"rows": len(df)}
+    except Exception as e:
+        out["psd"] = {"error": str(e)[:300]}
+    with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1, default=str)
+    return out
+
 def climate_indices():
     """El Nino (NOAA weekly Nino 3.4 and monthly ONI) and Indian Ocean Dipole (Bureau of Meteorology weekly) indices."""
     import pandas as pd
@@ -2846,6 +2893,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "price_hist":
+        print(json.dumps(price_hist(), indent=1, default=str)[:4000]); return
     if mode == "palm_prices":
         print(json.dumps(palm_prices(), indent=1)[:4000]); return
     if mode == "palm_hist":
