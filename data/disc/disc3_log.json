@@ -1,0 +1,50 @@
+{
+ "sina_in_P2701_5.txt": {
+  "len": 113730,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _P2701_5=([{\"d\":\"2026-12-02 10:05:00\",\"o\":\"8470.000\",\"h\":\"8476.000\""
+ },
+ "sina_in_P2701_15.txt": {
+  "len": 114777,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _P2701_15=([{\"d\":\"2026-10-21 14:30:00\",\"o\":\"9654.000\",\"h\":\"9655.000"
+ },
+ "sina_in_P2701_60.txt": {
+  "len": 115092,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _P2701_60=([{\"d\":\"2026-04-13 11:15:00\",\"o\":\"9434.000\",\"h\":\"9475.000"
+ },
+ "sina_in_P2705_5.txt": {
+  "len": 114543,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _P2705_5=([{\"d\":\"2026-12-02 10:05:00\",\"o\":\"8926.000\",\"h\":\"8932.000\""
+ },
+ "sina_in_P2705_15.txt": {
+  "len": 115054,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _P2705_15=([{\"d\":\"2026-10-21 14:30:00\",\"o\":\"10159.000\",\"h\":\"10161.0"
+ },
+ "sina_in_P2705_60.txt": {
+  "len": 99360,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _P2705_60=([{\"d\":\"2026-05-19 22:00:00\",\"o\":\"9839.000\",\"h\":\"9839.000"
+ },
+ "sina_in_Y2701_5.txt": {
+  "len": 113667,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _Y2701_5=([{\"d\":\"2026-12-02 10:05:00\",\"o\":\"8662.000\",\"h\":\"8667.000\""
+ },
+ "sina_in_Y2701_15.txt": {
+  "len": 114390,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _Y2701_15=([{\"d\":\"2026-10-21 14:30:00\",\"o\":\"8923.000\",\"h\":\"8926.000"
+ },
+ "sina_in_Y2701_60.txt": {
+  "len": 114354,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _Y2701_60=([{\"d\":\"2026-04-13 11:15:00\",\"o\":\"8435.000\",\"h\":\"8451.000"
+ },
+ "sina_in_Y2705_5.txt": {
+  "len": 114382,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _Y2705_5=([{\"d\":\"2026-12-02 10:00:00\",\"o\":\"8394.000\",\"h\":\"8401.000\""
+ },
+ "sina_in_Y2705_15.txt": {
+  "len": 114288,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _Y2705_15=([{\"d\":\"2026-10-21 14:30:00\",\"o\":\"8768.000\",\"h\":\"8768.000"
+ },
+ "sina_in_Y2705_60.txt": {
+  "len": 98250,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _Y2705_60=([{\"d\":\"2026-05-19 22:00:00\",\"o\":\"8442.000\",\"h\":\"8445.000"
+ }
+}
