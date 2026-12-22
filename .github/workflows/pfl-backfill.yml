@@ -19,12 +19,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests pdfplumber pandas
-      - run: python collector.py roni
+      - run: python collector.py palm_hist
       - name: commit data
         run: |
           git config user.name "data-bot"
           git config user.email "data-bot@users.noreply.github.com"
           git add data
-          git diff --cached --quiet || git commit -m "roni $(date -u +%Y-%m-%dT%H:%MZ)"
+          git diff --cached --quiet || git commit -m "palm_hist $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase -X theirs origin main || (git rebase --abort; git pull --no-rebase -X ours origin main)
           git push

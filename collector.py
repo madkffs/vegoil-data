@@ -2099,6 +2099,60 @@ def roni():
         json.dump(res, f, indent=1)
     return res
 
+def palm_hist():
+    """One-off/occasional: MPOB monthly supply and demand (production, closing stocks, exports, imports of palm oil) from the
+    bepi web_report1 yearly summaries, 2008 onward; full Sina FCPO daily history; FRED/IMF monthly palm oil and MYR/USD for the
+    years Sina and MPOB do not cover."""
+    import pandas as pd
+    from concurrent.futures import ThreadPoolExecutor
+    out = {}
+    d = os.path.join(DATA, "palm"); os.makedirs(d, exist_ok=True)
+    MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    clean = lambda x: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x).replace("&nbsp;", " ")).strip()
+    def one(y):
+        r = requests.get(f"https://bepi.mpob.gov.my/stat/web_report1.php?val={y}84", headers=UA, timeout=(15, 90))
+        trs = [[clean(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S | re.I)] for tr in re.split(r"</tr>", r.text, flags=re.I)]
+        hdr = next((row for row in trs if sum(1 for c in row if c[:3] in MON) >= 6), None)
+        if not hdr: return y, []
+        months = [c for c in hdr if c[:3] in MON]
+        start = dt.date(y - 1, 12, 1) if months[0].startswith("Dec") else dt.date(y, MON.index(months[0][:3]) + 1, 1)
+        sec, rows = None, {}
+        want = {("PRODUCTION", "crude palm oil"): "production", ("CLOSING STOCK", "palm oil"): "stocks",
+                ("EXPORT", "palm oil"): "exports", ("IMPORT", "palm oil (cpo+ppo)"): "imports"}
+        for row in trs:
+            if len(row) == 1 and row[0].isupper(): sec = row[0]; continue
+            if not row or not sec: continue
+            for (s0, lab), key in want.items():
+                if sec.startswith(s0) and row[0].lower() == lab:
+                    cells = row[1:1 + len(months)]
+                    for i, c in enumerate(cells):
+                        c = c.replace(",", "")
+                        if re.fullmatch(r"\d+(\.\d+)?", c):
+                            mm = start.month - 1 + i
+                            rows.setdefault(f"{start.year + mm // 12}-{mm % 12 + 1:02d}", {})[key] = float(c)
+        return y, [{"month": k, **v, "report_year": y} for k, v in rows.items()]
+    allrows = []
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        for y, rows in ex.map(one, range(2008, dt.date.today().year + 2)):
+            allrows += rows; out[f"mpob_{y}"] = len(rows)
+    if allrows:
+        df = pd.DataFrame(allrows).sort_values(["month", "report_year"]).groupby("month").last().reset_index()
+        df.to_csv(os.path.join(d, "mpob_sd_monthly.csv"), index=False); out["mpob_rows"] = len(df)
+    try:
+        rows = sina_kline("global", "FCPO")
+        pd.DataFrame(rows).to_csv(os.path.join(d, "fcpo_sina_full.csv"), index=False)
+        out["sina_fcpo"] = {"rows": len(rows), "first": rows[0]["time_utc"] if rows else None}
+    except Exception as e:
+        out["sina_fcpo"] = {"error": str(e)[:200]}
+    for sid in ("PPOILUSDM", "EXMAUS"):
+        try:
+            r = requests.get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}", headers=UA, timeout=(15, 60))
+            open(os.path.join(d, f"fred_{sid}.csv"), "w").write(r.text); out[sid] = {"status": r.status_code, "lines": r.text.count("\n"), "head": r.text[:80]}
+        except Exception as e:
+            out[sid] = {"error": str(e)[:200]}
+    with open(os.path.join(d, "palm_hist_log.json"), "w") as f: json.dump(out, f, indent=1)
+    return out
+
 def climate_indices():
     """El Nino (NOAA weekly Nino 3.4 and monthly ONI) and Indian Ocean Dipole (Bureau of Meteorology weekly) indices."""
     import pandas as pd
@@ -2768,6 +2822,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "palm_hist":
+        print(json.dumps(palm_hist(), indent=1)[:4000]); return
     if mode == "roni":
         print(json.dumps(roni(), indent=1)[:4000]); return
     if mode == "climate_hist":
