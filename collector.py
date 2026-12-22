@@ -2285,6 +2285,84 @@ def lead_data():
     with open(os.path.join(d, "lead_log.json"), "w") as f: json.dump(out, f, indent=1, default=str)
     return out
 
+def discovery():
+    """One-off: who-leads-whom data. Sina/Eastmoney intraday bars for DCE palm olein / soyoil and BMD FCPO, CBOT soyoil;
+    Yahoo intraday; daily volume/open interest; CFTC Commitments of Traders history for CBOT soybean oil."""
+    import pandas as pd
+    d = os.path.join(DATA, "disc"); os.makedirs(d, exist_ok=True)
+    out = {}
+    H = {**UA, "Referer": "https://finance.sina.com.cn"}
+    def save(name, text):
+        with open(os.path.join(d, name), "w") as f: f.write(text)
+    def get(url, name, hdr=H, timeout=40):
+        try:
+            r = requests.get(url, headers=hdr, timeout=timeout)
+            save(name, r.text)
+            out[name] = {"status": r.status_code, "len": len(r.text), "head": r.text[:160]}
+        except Exception as e:
+            out[name] = {"error": str(e)[:160]}
+    # 1. Sina domestic (DCE/CZCE) minute bars: continuous + individual palm/soyoil contracts
+    for sym in ["P0", "Y0", "OI0"]:
+        for typ in [1, 5, 15, 60]:
+            get(f"https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_{sym}_{typ}=/InnerFuturesNewService.getFewMinLine?symbol={sym}&type={typ}", f"sina_in_{sym}_{typ}.txt")
+    for c in ["P2601", "P2605", "P2609", "P2509", "P2505", "P2501", "Y2601", "Y2605", "Y2509", "Y2505"]:
+        for typ in [5, 60]:
+            get(f"https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_{c}_{typ}=/InnerFuturesNewService.getFewMinLine?symbol={c}&type={typ}", f"sina_in_{c}_{typ}.txt")
+    # 2. Sina global minute bars
+    for sym in ["FCPO", "BO", "HO", "CL"]:
+        for typ in [1, 5, 15, 60]:
+            get(f"https://gu.sina.cn/ft/api/jsonp.php/var%20_{sym}_{typ}=/GlobalService.getMink?symbol={sym}&type={typ}", f"sina_gl_{sym}_{typ}.txt")
+        get(f"https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_{sym}=/GlobalFuturesService.getGlobalFuturesMinLine?symbol={sym}", f"sina_gl_{sym}_minline.txt")
+    # 3. Sina daily raw (all fields, incl. open interest where given)
+    for sym in ["P0", "Y0", "OI0", "M0"]:
+        get(f"https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_{sym}=/InnerFuturesNewService.getDailyKLine?symbol={sym}", f"sina_in_{sym}_daily.txt")
+    for sym in ["FCPO", "BO"]:
+        get(f"https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_{sym}=/GlobalFuturesService.getGlobalFuturesDailyKLine?symbol={sym}", f"sina_gl_{sym}_daily.txt")
+    # 4. Eastmoney: find quote ids, then minute/daily klines
+    EH = {**UA, "Referer": "https://quote.eastmoney.com/"}
+    ids = set()
+    for q in ["FCPO", "马棕", "棕榈油", "豆油", "美豆油", "ZL"]:
+        try:
+            r = requests.get("https://searchapi.eastmoney.com/api/suggest/get", params={"input": q, "type": "14", "token": "D43BF722C8E33BDC906FB84D85E326E8", "count": "20"}, headers=EH, timeout=20)
+            save(f"em_suggest_{len(ids)}_{abs(hash(q))%997}.json", r.text)
+            for it in (r.json().get("QuotationCodeTable") or {}).get("Data") or []:
+                ids.add((it.get("QuoteID"), it.get("Name")))
+        except Exception as e:
+            out["em_suggest_" + q] = str(e)[:120]
+    out["em_ids"] = sorted([list(x) for x in ids if x[0]])
+    want = [i for i, n in ids if i and re.search(r"棕|豆油|FCPO|ZL|BO", (n or "") + i, re.I)]
+    want += ["114.pm", "114.ym", "114.p2605", "114.y2605"]
+    for sid in sorted(set(want))[:24]:
+        for klt in [5, 60, 101]:
+            try:
+                r = requests.get("https://push2his.eastmoney.com/api/qt/stock/kline/get", params={"secid": sid, "klt": klt, "fqt": 0, "beg": "0", "end": "20500101", "lmt": "100000",
+                                 "fields1": "f1,f2,f3,f4,f5,f6", "fields2": "f51,f52,f53,f54,f55,f56,f57,f58"}, headers=EH, timeout=40)
+                nm = f"em_{sid.replace('.', '_')}_{klt}.json"; save(nm, r.text)
+                j = r.json().get("data") or {}
+                out[nm] = {"n": len(j.get("klines") or []), "name": j.get("name"), "first": (j.get("klines") or [None])[0]}
+            except Exception as e:
+                out[f"em_{sid}_{klt}"] = str(e)[:120]
+    # 5. Yahoo intraday
+    for sym, iv, rng in [("ZL=F", "60m", "730d"), ("ZL=F", "5m", "60d"), ("ZL=F", "1m", "7d"), ("HO=F", "60m", "730d"), ("CL=F", "60m", "730d"),
+                         ("MYR=X", "60m", "730d"), ("CNY=X", "60m", "730d"), ("HO=F", "5m", "60d")]:
+        try:
+            _, rows = yahoo_chart(sym, interval=iv, rng=rng)
+            pd.DataFrame(rows).to_csv(os.path.join(d, "yh_" + re.sub(r"[^A-Za-z0-9]", "_", sym) + f"_{iv}.csv"), index=False)
+            out[f"yh_{sym}_{iv}"] = {"rows": len(rows), "first": rows[0]["time_utc"], "last": rows[-1]["time_utc"]}
+        except Exception as e:
+            out[f"yh_{sym}_{iv}"] = str(e)[:120]
+    # 6. CFTC Commitments of Traders, CBOT soybean oil (007601): disaggregated F&O combined, disaggregated futures-only, legacy futures-only
+    for ds_id, nm in [("kh3c-gbw2", "cot_disagg_combined"), ("72hh-3qpy", "cot_disagg_fut"), ("6dca-aqww", "cot_legacy_fut")]:
+        try:
+            r = requests.get(f"https://publicreporting.cftc.gov/resource/{ds_id}.json", params={"cftc_contract_market_code": "007601", "$limit": "50000", "$order": "report_date_as_yyyy_mm_dd"}, headers=UA, timeout=90)
+            js = r.json()
+            pd.DataFrame(js).to_csv(os.path.join(d, nm + ".csv"), index=False)
+            out[nm] = {"rows": len(js), "first": js[0].get("report_date_as_yyyy_mm_dd") if js else None, "last": js[-1].get("report_date_as_yyyy_mm_dd") if js else None}
+        except Exception as e:
+            out[nm] = str(e)[:160]
+    with open(os.path.join(d, "disc_log.json"), "w") as f: json.dump(out, f, indent=1, ensure_ascii=False, default=str)
+    return out
+
 def lead_ar():
     """One-off: Argentine soybean oil FOB month-ends. Bolsa de Cereales daily FOB CSV and MAGyP official FOB API,
     queried sequentially (politely) for the last business day of each month."""
@@ -2999,6 +3077,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "discovery":
+        print(json.dumps(discovery(), default=str)[:3000]); return
     if mode == "lead_ar":
         print(json.dumps(lead_ar(), indent=1)); return
     if mode == "lead_data":
