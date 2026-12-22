@@ -1,0 +1,80 @@
+{
+ "fob_ar": {
+  "rows": 157,
+  "months": 10,
+  "secs": 364
+ },
+ "sina_BO": {
+  "rows": 2539,
+  "first": "2016-12-22 00:00"
+ },
+ "sina_S": {
+  "rows": 2539,
+  "first": "2016-12-22 00:00"
+ },
+ "sina_SM": {
+  "rows": 2539,
+  "first": "2016-12-22 00:00"
+ },
+ "sina_OIL": {
+  "rows": 2587,
+  "first": "2016-12-22 00:00"
+ },
+ "sina_CL": {
+  "rows": 7692,
+  "first": "1996-12-23 00:00"
+ },
+ "sina_HO": {
+  "rows": 1374,
+  "first": "2021-08-27 00:00"
+ },
+ "sina_NG": {
+  "rows": 2579,
+  "first": "2016-12-22 00:00"
+ },
+ "sina_C": {
+  "rows": 2539,
+  "first": "2016-12-22 00:00"
+ },
+ "sina_W": {
+  "rows": 2537,
+  "first": "2016-12-22 00:00"
+ },
+ "sina_RS": {
+  "rows": 1877,
+  "first": "2019-06-27 00:00"
+ },
+ "sina_GO": {
+  "error": "no kline data: /*<script>location.href='//sina.com';</script>*/\nvar _GO=(null);"
+ },
+ "sina_FCPO": {
+  "rows": 1704,
+  "first": "2020-01-06 00:00"
+ },
+ "sina_CPO": {
+  "error": "no kline data: /*<script>location.href='//sina.com';</script>*/\nvar _CPO=(null);"
+ },
+ "RS=F": {
+  "error": "no data"
+ },
+ "BRL=X": {
+  "rows": 259,
+  "first": "2003-12-01 00:00"
+ },
+ "ARS=X": {
+  "rows": 292,
+  "first": "2001-07-31 23:00"
+ },
+ "CNY=X": {
+  "rows": 299,
+  "first": "2001-06-30 23:00"
+ },
+ "KE=F": {
+  "rows": 269,
+  "first": "2000-09-01 04:00"
+ },
+ "ZC=F": {
+  "rows": 271,
+  "first": "2000-07-01 04:00"
+ }
+}
