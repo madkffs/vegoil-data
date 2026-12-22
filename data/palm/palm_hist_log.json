@@ -1,0 +1,33 @@
+{
+ "mpob_2008": 13,
+ "mpob_2009": 13,
+ "mpob_2010": 13,
+ "mpob_2011": 13,
+ "mpob_2012": 13,
+ "mpob_2013": 13,
+ "mpob_2014": 13,
+ "mpob_2015": 13,
+ "mpob_2016": 13,
+ "mpob_2017": 13,
+ "mpob_2018": 13,
+ "mpob_2019": 13,
+ "mpob_2020": 13,
+ "mpob_2021": 13,
+ "mpob_2022": 13,
+ "mpob_2023": 13,
+ "mpob_2024": 13,
+ "mpob_2025": 13,
+ "mpob_2026": 12,
+ "mpob_2027": 0,
+ "mpob_rows": 228,
+ "sina_fcpo": {
+  "rows": 1704,
+  "first": "2020-01-06 00:00"
+ },
+ "PPOILUSDM": {
+  "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+ },
+ "EXMAUS": {
+  "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+ }
+}
