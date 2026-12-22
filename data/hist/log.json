@@ -1,0 +1,45 @@
+{
+ "ZL=F": {
+  "error": "No module named 'yfinance'"
+ },
+ "ZS=F": {
+  "error": "No module named 'yfinance'"
+ },
+ "ZM=F": {
+  "error": "No module named 'yfinance'"
+ },
+ "BZ=F": {
+  "error": "No module named 'yfinance'"
+ },
+ "CL=F": {
+  "error": "No module named 'yfinance'"
+ },
+ "HO=F": {
+  "error": "No module named 'yfinance'"
+ },
+ "MYR=X": {
+  "error": "No module named 'yfinance'"
+ },
+ "IDR=X": {
+  "error": "No module named 'yfinance'"
+ },
+ "DX-Y.NYB": {
+  "error": "No module named 'yfinance'"
+ },
+ "INR=X": {
+  "error": "No module named 'yfinance'"
+ },
+ "wb_links": [
+  "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
+ ],
+ "wb_xlsx": {
+  "status": 200,
+  "bytes": 588632
+ },
+ "wb": {
+  "error": "`Import openpyxl` failed.  Use pip, conda, or your preferred package management tool to install the openpyxl package."
+ },
+ "psd": {
+  "rows": 129384
+ }
+}
