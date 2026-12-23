@@ -1,0 +1,182 @@
+{
+ "yh_LGO=F": "no data",
+ "yh_G=F": "no data",
+ "yh_GO=F": "no data",
+ "yh_QS=F": "no data",
+ "yh_LGOF27.NYM": "no data",
+ "yh_GAS=F": "no data",
+ "stooq_lgo.f": {
+  "status": 200,
+  "len": 796,
+  "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+ },
+ "stooq_go.f": {
+  "status": 200,
+  "len": 796,
+  "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+ },
+ "stooq_gas.f": {
+  "status": 200,
+  "len": 796,
+  "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+ },
+ "stooq_lg.f": {
+  "status": 200,
+  "len": 796,
+  "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+ },
+ "stooq_qs.f": {
+  "status": 200,
+  "len": 796,
+  "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+ },
+ "stooq_g.f": {
+  "status": 200,
+  "len": 796,
+  "head": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+ },
+ "sina_G": {
+  "len": 63,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _G=(null);"
+ },
+ "sina_GAS": {
+  "len": 349603,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _GAS=([{\"date\":\"2016-12-23\",\"open\":\"486.500\",\"high\":\"490.000\",\"low\""
+ },
+ "sina_LGO": {
+  "len": 65,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _LGO=(null);"
+ },
+ "sina_GO": {
+  "len": 64,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _GO=(null);"
+ },
+ "sina_QS": {
+  "len": 64,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _QS=(null);"
+ },
+ "sina_ICEGO": {
+  "len": 67,
+  "head": "/*<script>location.href='//sina.com';</script>*/\nvar _ICEGO=(null);"
+ },
+ "em_ids": [
+  [
+   "176.6023",
+   "大发柴油",
+   "日股"
+  ],
+  [
+   "112.G00Y",
+   "重柴油当月连续",
+   "期货"
+  ],
+  [
+   "112.G27F",
+   "重柴油2701",
+   "期货"
+  ],
+  [
+   "112.G27G",
+   "重柴油2702",
+   "期货"
+  ],
+  [
+   "112.G27H",
+   "重柴油2703",
+   "期货"
+  ],
+  [
+   "112.G27J",
+   "重柴油2704",
+   "期货"
+  ],
+  [
+   "112.G27K",
+   "重柴油2705",
+   "期货"
+  ],
+  [
+   "112.G27M",
+   "重柴油2706",
+   "期货"
+  ],
+  [
+   "112.G27N",
+   "重柴油2707",
+   "期货"
+  ],
+  [
+   "112.G27Q",
+   "重柴油2708",
+   "期货"
+  ],
+  [
+   "112.G27U",
+   "重柴油2709",
+   "期货"
+  ],
+  [
+   "112.G27V",
+   "重柴油2710",
+   "期货"
+  ],
+  [
+   "112.G27X",
+   "重柴油2711",
+   "期货"
+  ],
+  [
+   "112.G27Z",
+   "重柴油2712",
+   "期货"
+  ],
+  [
+   "112.G28F",
+   "重柴油2801",
+   "期货"
+  ],
+  [
+   "112.G28G",
+   "重柴油2802",
+   "期货"
+  ],
+  [
+   "112.G28H",
+   "重柴油2803",
+   "期货"
+  ],
+  [
+   "112.G28J",
+   "重柴油2804",
+   "期货"
+  ]
+ ],
+ "em_176.6023": {
+  "name": "大发柴油",
+  "n": 10095,
+  "first": "1984-01-05,230.0,230.0,231.0,230.0,4000,0.0",
+  "last": "2026-12-23,2602.0,2602.0,2624.0,2570.0,72200,0.0"
+ },
+ "em_112.G00Y": {
+  "name": "重柴油当月连续",
+  "n": 3490,
+  "first": "2013-06-21,8677.50,8572.50,8745.00,8525.00,320416,0.00",
+  "last": "2026-12-23,1039.50,998.00,1039.50,997.50,29212,0.00"
+ },
+ "em_112.G27F": {
+  "name": "重柴油2701",
+  "n": 320,
+  "first": "2025-09-29,641.50,635.50,641.50,635.50,362,0.00",
+  "last": "2026-12-23,1044.00,1003.00,1044.25,1002.50,20837,0.00"
+ },
+ "em_112.G27G": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "em_112.G27H": {
+  "name": "重柴油2703",
+  "n": 282,
+  "first": "2025-11-18,630.75,630.75,630.75,630.75,580,0.00",
+  "last": "2026-12-23,1024.25,985.00,1024.25,984.75,18137,0.00"
+ },
+ "em_112.G27J": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "em_112.G27K": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "em_112.G27M": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+}
