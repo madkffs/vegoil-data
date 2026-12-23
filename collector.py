@@ -2405,6 +2405,21 @@ def discovery3():
     with open(os.path.join(d, "disc3_log.json"), "w") as f: json.dump(out, f, indent=1)
     return out
 
+def daily_hist():
+    """One-off: Yahoo daily history (max range) for CBOT soyoil, NY heating oil, Brent and USD/MYR."""
+    import pandas as pd
+    d = os.path.join(DATA, "hist", "daily"); os.makedirs(d, exist_ok=True)
+    out = {}
+    for sym in ["ZL=F", "HO=F", "BZ=F", "MYR=X", "CL=F"]:
+        try:
+            _, rows = yahoo_chart(sym, interval="1d", rng="max")
+            pd.DataFrame(rows).to_csv(os.path.join(d, re.sub(r"[^A-Za-z0-9]", "_", sym) + ".csv"), index=False)
+            out[sym] = {"rows": len(rows), "first": rows[0]["time_utc"], "last": rows[-1]["time_utc"]}
+        except Exception as e:
+            out[sym] = str(e)[:150]
+    with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1)
+    return out
+
 def lead_ar():
     """One-off: Argentine soybean oil FOB month-ends. Bolsa de Cereales daily FOB CSV and MAGyP official FOB API,
     queried sequentially (politely) for the last business day of each month."""
@@ -3119,6 +3134,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "daily_hist":
+        print(json.dumps(daily_hist())[:2000]); return
     if mode == "discovery3":
         print(json.dumps(discovery3())[:2000]); return
     if mode == "discovery2":
