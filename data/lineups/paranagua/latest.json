@@ -1,22 +1,22 @@
 {
- "fetched_utc": "2026-12-23 07:11",
+ "fetched_utc": "2026-12-23 15:12",
  "rows": [
   {
-   "section": "ATRACADOS",
-   "prog": "81344",
-   "vessel": "JAG PRANESH",
-   "imo": "9637117",
+   "section": "ESPERADOS",
+   "prog": "81578",
+   "vessel": "BOW CHEETAH",
+   "imo": "9952141",
    "berth": "143",
    "direction": "Exp",
-   "agency": "CARGILL AGRICOLA",
+   "agency": "LBH BRASIL",
    "terminal": "CATTALINI",
-   "product": "OLEO DE SOJA",
-   "arrival": "17/12/2026 06:00",
-   "berthed": "21/12/2026 13:00",
+   "product": "OLEO DE MILHO",
+   "arrival": null,
+   "berthed": null,
    "etb": null,
-   "eta": null,
+   "eta": "29/12/2026 12:00",
    "sailed": null,
-   "tons": 15050.0
+   "tons": 4590.0
   },
   {
    "section": "DESPACHADOS",
@@ -34,6 +34,23 @@
    "eta": null,
    "sailed": "23/12/2026 02:58",
    "tons": 10800.0
+  },
+  {
+   "section": "DESPACHADOS",
+   "prog": "81344",
+   "vessel": "JAG PRANESH",
+   "imo": "9637117",
+   "berth": "143",
+   "direction": "Exp",
+   "agency": "CARGILL AGRICOLA",
+   "terminal": "CATTALINI",
+   "product": "OLEO DE SOJA",
+   "arrival": "17/12/2026 06:00",
+   "berthed": null,
+   "etb": null,
+   "eta": null,
+   "sailed": "23/12/2026 10:05",
+   "tons": 15050.0
   }
  ]
 }

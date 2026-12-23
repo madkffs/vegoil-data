@@ -239,7 +239,7 @@
  },
  "81344_JAG PRANESH_OLEO DE SOJA": {
   "first_seen": "2026-11-27 13:06",
-  "section": "ATRACADOS",
+  "section": "DESPACHADOS",
   "prog": "81344",
   "vessel": "JAG PRANESH",
   "imo": "9637117",
@@ -250,9 +250,10 @@
   "product": "OLEO DE SOJA",
   "eta": "17/12/2026 01:00",
   "tons": 15050.0,
-  "last_seen": "2026-12-23 07:11",
+  "last_seen": "2026-12-23 15:12",
   "arrival": "17/12/2026 06:00",
-  "berthed": "21/12/2026 13:00"
+  "berthed": "21/12/2026 13:00",
+  "sailed": "23/12/2026 10:05"
  },
  "81452_BOCHEM MUMBAI_OLEO DE SOJA": {
   "first_seen": "2026-12-10 09:05",
@@ -297,8 +298,23 @@
   "product": "OLEO DE MILHO",
   "eta": "22/12/2026 01:00",
   "tons": 10800.0,
-  "last_seen": "2026-12-23 07:11",
+  "last_seen": "2026-12-23 15:12",
   "arrival": "18/12/2026 08:30",
   "sailed": "23/12/2026 02:58"
+ },
+ "81578_BOW CHEETAH_OLEO DE MILHO": {
+  "first_seen": "2026-12-23 15:12",
+  "section": "ESPERADOS",
+  "prog": "81578",
+  "vessel": "BOW CHEETAH",
+  "imo": "9952141",
+  "berth": "143",
+  "direction": "Exp",
+  "agency": "LBH BRASIL",
+  "terminal": "CATTALINI",
+  "product": "OLEO DE MILHO",
+  "eta": "29/12/2026 12:00",
+  "tons": 4590.0,
+  "last_seen": "2026-12-23 15:12"
  }
 }

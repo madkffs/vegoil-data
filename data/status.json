@@ -1,13 +1,11 @@
 {
- "run_utc": "2026-12-23 07:09",
+ "run_utc": "2026-12-23 15:10",
  "mode": "update",
  "errors": {
   "MWE=F": "no data",
   "RS=F": "no data",
-  "investing_history": "ICE_GO: no rows (HTTP 403); MATIF_RS: no rows (HTTP 403); ICE_GO_2: no rows (HTTP 403); BZ_2: no rows (HTTP 403); HO_2: no rows (HTTP 403); ZL_2: no rows (HTTP 403); ZM_2: no rows (HTTP 403)",
+  "investing_history": "MATIF_RS: no rows (HTTP 403); ICE_GO_2: no rows (HTTP 403); BZ_2: no rows (HTTP 403); HO_2: no rows (HTTP 403); ZL_2: no rows (HTTP 403); ZM_2: no rows (HTTP 403)",
   "bernama_cpo_curve": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "eia_biofuel_feedstock": "EIA feedstock: no file",
-  "ec_taxud_vegoil": "taxud: no rows {\"2024\": [500, \"{\\n  \\\"error\\\" : \\\"Internal Server Error\\\",\\n  \\\"status\\\" : \\\"500\\\",\\n  \\\"message\\\" : \\\"An internal error occurred on the server.\\\",\\n  \\\"technicalErrorMessage\\\" : \\\"Ple",
   "palm_fob": "could not convert string to float: ''"
  },
  "euronext_cot_misses": [
@@ -37,10 +35,10 @@
   ]
  },
  "cme_delivery": {
-  "receipts_shipments": "new",
-  "under_registration": "new",
-  "issues_stops": "new",
-  "issues_stops_mtd": "new"
+  "receipts_shipments": "unchanged",
+  "under_registration": "unchanged",
+  "issues_stops": "unchanged",
+  "issues_stops_mtd": "unchanged"
  },
  "ok": 58
 }

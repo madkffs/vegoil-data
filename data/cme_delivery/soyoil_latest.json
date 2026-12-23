@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-23T07:12Z",
+ "updated_utc": "2026-12-23T15:12Z",
  "status": {
-  "receipts_shipments": "new",
-  "under_registration": "new",
-  "issues_stops": "new",
-  "issues_stops_mtd": "new"
+  "receipts_shipments": "unchanged",
+  "under_registration": "unchanged",
+  "issues_stops": "unchanged",
+  "issues_stops_mtd": "unchanged"
  },
  "latest": {
   "receipts_shipments": {
