@@ -2420,6 +2420,64 @@ def daily_hist():
     with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1)
     return out
 
+def gasoil_probe():
+    """One-off: look for an ICE low-sulphur gasoil (LGO) daily history from free sources."""
+    d = os.path.join(DATA, "hist", "gasoil"); os.makedirs(d, exist_ok=True)
+    out = {}
+    def save(nm, txt):
+        with open(os.path.join(d, nm), "w") as f: f.write(txt)
+    # Yahoo candidates
+    for sym in ["LGO=F", "G=F", "GO=F", "QS=F", "LGOF27.NYM", "GAS=F"]:
+        try:
+            _, rows = yahoo_chart(sym, interval="1d", rng="max")
+            import pandas as pd
+            pd.DataFrame(rows).to_csv(os.path.join(d, "yh_" + re.sub(r"[^A-Za-z0-9]", "_", sym) + ".csv"), index=False)
+            out["yh_" + sym] = {"rows": len(rows), "first": rows[0]["time_utc"], "last": rows[-1]["time_utc"], "last_close": rows[-1].get("close")}
+        except Exception as e:
+            out["yh_" + sym] = str(e)[:100]
+    # Stooq candidates
+    for s in ["lgo.f", "go.f", "gas.f", "lg.f", "qs.f", "g.f"]:
+        try:
+            r = requests.get(f"https://stooq.com/q/d/l/?s={s}&i=d", headers=UA, timeout=30)
+            save(f"stooq_{s.replace('.', '_')}.csv", r.text)
+            out["stooq_" + s] = {"status": r.status_code, "len": len(r.text), "head": r.text[:120]}
+        except Exception as e:
+            out["stooq_" + s] = str(e)[:100]
+    # Sina global futures daily candidates
+    H = {**UA, "Referer": "https://finance.sina.com.cn"}
+    for s in ["G", "GAS", "LGO", "GO", "QS", "ICEGO"]:
+        try:
+            r = requests.get(f"https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_{s}=/GlobalFuturesService.getGlobalFuturesDailyKLine?symbol={s}", headers=H, timeout=30)
+            save(f"sina_{s}.txt", r.text)
+            out["sina_" + s] = {"len": len(r.text), "head": r.text[:120]}
+        except Exception as e:
+            out["sina_" + s] = str(e)[:100]
+    # Eastmoney search, then daily kline for anything that looks like gasoil
+    EH = {**UA, "Referer": "https://quote.eastmoney.com/"}
+    ids = []
+    for q in ["柴油", "Gasoil", "ICE柴油", "低硫柴油", "瓦斯油"]:
+        try:
+            time.sleep(2)
+            r = requests.get("https://searchapi.eastmoney.com/api/suggest/get", params={"input": q, "type": "14", "token": "D43BF722C8E33BDC906FB84D85E326E8", "count": "20"}, headers=EH, timeout=20)
+            for it in (r.json().get("QuotationCodeTable") or {}).get("Data") or []:
+                ids.append([it.get("QuoteID"), it.get("Name"), it.get("SecurityTypeName")])
+        except Exception as e:
+            out["em_suggest_" + q] = str(e)[:100]
+    out["em_ids"] = ids
+    for sid, nm, _ in ids[:8]:
+        if not sid: continue
+        try:
+            time.sleep(3)
+            r = requests.get("https://push2his.eastmoney.com/api/qt/stock/kline/get", params={"secid": sid, "klt": 101, "fqt": 0, "beg": "0", "end": "20500101", "lmt": "100000",
+                             "fields1": "f1,f2,f3,f4,f5,f6", "fields2": "f51,f52,f53,f54,f55,f56,f57"}, headers=EH, timeout=40)
+            save(f"em_{sid.replace('.', '_')}.json", r.text)
+            j = (r.json().get("data") or {}); kl = j.get("klines") or []
+            out["em_" + sid] = {"name": j.get("name"), "n": len(kl), "first": kl[0] if kl else None, "last": kl[-1] if kl else None}
+        except Exception as e:
+            out["em_" + sid] = str(e)[:100]
+    with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1, ensure_ascii=False)
+    return out
+
 def lead_ar():
     """One-off: Argentine soybean oil FOB month-ends. Bolsa de Cereales daily FOB CSV and MAGyP official FOB API,
     queried sequentially (politely) for the last business day of each month."""
@@ -3134,6 +3192,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "gasoil_probe":
+        print(json.dumps(gasoil_probe(), ensure_ascii=False)[:3000]); return
     if mode == "daily_hist":
         print(json.dumps(daily_hist())[:2000]); return
     if mode == "discovery3":

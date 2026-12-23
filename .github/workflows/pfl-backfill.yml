@@ -19,12 +19,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests pdfplumber pandas yfinance openpyxl
-      - run: python collector.py daily_hist
+      - run: python collector.py gasoil_probe
       - name: commit data
         run: |
           git config user.name "data-bot"
           git config user.email "data-bot@users.noreply.github.com"
           git add data
-          git diff --cached --quiet || git commit -m "daily_hist $(date -u +%Y-%m-%dT%H:%MZ)"
+          git diff --cached --quiet || git commit -m "gasoil_probe $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase -X theirs origin main || (git rebase --abort; git pull --no-rebase -X ours origin main)
           git push
