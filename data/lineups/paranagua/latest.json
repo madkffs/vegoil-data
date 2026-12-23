@@ -1,8 +1,8 @@
 {
- "fetched_utc": "2026-12-18 21:07",
+ "fetched_utc": "2026-12-23 07:11",
  "rows": [
   {
-   "section": "PROGRAMADOS",
+   "section": "ATRACADOS",
    "prog": "81344",
    "vessel": "JAG PRANESH",
    "imo": "9637117",
@@ -12,14 +12,14 @@
    "terminal": "CATTALINI",
    "product": "OLEO DE SOJA",
    "arrival": "17/12/2026 06:00",
-   "berthed": null,
-   "etb": "",
+   "berthed": "21/12/2026 13:00",
+   "etb": null,
    "eta": null,
    "sailed": null,
    "tons": 15050.0
   },
   {
-   "section": "AO LARGO",
+   "section": "DESPACHADOS",
    "prog": "81521",
    "vessel": "ECO CARTHAGE",
    "imo": "9724441",
@@ -31,8 +31,8 @@
    "arrival": "18/12/2026 08:30",
    "berthed": null,
    "etb": null,
-   "eta": "22/12/2026 01:00",
-   "sailed": null,
+   "eta": null,
+   "sailed": "23/12/2026 02:58",
    "tons": 10800.0
   }
  ]

@@ -1,9 +1,13 @@
 {
- "run_utc": "2026-12-23 00:43",
+ "run_utc": "2026-12-23 07:09",
  "mode": "update",
  "errors": {
   "MWE=F": "no data",
   "RS=F": "no data",
+  "investing_history": "ICE_GO: no rows (HTTP 403); MATIF_RS: no rows (HTTP 403); ICE_GO_2: no rows (HTTP 403); BZ_2: no rows (HTTP 403); HO_2: no rows (HTTP 403); ZL_2: no rows (HTTP 403); ZM_2: no rows (HTTP 403)",
+  "bernama_cpo_curve": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "eia_biofuel_feedstock": "EIA feedstock: no file",
+  "ec_taxud_vegoil": "taxud: no rows {\"2024\": [500, \"{\\n  \\\"error\\\" : \\\"Internal Server Error\\\",\\n  \\\"status\\\" : \\\"500\\\",\\n  \\\"message\\\" : \\\"An internal error occurred on the server.\\\",\\n  \\\"technicalErrorMessage\\\" : \\\"Ple",
   "palm_fob": "could not convert string to float: ''"
  },
  "euronext_cot_misses": [
@@ -31,6 +35,12 @@
    "sailed_prior3: NUEVA PALMIRA(R.O.U.) ANP (SOUTH SECTION) HANZE GDANSK SAILED 11/12/2026 8 .700,00 FERTILIZER SOLID NOT AVAILABLE NOT AVAILABLE NOT AVAILABLE NOT AVAILABLE",
    "sailed_prior3: MONTEVIDEO(R.O.U) PIER 8-9 (MONTEVIDEO) HANZE GDANSK SAILED 07/12/2026 - FERTILIZER SOLID GEORGIA URUGUAY NOT AVAILABLE NOT AVAILABLE"
   ]
+ },
+ "cme_delivery": {
+  "receipts_shipments": "new",
+  "under_registration": "new",
+  "issues_stops": "new",
+  "issues_stops_mtd": "new"
  },
  "ok": 58
 }

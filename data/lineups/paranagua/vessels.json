@@ -239,7 +239,7 @@
  },
  "81344_JAG PRANESH_OLEO DE SOJA": {
   "first_seen": "2026-11-27 13:06",
-  "section": "PROGRAMADOS",
+  "section": "ATRACADOS",
   "prog": "81344",
   "vessel": "JAG PRANESH",
   "imo": "9637117",
@@ -250,8 +250,9 @@
   "product": "OLEO DE SOJA",
   "eta": "17/12/2026 01:00",
   "tons": 15050.0,
-  "last_seen": "2026-12-18 21:07",
-  "arrival": "17/12/2026 06:00"
+  "last_seen": "2026-12-23 07:11",
+  "arrival": "17/12/2026 06:00",
+  "berthed": "21/12/2026 13:00"
  },
  "81452_BOCHEM MUMBAI_OLEO DE SOJA": {
   "first_seen": "2026-12-10 09:05",
@@ -285,7 +286,7 @@
  },
  "81521_ECO CARTHAGE_OLEO DE MILHO": {
   "first_seen": "2026-12-18 05:10",
-  "section": "AO LARGO",
+  "section": "DESPACHADOS",
   "prog": "81521",
   "vessel": "ECO CARTHAGE",
   "imo": "9724441",
@@ -296,7 +297,8 @@
   "product": "OLEO DE MILHO",
   "eta": "22/12/2026 01:00",
   "tons": 10800.0,
-  "last_seen": "2026-12-18 21:07",
-  "arrival": "18/12/2026 08:30"
+  "last_seen": "2026-12-23 07:11",
+  "arrival": "18/12/2026 08:30",
+  "sailed": "23/12/2026 02:58"
  }
 }
