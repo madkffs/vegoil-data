@@ -821,7 +821,7 @@ emts_p = os.path.join(D, "rins", "emts_generation.csv")
 if os.path.exists(emts_p):
     em = pd.read_csv(emts_p)
     em = em[em["Fuel Code"].astype(str) == "4"].copy()
-    mm = em["file"].str.extract(r"_([a-z]{3})(\d{4})\.csv$")
+    mm = em["file"].str.extract(r"[_-]([a-z]{3})(\d{4})\.csv$")
     em["fm"] = pd.to_datetime("1 " + mm[0] + " " + mm[1], format="%d %b %Y", errors="coerce")
     em = em.dropna(subset=["fm"])
     em = em[em["RIN_YEAR"] == em["fm"].dt.year]
