@@ -2502,6 +2502,37 @@ def perf_snap():
     with open(os.path.join(d, "snap.json"), "w") as f: json.dump(out, f)
     return {k: (v if isinstance(v, str) else v.get("snap")) for k, v in out.items() if "|1d" in k or k == "fetched_utc"}
 
+def bmd_curve_probe():
+    """One-off: test sources for BMD 1st/2nd/3rd-month history (Eastmoney continuous and contract dailies; Bernama search paging)."""
+    d = os.path.join(DATA, "probe_bmd"); os.makedirs(d, exist_ok=True)
+    out = {}
+    EH = {**UA, "Referer": "https://quote.eastmoney.com/"}
+    for sid in ["110.MPM00Y", "110.MPM27F", "110.MPM27G", "110.MPM27H", "110.MPM27J"]:
+        for attempt in range(3):
+            time.sleep(4 + attempt * 6)
+            try:
+                r = requests.get("https://push2his.eastmoney.com/api/qt/stock/kline/get", params={"secid": sid, "klt": 101, "fqt": 0, "beg": "0", "end": "20500101", "lmt": "100000",
+                                 "fields1": "f1,f2,f3,f4,f5,f6", "fields2": "f51,f52,f53,f54,f55,f56,f57"}, headers=EH, timeout=40)
+                j = (r.json().get("data") or {}); kl = j.get("klines") or []
+                with open(os.path.join(d, f"em_{sid.replace('.', '_')}.json"), "w") as f: f.write(r.text)
+                out[sid] = {"name": j.get("name"), "n": len(kl), "first": kl[0] if kl else None, "last": kl[-1] if kl else None}
+                break
+            except Exception as e:
+                out[sid] = str(e)[:100]
+    for pg in [1, 2, 5, 20, 60]:
+        for pat in [f"https://www.bernama.com/en/search.php?terms=CPO%20futures&page={pg}", f"https://www.bernama.com/en/search.php?terms=CPO%20futures&p={pg}"]:
+            try:
+                time.sleep(1.5)
+                r = requests.get(pat, headers=UA, timeout=40)
+                links = re.findall(r'href="(https://www\.bernama\.com/en/market/news\.php\?id=\d+)"[^>]*>([^<]{0,120})', r.text)
+                ts = [t.strip() for u, t in links if re.search(r"(?i)CPO Futures", t)]
+                dates = re.findall(r"(\d{2}/\d{2}/\d{4})", r.text)
+                out[pat] = {"status": r.status_code, "n_cpo": len(ts), "first_titles": ts[:3], "dates": dates[:3] + dates[-2:]}
+            except Exception as e:
+                out[pat] = str(e)[:100]
+    with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1, ensure_ascii=False)
+    return out
+
 def lead_ar():
     """One-off: Argentine soybean oil FOB month-ends. Bolsa de Cereales daily FOB CSV and MAGyP official FOB API,
     queried sequentially (politely) for the last business day of each month."""
@@ -3216,6 +3247,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "bmd_curve_probe":
+        print(json.dumps(bmd_curve_probe(), ensure_ascii=False)[:3000]); return
     if mode == "snap":
         print(json.dumps(perf_snap(), default=str)[:3000]); return
     if mode == "gasoil_probe":
