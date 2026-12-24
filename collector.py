@@ -2478,6 +2478,30 @@ def gasoil_probe():
     with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1, ensure_ascii=False)
     return out
 
+def snap():
+    """One-off: latest daily bars plus 15-minute bars for the markets in the performance check."""
+    d = os.path.join(DATA, "snap"); os.makedirs(d, exist_ok=True)
+    out = {}
+    for sym in ["BZ=F", "HO=F", "ZL=F", "ZLH27.CBT", "ZLF27.CBT", "MYR=X", "CL=F"]:
+        for iv, rng in [("1d", "1mo"), ("15m", "5d")]:
+            try:
+                s, rows = yahoo_chart(sym, interval=iv, rng=rng)
+                out[f"{sym}|{iv}"] = {"snap": s, "rows": rows[-60:] if iv == "15m" else rows}
+            except Exception as e:
+                out[f"{sym}|{iv}"] = str(e)[:120]
+    H = {**UA, "Referer": "https://finance.sina.com.cn"}
+    for s in ["GAS", "FCPO"]:
+        for nm, url in [("daily", f"https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_{s}=/GlobalFuturesService.getGlobalFuturesDailyKLine?symbol={s}"),
+                        ("min", f"https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_{s}=/GlobalFuturesService.getGlobalFuturesMinLine?symbol={s}")]:
+            try:
+                r = requests.get(url, headers=H, timeout=30); t = r.text
+                out[f"sina_{s}|{nm}"] = t[-6000:]
+            except Exception as e:
+                out[f"sina_{s}|{nm}"] = str(e)[:120]
+    out["fetched_utc"] = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M")
+    with open(os.path.join(d, "snap.json"), "w") as f: json.dump(out, f)
+    return {k: (v if isinstance(v, str) else v.get("snap")) for k, v in out.items() if "|1d" in k or k == "fetched_utc"}
+
 def lead_ar():
     """One-off: Argentine soybean oil FOB month-ends. Bolsa de Cereales daily FOB CSV and MAGyP official FOB API,
     queried sequentially (politely) for the last business day of each month."""
@@ -3192,6 +3216,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "snap":
+        print(json.dumps(snap(), default=str)[:3000]); return
     if mode == "gasoil_probe":
         print(json.dumps(gasoil_probe(), ensure_ascii=False)[:3000]); return
     if mode == "daily_hist":
