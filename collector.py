@@ -2498,7 +2498,7 @@ def snap():
                 out[f"sina_{s}|{nm}"] = t[-6000:]
             except Exception as e:
                 out[f"sina_{s}|{nm}"] = str(e)[:120]
-    out["fetched_utc"] = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M")
+    out["fetched_utc"] = dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M")
     with open(os.path.join(d, "snap.json"), "w") as f: json.dump(out, f)
     return {k: (v if isinstance(v, str) else v.get("snap")) for k, v in out.items() if "|1d" in k or k == "fetched_utc"}
 
