@@ -2478,7 +2478,7 @@ def gasoil_probe():
     with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1, ensure_ascii=False)
     return out
 
-def snap():
+def perf_snap():
     """One-off: latest daily bars plus 15-minute bars for the markets in the performance check."""
     d = os.path.join(DATA, "snap"); os.makedirs(d, exist_ok=True)
     out = {}
@@ -3217,7 +3217,7 @@ def main(mode):
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
     if mode == "snap":
-        print(json.dumps(snap(), default=str)[:3000]); return
+        print(json.dumps(perf_snap(), default=str)[:3000]); return
     if mode == "gasoil_probe":
         print(json.dumps(gasoil_probe(), ensure_ascii=False)[:3000]); return
     if mode == "daily_hist":
