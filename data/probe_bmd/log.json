@@ -1,0 +1,32 @@
+{
+ "110.MPM00Y": {
+  "name": "棕榈油当月连续",
+  "n": 3308,
+  "first": "2013-06-21,2443.00,2442.00,2447.00,2428.00,27342,0.00",
+  "last": "2026-12-24,4683.00,4733.00,4738.00,4662.00,23105,0.00"
+ },
+ "110.MPM27F": {
+  "name": "棕榈油2701",
+  "n": 313,
+  "first": "2025-04-23,3925.00,3925.00,3925.00,3925.00,120,0.00",
+  "last": "2026-12-24,4503.00,4535.00,4545.00,4478.00,1156,0.00"
+ },
+ "110.MPM27G": {
+  "name": "棕榈油2702",
+  "n": 210,
+  "first": "2026-02-19,3986.00,3986.00,3986.00,3986.00,16,0.00",
+  "last": "2026-12-24,4600.00,4648.00,4657.00,4579.00,7630,0.00"
+ },
+ "110.MPM27H": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "110.MPM27J": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "https://www.bernama.com/en/search.php?terms=CPO%20futures&page=1": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "https://www.bernama.com/en/search.php?terms=CPO%20futures&p=1": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "https://www.bernama.com/en/search.php?terms=CPO%20futures&page=2": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "https://www.bernama.com/en/search.php?terms=CPO%20futures&p=2": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "https://www.bernama.com/en/search.php?terms=CPO%20futures&page=5": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "https://www.bernama.com/en/search.php?terms=CPO%20futures&p=5": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "https://www.bernama.com/en/search.php?terms=CPO%20futures&page=20": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "https://www.bernama.com/en/search.php?terms=CPO%20futures&p=20": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "https://www.bernama.com/en/search.php?terms=CPO%20futures&page=60": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+ "https://www.bernama.com/en/search.php?terms=CPO%20futures&p=60": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+}
