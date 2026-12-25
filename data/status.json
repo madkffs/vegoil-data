@@ -1,9 +1,14 @@
 {
- "run_utc": "2026-12-25 01:44",
+ "run_utc": "2026-12-25 08:54",
  "mode": "update",
  "errors": {
   "MWE=F": "no data",
   "RS=F": "no data",
+  "sina_futures": "HTTPSConnectionPool(host='hq.sinajs.cn', port=443): Max retries exceeded with url: /list=hf_BO,hf_SM,hf_S,hf_C,hf_HO,hf_OIL,hf_CL,hf_FCPO (Caused by NewConnectionError(\"HTTPSConnection(host='hq.sinajs",
+  "kline_DCE_P0": "HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=30)",
+  "kline_DCE_M0": "HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=30)",
+  "eia_biofuel_feedstock": "EIA feedstock: no file",
+  "ec_taxud_vegoil": "taxud: no rows {\"2024\": [\"error\", \"HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=180)\"], \"2025\": [500, \"{\\n  \\\"error\\\" : \\\"Internal Server Error\\\",\\n  \\\"st",
   "palm_fob": "could not convert string to float: ''"
  },
  "nabsa_rows": {
