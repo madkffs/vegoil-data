@@ -92,7 +92,7 @@
  },
  "CNY=X": {
   "symbol": "CNY=X",
-  "last": 6.6803,
+  "last": 6.6713,
   "prev_close": 6.7052,
   "time_utc": "2026-12-25 00:00",
   "source": "yahoo (delayed)"
@@ -497,7 +497,7 @@
   },
   "fx_susdcny": {
    "last": 6.6809,
-   "time": "00:30:01",
+   "time": "03:00:01",
    "date": "2026-12-26"
   },
   "fx_seurusd": {
