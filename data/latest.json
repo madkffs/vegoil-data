@@ -58,62 +58,62 @@
  "CAD=X": {
   "symbol": "CAD=X",
   "last": 1.4341,
-  "prev_close": 1.4367,
-  "time_utc": "2026-12-25 00:00",
+  "prev_close": NaN,
+  "time_utc": "2026-12-26 00:00",
   "source": "yahoo (delayed)"
  },
  "MYR=X": {
   "symbol": "MYR=X",
-  "last": 4.1565,
+  "last": NaN,
   "prev_close": 4.1671,
   "time_utc": "2026-12-25 00:00",
   "source": "yahoo (delayed)"
  },
  "BRL=X": {
   "symbol": "BRL=X",
-  "last": 5.6474,
+  "last": NaN,
   "prev_close": 5.6452,
   "time_utc": "2026-12-25 00:00",
   "source": "yahoo (delayed)"
  },
  "ARS=X": {
   "symbol": "ARS=X",
-  "last": 1629.0,
+  "last": NaN,
   "prev_close": 1630.4983,
   "time_utc": "2026-12-25 00:00",
   "source": "yahoo (delayed)"
  },
  "INR=X": {
   "symbol": "INR=X",
-  "last": 92.93,
+  "last": NaN,
   "prev_close": 92.849,
   "time_utc": "2026-12-25 00:00",
   "source": "yahoo (delayed)"
  },
  "CNY=X": {
   "symbol": "CNY=X",
-  "last": 6.6713,
+  "last": NaN,
   "prev_close": 6.7052,
   "time_utc": "2026-12-25 00:00",
   "source": "yahoo (delayed)"
  },
  "IDR=X": {
   "symbol": "IDR=X",
-  "last": 18425.0,
+  "last": NaN,
   "prev_close": 18449.0,
   "time_utc": "2026-12-25 00:00",
   "source": "yahoo (delayed)"
  },
  "EGP=X": {
   "symbol": "EGP=X",
-  "last": 53.83,
+  "last": NaN,
   "prev_close": 53.8917,
   "time_utc": "2026-12-25 00:00",
   "source": "yahoo (delayed)"
  },
  "EURUSD=X": {
   "symbol": "EURUSD=X",
-  "last": 1.0716,
+  "last": NaN,
   "prev_close": 1.0675,
   "time_utc": "2026-12-25 00:00",
   "source": "yahoo (delayed)"
