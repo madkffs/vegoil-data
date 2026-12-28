@@ -304,17 +304,48 @@
  },
  "81578_BOW CHEETAH_OLEO DE MILHO": {
   "first_seen": "2026-12-23 15:12",
-  "section": "ESPERADOS",
+  "section": "ATRACADOS",
   "prog": "81578",
   "vessel": "BOW CHEETAH",
   "imo": "9952141",
-  "berth": "143",
+  "berth": "144",
   "direction": "Exp",
   "agency": "LBH BRASIL",
   "terminal": "CATTALINI",
   "product": "OLEO DE MILHO",
   "eta": "29/12/2026 12:00",
   "tons": 4590.0,
-  "last_seen": "2026-12-23 15:12"
+  "last_seen": "2026-12-28 06:08",
+  "berthed": "24/12/2026 15:50"
+ },
+ "81587_GINGA MARITA_OLEO DE SOJA": {
+  "first_seen": "2026-12-28 06:08",
+  "section": "ESPERADOS",
+  "prog": "81587",
+  "vessel": "GINGA MARITA",
+  "imo": "9558402",
+  "berth": "143",
+  "direction": "Exp",
+  "agency": "SULTRADE AGENCIAMENTOS MARÍTIMOS LTDA",
+  "terminal": "CATTALINI",
+  "product": "OLEO DE SOJA",
+  "eta": "06/01/2027 19:00",
+  "tons": 18000.0,
+  "last_seen": "2026-12-28 06:08"
+ },
+ "81601_TORM ARAWA_OLEO DE SOJA": {
+  "first_seen": "2026-12-28 06:08",
+  "section": "ESPERADOS",
+  "prog": "81601",
+  "vessel": "TORM ARAWA",
+  "imo": "9543548",
+  "berth": "143",
+  "direction": "Exp",
+  "agency": "CARGONAVE",
+  "terminal": "CATTALINI",
+  "product": "OLEO DE SOJA",
+  "eta": "01/01/2027 23:00",
+  "tons": 11000.0,
+  "last_seen": "2026-12-28 06:08"
  }
 }

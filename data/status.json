@@ -1,9 +1,12 @@
 {
- "run_utc": "2026-12-26 01:43",
+ "run_utc": "2026-12-28 06:05",
  "mode": "update",
  "errors": {
   "MWE=F": "no data",
   "RS=F": "no data",
+  "bernama_cpo_curve": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "eia_biofuel_feedstock": "EIA feedstock: no file",
+  "ec_taxud_vegoil": "taxud: no rows {\"2024\": [500, \"{\\n  \\\"error\\\" : \\\"Internal Server Error\\\",\\n  \\\"status\\\" : \\\"500\\\",\\n  \\\"message\\\" : \\\"An internal error occurred on the server.\\\",\\n  \\\"technicalErrorMessage\\\" : \\\"Ple",
   "palm_fob": "could not convert string to float: ''"
  },
  "nabsa_rows": {
@@ -26,6 +29,12 @@
    "sailed_prior3: SAN NICOLAS SIDERAR IRON ORE) BERTH A (QUAY SOUTH) INGENIERO BUITRAGO SAPHIRA SAILED 02/12/2026 45.000,00 IRON ORE BRAZIL ARGENTINA TERNIUM ARGENTINA SA TERNIUM",
    "sailed_prior3: DEL GUAZU DEL GUAZU TERMINAL DEL GUAZU PIER 1/2 SISKIN ARROW SAILED 12/12/2026 9 .000,00 CHEMICALS SOLID CHINA ARGENTINA MANUCHAR MANUCHAR"
   ]
+ },
+ "cme_delivery": {
+  "receipts_shipments": "new",
+  "under_registration": "new",
+  "issues_stops": "new",
+  "issues_stops_mtd": "new"
  },
  "ok": 58
 }
