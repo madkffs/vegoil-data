@@ -2502,6 +2502,43 @@ def perf_snap():
     with open(os.path.join(d, "snap.json"), "w") as f: json.dump(out, f)
     return {k: (v if isinstance(v, str) else v.get("snap")) for k, v in out.items() if "|1d" in k or k == "fetched_utc"}
 
+def magyp_djve_hist():
+    """One-off: Wayback Machine copies of the SAGyP DJVE statistics page near late December of past years (same-date comparison)."""
+    d = os.path.join(DATA, "ar", "djve", "wayback"); os.makedirs(d, exist_ok=True)
+    page = "www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/djve/_archivos/000012_Estad%C3%ADsticas%20de%20las%20DJVE%20de%20Granos%20y%20Subproductos.php"
+    out = {}
+    snaps = []
+    for q in [page, page.replace("%C3%AD", "\u00ed").replace("%20", " ")]:
+        try:
+            r = requests.get("https://web.archive.org/cdx/search/cdx", params={"url": q, "output": "json", "from": "2019", "to": "2026", "filter": "statuscode:200", "collapse": "timestamp:8"}, headers=UA, timeout=90)
+            rows = r.json()[1:] if r.text.strip().startswith("[") else []
+            out.setdefault("cdx", []).append({"q": q[:60], "status": r.status_code, "n": len(rows)})
+            snaps += [(x[1], x[2]) for x in rows]
+        except Exception as e:
+            out.setdefault("cdx", []).append({"q": q[:60], "error": str(e)[:150]})
+    snaps = sorted(set(snaps))
+    out["all_ts"] = [t for t, _ in snaps]
+    picks = {}
+    for y in range(2019, 2026):
+        tgt = dt.datetime(y, 12, 28)
+        best = None
+        for t, orig in snaps:
+            try: tt = dt.datetime.strptime(t[:8], "%Y%m%d")
+            except Exception: continue
+            dd = abs((tt - tgt).days)
+            if dd <= 60 and (best is None or dd < best[0]): best = (dd, t, orig)
+        if best: picks[y] = best
+    for y, (dd, t, orig) in picks.items():
+        try:
+            time.sleep(3)
+            r = requests.get(f"https://web.archive.org/web/{t}id_/{orig}", headers=UA, timeout=120)
+            with open(os.path.join(d, f"djve_{t}.html"), "wb") as f: f.write(r.content)
+            out[str(y)] = {"ts": t, "days_off": dd, "status": r.status_code, "bytes": len(r.content)}
+        except Exception as e:
+            out[str(y)] = {"ts": t, "error": str(e)[:150]}
+    with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1)
+    return out
+
 def magyp_djve():
     """One-off: Argentine SAGyP DJVE statistics page (user-supplied link) plus the spreadsheets it links to."""
     from urllib.parse import urljoin, unquote
@@ -3283,6 +3320,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "magyp_djve_hist":
+        print(json.dumps(magyp_djve_hist())[:3000]); return
     if mode == "magyp_djve":
         print(json.dumps(magyp_djve(), ensure_ascii=False)[:3000]); return
     if mode == "bmd_curve_probe":
