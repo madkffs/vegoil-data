@@ -2502,6 +2502,42 @@ def perf_snap():
     with open(os.path.join(d, "snap.json"), "w") as f: json.dump(out, f)
     return {k: (v if isinstance(v, str) else v.get("snap")) for k, v in out.items() if "|1d" in k or k == "fetched_utc"}
 
+def magyp_djve():
+    """One-off: Argentine SAGyP DJVE statistics page (user-supplied link) plus the spreadsheets it links to."""
+    from urllib.parse import urljoin, unquote
+    d = os.path.join(DATA, "ar", "djve"); os.makedirs(d, exist_ok=True)
+    page = "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/djve/_archivos/000012_Estad%C3%ADsticas%20de%20las%20DJVE%20de%20Granos%20y%20Subproductos.php"
+    out = {"files": []}
+    try:
+        r = requests.get(page, headers=UA, timeout=60)
+        out["status"] = r.status_code
+        html = r.content.decode(r.encoding or "latin-1", errors="replace")
+        with open(os.path.join(d, "page.html"), "w") as f: f.write(html)
+    except Exception as e:
+        out["error"] = str(e)[:300]
+        with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1)
+        return out
+    links = []
+    for href, txt in re.findall(r'href="([^"]+)"[^>]*>(.*?)</a>', html, flags=re.S):
+        t = re.sub(r"<[^>]+>|\s+", " ", txt).strip()
+        u = urljoin(page, href)
+        links.append({"url": u, "text": t[:150]})
+    out["links"] = [l for l in links if re.search(r"(?i)\.(xls|xlsx|csv|zip|pdf)(\?|$)", l["url"]) or re.search(r"(?i)djve|compra|estad", l["url"] + l["text"])][:80]
+    n = 0
+    for l in out["links"]:
+        if n >= 12 or not re.search(r"(?i)\.(xls|xlsx|csv|zip)(\?|$)", l["url"]): continue
+        try:
+            time.sleep(1.5)
+            r = requests.get(l["url"], headers=UA, timeout=90)
+            if r.status_code == 200 and len(r.content) < 30_000_000:
+                name = re.sub(r"[^A-Za-z0-9._-]+", "_", unquote(l["url"].split("/")[-1]))[:120]
+                with open(os.path.join(d, name), "wb") as f: f.write(r.content)
+                out["files"].append({"name": name, "bytes": len(r.content), "text": l["text"]}); n += 1
+        except Exception as e:
+            out["files"].append({"url": l["url"], "error": str(e)[:150]})
+    with open(os.path.join(d, "log.json"), "w") as f: json.dump(out, f, indent=1, ensure_ascii=False)
+    return out
+
 def bmd_curve_probe():
     """One-off: test sources for BMD 1st/2nd/3rd-month history (Eastmoney continuous and contract dailies; Bernama search paging)."""
     d = os.path.join(DATA, "probe_bmd"); os.makedirs(d, exist_ok=True)
@@ -3247,6 +3283,8 @@ def main(mode):
         print(json.dumps(delivery_data(), indent=1)); return
     if mode == "faostat_palm":
         print(json.dumps(faostat_palm(), indent=1)); return
+    if mode == "magyp_djve":
+        print(json.dumps(magyp_djve(), ensure_ascii=False)[:3000]); return
     if mode == "bmd_curve_probe":
         print(json.dumps(bmd_curve_probe(), ensure_ascii=False)[:3000]); return
     if mode == "snap":
