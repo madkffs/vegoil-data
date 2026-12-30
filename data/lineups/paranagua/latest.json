@@ -1,22 +1,22 @@
 {
- "fetched_utc": "2026-12-28 06:08",
+ "fetched_utc": "2026-12-30 06:07",
  "rows": [
   {
-   "section": "ATRACADOS",
-   "prog": "81578",
-   "vessel": "BOW CHEETAH",
-   "imo": "9952141",
-   "berth": "144",
+   "section": "ESPERADOS",
+   "prog": "81612",
+   "vessel": "YANGON",
+   "imo": "9250165",
+   "berth": "143",
    "direction": "Exp",
-   "agency": "LBH BRASIL",
+   "agency": "CARGONAVE",
    "terminal": "CATTALINI",
-   "product": "OLEO DE MILHO",
-   "arrival": "",
-   "berthed": "24/12/2026 15:50",
+   "product": "OLEO DE SOJA",
+   "arrival": null,
+   "berthed": null,
    "etb": null,
-   "eta": null,
+   "eta": "07/01/2027 07:00",
    "sailed": null,
-   "tons": 4590.0
+   "tons": 11000.0
   },
   {
    "section": "ESPERADOS",
@@ -51,6 +51,23 @@
    "eta": "01/01/2027 23:00",
    "sailed": null,
    "tons": 11000.0
+  },
+  {
+   "section": "DESPACHADOS",
+   "prog": "81578",
+   "vessel": "BOW CHEETAH",
+   "imo": "9952141",
+   "berth": "144",
+   "direction": "Exp",
+   "agency": "LBH BRASIL",
+   "terminal": "CATTALINI",
+   "product": "OLEO DE MILHO",
+   "arrival": "",
+   "berthed": null,
+   "etb": null,
+   "eta": null,
+   "sailed": "27/12/2026 23:30",
+   "tons": 4590.0
   }
  ]
 }
