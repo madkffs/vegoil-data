@@ -1,6 +1,23 @@
 {
- "fetched_utc": "2026-12-30 06:07",
+ "fetched_utc": "2026-12-30 14:10",
  "rows": [
+  {
+   "section": "ESPERADOS",
+   "prog": "81639",
+   "vessel": "CULPEO",
+   "imo": "9254812",
+   "berth": "143",
+   "direction": "Exp",
+   "agency": "CARGILL AGRICOLA",
+   "terminal": "CATTALINI",
+   "product": "OLEO DE SOJA",
+   "arrival": null,
+   "berthed": null,
+   "etb": null,
+   "eta": "10/01/2027 10:00",
+   "sailed": null,
+   "tons": 19000.0
+  },
   {
    "section": "ESPERADOS",
    "prog": "81612",

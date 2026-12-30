@@ -1,14 +1,10 @@
 {
- "run_utc": "2026-12-30 06:03",
+ "run_utc": "2026-12-30 14:07",
  "mode": "update",
  "errors": {
   "MWE=F": "no data",
   "RS=F": "no data",
-  "kline_FCPO": "HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=30)",
-  "kline_DCE_Y0": "HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=30)",
   "bernama_cpo_curve": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "eia_biofuel_feedstock": "EIA feedstock: no file",
-  "ec_taxud_vegoil": "taxud: no rows {\"2024\": [500, \"{\\n  \\\"error\\\" : \\\"Internal Server Error\\\",\\n  \\\"status\\\" : \\\"500\\\",\\n  \\\"message\\\" : \\\"An internal error occurred on the server.\\\",\\n  \\\"technicalErrorMessage\\\" : \\\"Ple",
   "palm_fob": "could not convert string to float: ''"
  },
  "euronext_cot_misses": [
@@ -38,10 +34,10 @@
   ]
  },
  "cme_delivery": {
-  "receipts_shipments": "new",
-  "under_registration": "new",
-  "issues_stops": "new",
-  "issues_stops_mtd": "new"
+  "receipts_shipments": "unchanged",
+  "under_registration": "unchanged",
+  "issues_stops": "unchanged",
+  "issues_stops_mtd": "unchanged"
  },
  "ok": 58
 }

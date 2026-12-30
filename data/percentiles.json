@@ -1,28 +1,28 @@
 {
  "boho_usd_gal": {
-  "last": -1.274,
+  "last": -1.259,
   "date": "2026-12-30",
-  "pct_2y": 53.8,
-  "pct_1y": 43.8,
+  "pct_2y": 55.2,
+  "pct_1y": 44.9,
   "median_2y": -1.345,
   "min_2y": -2.215,
   "max_2y": 0.147,
   "n": 507
  },
  "oilshare_pct": {
-  "last": 46.447,
+  "last": 46.353,
   "date": "2026-12-30",
-  "pct_2y": 37.7,
-  "pct_1y": 12.5,
+  "pct_2y": 37.1,
+  "pct_1y": 11.7,
   "median_2y": 47.952,
   "min_2y": 38.979,
   "max_2y": 55.508,
   "n": 507
  },
  "board_crush_usd_bu": {
-  "last": 1.39,
+  "last": 1.326,
   "date": "2026-12-30",
-  "pct_2y": 31.6,
+  "pct_2y": 27.4,
   "pct_1y": 4.7,
   "median_2y": 1.729,
   "min_2y": 1.018,
@@ -30,44 +30,44 @@
   "n": 507
  },
  "soy_minus_palm_usd_t": {
-  "last": 156.985,
+  "last": 150.778,
   "date": "2026-12-30",
-  "pct_2y": 42.4,
-  "pct_1y": 10.5,
+  "pct_2y": 39.9,
+  "pct_1y": 7.9,
   "median_2y": 192.788,
   "min_2y": -142.674,
   "max_2y": 566.521,
   "n": 476
  },
  "fcpo_myr_t": {
-  "last": 4759.0,
-  "date": "2026-12-30",
-  "pct_2y": 93.1,
-  "pct_1y": 86.2,
+  "last": 4782.0,
+  "date": "2026-12-31",
+  "pct_2y": 94.3,
+  "pct_1y": 88.7,
   "median_2y": 4415.0,
   "min_2y": 3726.0,
   "max_2y": 5019.0,
   "n": 491
  },
  "zl_cents_lb": {
-  "last": 59.08,
+  "last": 58.84,
   "date": "2026-12-30",
-  "pct_2y": 60.4,
-  "pct_1y": 21.5,
+  "pct_2y": 60.0,
+  "pct_1y": 20.7,
   "median_2y": 54.47,
   "min_2y": 39.4,
   "max_2y": 79.09,
   "n": 507
  },
  "dalian_soyoil_minus_palmolein_cny_t": {
-  "last": -1216.0,
-  "date": "2026-12-29",
-  "pct_2y": 7.0,
-  "pct_1y": 9.9,
-  "median_2y": -850.0,
+  "last": -1254.0,
+  "date": "2026-12-30",
+  "pct_2y": 4.3,
+  "pct_1y": 4.9,
+  "median_2y": -854.5,
   "min_2y": -1436.0,
   "max_2y": 198.0,
-  "n": 485
+  "n": 486
  },
  "zl_dec_minus_mar": {
   "last": -0.68,
