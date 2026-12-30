@@ -1,17 +1,20 @@
 {
- "run_utc": "2026-12-30 14:07",
+ "run_utc": "2026-12-30 20:52",
  "mode": "update",
  "errors": {
+  "ZL=F": "no data",
+  "ZM=F": "no data",
+  "ZS=F": "no data",
+  "ZC=F": "no data",
+  "HO=F": "no data",
+  "BZ=F": "no data",
+  "CL=F": "no data",
+  "RB=F": "no data",
   "MWE=F": "no data",
   "RS=F": "no data",
-  "bernama_cpo_curve": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "ZLF27.CBT": "no data",
   "palm_fob": "could not convert string to float: ''"
  },
- "euronext_cot_misses": [
-  "EBM week of 2026-12-30",
-  "ECO week of 2026-12-30",
-  "EMA week of 2026-12-30"
- ],
  "nabsa_rows": {
   "sailed": 1857,
   "lineup": 1236,
@@ -32,12 +35,6 @@
    "sailed_prior3: SAN NICOLAS SIDERAR IRON ORE) BERTH A (QUAY SOUTH) INGENIERO BUITRAGO SAPHIRA SAILED 02/12/2026 4 5.000,00 IRON ORE BRAZIL ARGENTINA TERNIUM ARGENTINA SA TERNIU",
    "sailed_prior3: DEL GUAZU DEL GUAZU TERMINAL DEL GUAZU PIER 1/2 SISKIN ARROW SAILED 12/12/2026 9.000,00 CHEMICALS SOLID CHINA ARGENTINA MANUCHAR MANUCHAR"
   ]
- },
- "cme_delivery": {
-  "receipts_shipments": "unchanged",
-  "under_registration": "unchanged",
-  "issues_stops": "unchanged",
-  "issues_stops_mtd": "unchanged"
  },
  "ok": 58
 }
