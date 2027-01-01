@@ -92,7 +92,7 @@
  },
  "CNY=X": {
   "symbol": "CNY=X",
-  "last": 6.665,
+  "last": 6.6543,
   "prev_close": 6.7052,
   "time_utc": "2027-01-01 00:00",
   "source": "yahoo (delayed)"
@@ -113,7 +113,7 @@
  },
  "EURUSD=X": {
   "symbol": "EURUSD=X",
-  "last": 1.0552,
+  "last": 1.0544,
   "prev_close": 1.0597,
   "time_utc": "2027-01-01 00:00",
   "source": "yahoo (delayed)"

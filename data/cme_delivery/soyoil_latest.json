@@ -1,30 +1,30 @@
 {
- "updated_utc": "2026-12-30T14:10Z",
+ "updated_utc": "2027-01-01T22:14Z",
  "status": {
-  "receipts_shipments": "unchanged",
-  "under_registration": "unchanged",
-  "issues_stops": "unchanged",
-  "issues_stops_mtd": "unchanged"
+  "receipts_shipments": "new",
+  "under_registration": "new",
+  "issues_stops": "new",
+  "issues_stops_mtd": "new"
  },
  "latest": {
   "receipts_shipments": {
-   "fetched_utc": "2026-12-30T06:07Z",
+   "fetched_utc": "2027-01-01T22:14Z",
    "report": "receipts_shipments",
    "url": "https://www.cmegroup.com/delivery_reports/daily-receipts-and-shipments.xls",
-   "file": "cme_delivery/raw/2026-12-30_0607_receipts_shipments.xls",
-   "sha256": "b9a9e0292ffd82abecf0c351c112e4b6e020c0dcfee2edad8e566665f7fab47c",
+   "file": "cme_delivery/raw/2027-01-01_2214_receipts_shipments.xls",
+   "sha256": "8c9af858e113a303bc1388546be32f328845b3e6911610352553273ef89eb66e",
    "soyoil": []
   },
   "under_registration": {
-   "fetched_utc": "2026-12-30T06:07Z",
+   "fetched_utc": "2027-01-01T22:14Z",
    "report": "under_registration",
    "url": "https://www.cmegroup.com/delivery_reports/deliverable-commodities-under-registration.xls",
-   "file": "cme_delivery/raw/2026-12-30_0607_under_registration.xls",
-   "sha256": "8f70b4ec0697cd8815d4d889c80fbe0d90ec5079037d7d79989a4f5a74934ca3",
+   "file": "cme_delivery/raw/2027-01-01_2214_under_registration.xls",
+   "sha256": "c954e39b08bf8889c4d405773d84ecb7af38c2040e96a81a2496d8bc27c86c34",
    "soyoil": [
     {
      "sheet": "CBOT",
-     "date_hint": "Report as of 4:00 pm on: 12/29/2026",
+     "date_hint": "Report as of 4:00 pm on: 12/31/2026",
      "rows": [
       [
        "SOYBEAN OIL FUTURES",
@@ -293,24 +293,49 @@
    ]
   },
   "issues_stops": {
-   "fetched_utc": "2026-12-30T06:07Z",
+   "fetched_utc": "2027-01-01T22:14Z",
    "report": "issues_stops",
    "url": "https://www.cmegroup.com/delivery_reports/IssuesAndStopsReport.pdf",
-   "file": "cme_delivery/raw/2026-12-30_0607_issues_stops.pdf",
-   "sha256": "6418c4147f4db9b0b4a22ba310bc77df6d27c0039c91c10881cbbc93ecab5b05",
+   "file": "cme_delivery/raw/2027-01-01_2214_issues_stops.pdf",
+   "sha256": "1d79d421f212500592eb89ac3100905560adf0ccd6ddb1f29757aeac51b6839c",
    "soyoil": {
-    "business_date": "12/29/2026",
-    "sections": []
+    "business_date": "12/31/2026",
+    "sections": [
+     {
+      "header": "CONTRACT: JANUARY 2027 SOYBEAN OIL FUTURES",
+      "lines": [
+       "DELIVERY SETTLEMENT PRICE: 59.110000000 USD",
+       "NEXT AVAILABLE DATE: 12/21/2026",
+       "INTENT DATE: 12/31/2026 DELIVERY DATE: 01/05/2027",
+       "FIRM NBR ORIG FIRM NAME ISSUED STOPPED",
+       "______________________________________________________________________________",
+       "210 HOUS TERM COMMODITIES 5",
+       "405 CUST STONEX FIN INC 6 1",
+       "______________________________________________________________________________",
+       "TOTAL: 6 6",
+       "MONTH TO DATE: 12"
+      ],
+      "total_lines": [
+       "TOTAL: 6 6"
+      ],
+      "totals": [
+       [
+        6,
+        6
+       ]
+      ]
+     }
+    ]
    }
   },
   "issues_stops_mtd": {
-   "fetched_utc": "2026-12-30T06:07Z",
+   "fetched_utc": "2027-01-01T22:14Z",
    "report": "issues_stops_mtd",
    "url": "https://www.cmegroup.com/delivery_reports/IssuesAndStopsMTDReport.pdf",
-   "file": "cme_delivery/raw/2026-12-30_0607_issues_stops_mtd.pdf",
-   "sha256": "52d179ae62c0b2870de3f02d45fb4cf9e5339bc90bc69df73a8abb37d24fa68f",
+   "file": "cme_delivery/raw/2027-01-01_2214_issues_stops_mtd.pdf",
+   "sha256": "b73f062e9e67e9915c142615312a53a6f75959ec9940a09d4cf49635c630b02f",
    "soyoil": {
-    "business_date": "12/29/2026",
+    "business_date": "12/31/2026",
     "sections": [
      {
       "header": "CONTRACT: DECEMBER 2026 SOYBEAN OIL FUTURES",
@@ -319,13 +344,9 @@
        "_____________________________________________________________________",
        "11/27/2026 402 402",
        "11/30/2026 323 725",
-       "12/01/2026 103 828",
-       "12/02/2026 57 885",
-       "12/03/2026 4 889",
-       "12/04/2026 1 890",
        "DLV630-T CME CLEARING - CHICAGO BOARD OF TRADE",
-       "BUSINESS DATE: 12/29/2026 MONTH TO DATE ISSUES AND STOPS RUN DATE: 12/29/2026",
-       "PRODUCT GROUP: GRAINS RUN TIME: 08:07:14PM"
+       "BUSINESS DATE: 12/31/2026 MONTH TO DATE ISSUES AND STOPS RUN DATE: 12/31/2026",
+       "PRODUCT GROUP: GRAINS RUN TIME: 08:07:46PM"
       ],
       "total_lines": [],
       "totals": []
@@ -335,11 +356,26 @@
       "lines": [
        "INTENT DATE DAILY TOTAL CUMULATIVE",
        "_____________________________________________________________________",
+       "12/01/2026 103 828",
+       "12/02/2026 57 885",
+       "12/03/2026 4 889",
+       "12/04/2026 1 890",
        "12/07/2026 300 1,190",
        "12/09/2026 257 1,447",
        "12/10/2026 41 1,488",
        "12/11/2026 1 1,489",
        "12/14/2026 10 1,499"
+      ],
+      "total_lines": [],
+      "totals": []
+     },
+     {
+      "header": "CONTRACT: JANUARY 2027 SOYBEAN OIL FUTURES",
+      "lines": [
+       "INTENT DATE DAILY TOTAL CUMULATIVE",
+       "_____________________________________________________________________",
+       "12/30/2026 6 6",
+       "12/31/2026 6 12"
       ],
       "total_lines": [],
       "totals": []

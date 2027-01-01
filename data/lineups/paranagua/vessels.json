@@ -325,14 +325,14 @@
   "prog": "81587",
   "vessel": "GINGA MARITA",
   "imo": "9558402",
-  "berth": "143",
+  "berth": "144",
   "direction": "Exp",
   "agency": "SULTRADE AGENCIAMENTOS MARÍTIMOS LTDA",
   "terminal": "CATTALINI",
   "product": "OLEO DE SOJA",
   "eta": "06/01/2027 19:00",
-  "tons": 18000.0,
-  "last_seen": "2026-12-30 14:10"
+  "tons": 20000.0,
+  "last_seen": "2027-01-01 22:14"
  },
  "81601_TORM ARAWA_OLEO DE SOJA": {
   "first_seen": "2026-12-28 06:08",
@@ -347,7 +347,7 @@
   "product": "OLEO DE SOJA",
   "eta": "01/01/2027 23:00",
   "tons": 11000.0,
-  "last_seen": "2026-12-30 14:10"
+  "last_seen": "2027-01-01 22:14"
  },
  "81612_YANGON_OLEO DE SOJA": {
   "first_seen": "2026-12-30 06:07",
@@ -362,7 +362,7 @@
   "product": "OLEO DE SOJA",
   "eta": "07/01/2027 07:00",
   "tons": 11000.0,
-  "last_seen": "2026-12-30 14:10"
+  "last_seen": "2027-01-01 22:14"
  },
  "81639_CULPEO_OLEO DE SOJA": {
   "first_seen": "2026-12-30 14:10",
@@ -377,6 +377,6 @@
   "product": "OLEO DE SOJA",
   "eta": "10/01/2027 10:00",
   "tons": 19000.0,
-  "last_seen": "2026-12-30 14:10"
+  "last_seen": "2027-01-01 22:14"
  }
 }

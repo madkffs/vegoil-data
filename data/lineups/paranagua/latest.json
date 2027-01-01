@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-30 14:10",
+ "fetched_utc": "2027-01-01 22:14",
  "rows": [
   {
    "section": "ESPERADOS",
@@ -40,7 +40,7 @@
    "prog": "81587",
    "vessel": "GINGA MARITA",
    "imo": "9558402",
-   "berth": "143",
+   "berth": "144",
    "direction": "Exp",
    "agency": "SULTRADE AGENCIAMENTOS MARÍTIMOS LTDA",
    "terminal": "CATTALINI",
@@ -50,7 +50,7 @@
    "etb": null,
    "eta": "06/01/2027 19:00",
    "sailed": null,
-   "tons": 18000.0
+   "tons": 20000.0
   },
   {
    "section": "ESPERADOS",
@@ -68,23 +68,6 @@
    "eta": "01/01/2027 23:00",
    "sailed": null,
    "tons": 11000.0
-  },
-  {
-   "section": "DESPACHADOS",
-   "prog": "81578",
-   "vessel": "BOW CHEETAH",
-   "imo": "9952141",
-   "berth": "144",
-   "direction": "Exp",
-   "agency": "LBH BRASIL",
-   "terminal": "CATTALINI",
-   "product": "OLEO DE MILHO",
-   "arrival": "",
-   "berthed": null,
-   "etb": null,
-   "eta": null,
-   "sailed": "27/12/2026 23:30",
-   "tons": 4590.0
   }
  ]
 }

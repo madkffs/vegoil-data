@@ -1,5 +1,5 @@
 {
- "run_utc": "2027-01-01 15:45",
+ "run_utc": "2027-01-01 22:11",
  "mode": "update",
  "errors": {
   "ZL=F": "no data",
@@ -13,6 +13,7 @@
   "MWE=F": "no data",
   "RS=F": "no data",
   "ZLF27.CBT": "no data",
+  "bernama_cpo_curve": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
   "palm_fob": "could not convert string to float: ''"
  },
  "nabsa_rows": {
@@ -35,6 +36,12 @@
    "sailed_prior3: SAN NICOLAS SIDERAR IRON ORE) BERTH A (QUAY SOUTH) INGENIERO BUITRAGO SAPHIRA SAILED 02/12/2026 45.000,00 IRON ORE BRAZIL ARGENTINA TERNIUM ARGENTINA SA TERNIUM",
    "sailed_prior3: SAN NICOLAS SIDERAR COAL BERTH INGENIERO BUITRAGO SW SUNBRIGHT SAILED 12/12/2026 41.452,00 COAL UNITED STATES ARGENTINA TERNIUM ARGENTINA SA TERNIUM ARGENTINA S"
   ]
+ },
+ "cme_delivery": {
+  "receipts_shipments": "new",
+  "under_registration": "new",
+  "issues_stops": "new",
+  "issues_stops_mtd": "new"
  },
  "ok": 58
 }
