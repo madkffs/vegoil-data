@@ -71,9 +71,9 @@
  },
  "BRL=X": {
   "symbol": "BRL=X",
-  "last": 5.7166,
-  "prev_close": 5.6731,
-  "time_utc": "2026-12-31 00:00",
+  "last": 5.7054,
+  "prev_close": 5.7166,
+  "time_utc": "2027-01-01 00:00",
   "source": "yahoo (delayed)"
  },
  "ARS=X": {
@@ -85,7 +85,7 @@
  },
  "INR=X": {
   "symbol": "INR=X",
-  "last": 93.635,
+  "last": 93.555,
   "prev_close": 93.6813,
   "time_utc": "2027-01-01 00:00",
   "source": "yahoo (delayed)"
@@ -176,7 +176,7 @@
  },
  "CC=F": {
   "symbol": "CC=F",
-  "last": 5167.0,
+  "last": 5222.0,
   "prev_close": null,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
@@ -491,8 +491,8 @@
    "date": "2026-12-31"
   },
   "fx_susdinr": {
-   "last": 93.6368,
-   "time": "14:39:02",
+   "last": 93.539,
+   "time": "18:02:53",
    "date": "2027-01-01"
   },
   "fx_susdcny": {
