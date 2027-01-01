@@ -1,18 +1,4 @@
 Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calendar_Year,Month,Attribute_ID,Attribute_Description,Unit_ID,Unit_Description,Value
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,020,Beginning Stocks,08,(1000 MT),339.0000
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,007,Crush,08,(1000 MT),3137.0000
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,125,Domestic Consumption,08,(1000 MT),550.0000
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,176,Ending Stocks,08,(1000 MT),215.0000
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,088,Exports,08,(1000 MT),954.0000
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4400
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,161,Feed Waste Dom. Cons.,08,(1000 MT),550.0000
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,057,Imports,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,028,Production,08,(1000 MT),1380.0000
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,194,SME,08,(1000 MT),366.8500
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,178,Total Distribution,08,(1000 MT),1719.0000
-0813500,"Meal, Sunflowerseed",AR,Argentina,2020,2024,05,086,Total Supply,08,(1000 MT),1719.0000
 0813500,"Meal, Sunflowerseed",AR,Argentina,2021,2025,04,020,Beginning Stocks,08,(1000 MT),215.0000
 0813500,"Meal, Sunflowerseed",AR,Argentina,2021,2025,04,007,Crush,08,(1000 MT),3550.0000
 0813500,"Meal, Sunflowerseed",AR,Argentina,2021,2025,04,125,Domestic Consumption,08,(1000 MT),570.0000
@@ -97,20 +83,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 0813500,"Meal, Sunflowerseed",AR,Argentina,2026,2026,12,194,SME,08,(1000 MT),433.5500
 0813500,"Meal, Sunflowerseed",AR,Argentina,2026,2026,12,178,Total Distribution,08,(1000 MT),2945.0000
 0813500,"Meal, Sunflowerseed",AR,Argentina,2026,2026,12,086,Total Supply,08,(1000 MT),2945.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,020,Beginning Stocks,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,007,Crush,08,(1000 MT),37.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,125,Domestic Consumption,08,(1000 MT),16.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,176,Ending Stocks,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,088,Exports,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4300
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,161,Feed Waste Dom. Cons.,08,(1000 MT),16.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,057,Imports,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,028,Production,08,(1000 MT),16.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,194,SME,08,(1000 MT),10.6700
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,178,Total Distribution,08,(1000 MT),16.0000
-0813500,"Meal, Sunflowerseed",BR,Brazil,2020,2022,05,086,Total Supply,08,(1000 MT),16.0000
 0813500,"Meal, Sunflowerseed",BR,Brazil,2021,2023,05,020,Beginning Stocks,08,(1000 MT),0.0000
 0813500,"Meal, Sunflowerseed",BR,Brazil,2021,2023,05,007,Crush,08,(1000 MT),40.0000
 0813500,"Meal, Sunflowerseed",BR,Brazil,2021,2023,05,125,Domestic Consumption,08,(1000 MT),18.0000
@@ -195,20 +167,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 0813500,"Meal, Sunflowerseed",BR,Brazil,2026,2026,12,194,SME,08,(1000 MT),30.0200
 0813500,"Meal, Sunflowerseed",BR,Brazil,2026,2026,12,178,Total Distribution,08,(1000 MT),45.0000
 0813500,"Meal, Sunflowerseed",BR,Brazil,2026,2026,12,086,Total Supply,08,(1000 MT),45.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,020,Beginning Stocks,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,007,Crush,08,(1000 MT),1200.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,125,Domestic Consumption,08,(1000 MT),2882.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,176,Ending Stocks,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,088,Exports,08,(1000 MT),5.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,181,"Extr. Rate, 999.9999",23,(PERCENT),0.5500
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,161,Feed Waste Dom. Cons.,08,(1000 MT),2820.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,057,Imports,08,(1000 MT),2233.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,140,Industrial Dom. Cons.,08,(1000 MT),62.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,028,Production,08,(1000 MT),654.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,194,SME,08,(1000 MT),1880.9400
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,178,Total Distribution,08,(1000 MT),2887.0000
-0813500,"Meal, Sunflowerseed",CH,China,2020,2023,01,086,Total Supply,08,(1000 MT),2887.0000
 0813500,"Meal, Sunflowerseed",CH,China,2021,2025,04,020,Beginning Stocks,08,(1000 MT),0.0000
 0813500,"Meal, Sunflowerseed",CH,China,2021,2025,04,007,Crush,08,(1000 MT),1250.0000
 0813500,"Meal, Sunflowerseed",CH,China,2021,2025,04,125,Domestic Consumption,08,(1000 MT),2624.0000
@@ -293,20 +251,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 0813500,"Meal, Sunflowerseed",CH,China,2026,2026,12,194,SME,08,(1000 MT),1853.5900
 0813500,"Meal, Sunflowerseed",CH,China,2026,2026,12,178,Total Distribution,08,(1000 MT),2851.0000
 0813500,"Meal, Sunflowerseed",CH,China,2026,2026,12,086,Total Supply,08,(1000 MT),2851.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,020,Beginning Stocks,08,(1000 MT),214.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,007,Crush,08,(1000 MT),8200.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,125,Domestic Consumption,08,(1000 MT),6260.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,176,Ending Stocks,08,(1000 MT),260.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,088,Exports,08,(1000 MT),697.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,181,"Extr. Rate, 999.9999",23,(PERCENT),0.5400
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,161,Feed Waste Dom. Cons.,08,(1000 MT),6200.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,057,Imports,08,(1000 MT),2571.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,140,Industrial Dom. Cons.,08,(1000 MT),60.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,028,Production,08,(1000 MT),4432.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,194,SME,08,(1000 MT),4135.4000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,178,Total Distribution,08,(1000 MT),7217.0000
-0813500,"Meal, Sunflowerseed",E4,European Union,2020,2023,12,086,Total Supply,08,(1000 MT),7217.0000
 0813500,"Meal, Sunflowerseed",E4,European Union,2021,2026,04,020,Beginning Stocks,08,(1000 MT),260.0000
 0813500,"Meal, Sunflowerseed",E4,European Union,2021,2026,04,007,Crush,08,(1000 MT),10400.0000
 0813500,"Meal, Sunflowerseed",E4,European Union,2021,2026,04,125,Domestic Consumption,08,(1000 MT),7160.0000
@@ -391,20 +335,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 0813500,"Meal, Sunflowerseed",E4,European Union,2026,2026,12,194,SME,08,(1000 MT),4435.5500
 0813500,"Meal, Sunflowerseed",E4,European Union,2026,2026,12,178,Total Distribution,08,(1000 MT),7998.0000
 0813500,"Meal, Sunflowerseed",E4,European Union,2026,2026,12,086,Total Supply,08,(1000 MT),7998.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,020,Beginning Stocks,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,007,Crush,08,(1000 MT),130.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,125,Domestic Consumption,08,(1000 MT),166.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,176,Ending Stocks,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,088,Exports,08,(1000 MT),1.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4800
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,161,Feed Waste Dom. Cons.,08,(1000 MT),166.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,057,Imports,08,(1000 MT),104.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,028,Production,08,(1000 MT),63.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,194,SME,08,(1000 MT),110.7200
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,178,Total Distribution,08,(1000 MT),167.0000
-0813500,"Meal, Sunflowerseed",IN,India,2020,2023,05,086,Total Supply,08,(1000 MT),167.0000
 0813500,"Meal, Sunflowerseed",IN,India,2021,2026,04,020,Beginning Stocks,08,(1000 MT),0.0000
 0813500,"Meal, Sunflowerseed",IN,India,2021,2026,04,007,Crush,08,(1000 MT),110.0000
 0813500,"Meal, Sunflowerseed",IN,India,2021,2026,04,125,Domestic Consumption,08,(1000 MT),240.0000
@@ -489,20 +419,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 0813500,"Meal, Sunflowerseed",IN,India,2026,2026,12,194,SME,08,(1000 MT),82.7100
 0813500,"Meal, Sunflowerseed",IN,India,2026,2026,12,178,Total Distribution,08,(1000 MT),124.0000
 0813500,"Meal, Sunflowerseed",IN,India,2026,2026,12,086,Total Supply,08,(1000 MT),124.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,020,Beginning Stocks,08,(1000 MT),15.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,007,Crush,08,(1000 MT),550.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,125,Domestic Consumption,08,(1000 MT),125.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,176,Ending Stocks,08,(1000 MT),34.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,088,Exports,08,(1000 MT),85.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4100
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,161,Feed Waste Dom. Cons.,08,(1000 MT),125.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,057,Imports,08,(1000 MT),4.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,028,Production,08,(1000 MT),225.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,194,SME,08,(1000 MT),83.3800
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,178,Total Distribution,08,(1000 MT),244.0000
-0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,086,Total Supply,08,(1000 MT),244.0000
 0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2021,2025,04,020,Beginning Stocks,08,(1000 MT),34.0000
 0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2021,2025,04,007,Crush,08,(1000 MT),950.0000
 0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2021,2025,04,125,Domestic Consumption,08,(1000 MT),170.0000
@@ -587,20 +503,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2026,2026,12,194,SME,08,(1000 MT),166.7500
 0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2026,2026,12,178,Total Distribution,08,(1000 MT),1206.0000
 0813500,"Meal, Sunflowerseed",KZ,Kazakhstan,2026,2026,12,086,Total Supply,08,(1000 MT),1206.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,020,Beginning Stocks,08,(1000 MT),408.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,007,Crush,08,(1000 MT),12400.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,125,Domestic Consumption,08,(1000 MT),3700.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,176,Ending Stocks,08,(1000 MT),82.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,088,Exports,08,(1000 MT),1744.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4100
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),3700.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,057,Imports,08,(1000 MT),22.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,028,Production,08,(1000 MT),5096.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,194,SME,08,(1000 MT),2467.9000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,178,Total Distribution,08,(1000 MT),5526.0000
-0813500,"Meal, Sunflowerseed",RS,Russia,2020,2023,04,086,Total Supply,08,(1000 MT),5526.0000
 0813500,"Meal, Sunflowerseed",RS,Russia,2021,2025,04,020,Beginning Stocks,08,(1000 MT),82.0000
 0813500,"Meal, Sunflowerseed",RS,Russia,2021,2025,04,007,Crush,08,(1000 MT),14000.0000
 0813500,"Meal, Sunflowerseed",RS,Russia,2021,2025,04,125,Domestic Consumption,08,(1000 MT),3750.0000
@@ -685,20 +587,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 0813500,"Meal, Sunflowerseed",RS,Russia,2026,2026,12,194,SME,08,(1000 MT),3234.9500
 0813500,"Meal, Sunflowerseed",RS,Russia,2026,2026,12,178,Total Distribution,08,(1000 MT),7837.0000
 0813500,"Meal, Sunflowerseed",RS,Russia,2026,2026,12,086,Total Supply,08,(1000 MT),7837.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,020,Beginning Stocks,08,(1000 MT),572.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,007,Crush,08,(1000 MT),2400.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,125,Domestic Consumption,08,(1000 MT),2450.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,176,Ending Stocks,08,(1000 MT),223.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,088,Exports,08,(1000 MT),18.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,181,"Extr. Rate, 999.9999",23,(PERCENT),0.5400
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,161,Feed Waste Dom. Cons.,08,(1000 MT),2450.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,057,Imports,08,(1000 MT),813.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,028,Production,08,(1000 MT),1306.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,194,SME,08,(1000 MT),1634.1500
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,178,Total Distribution,08,(1000 MT),2691.0000
-0813500,"Meal, Sunflowerseed",TU,Turkey,2020,2023,10,086,Total Supply,08,(1000 MT),2691.0000
 0813500,"Meal, Sunflowerseed",TU,Turkey,2021,2026,04,020,Beginning Stocks,08,(1000 MT),223.0000
 0813500,"Meal, Sunflowerseed",TU,Turkey,2021,2026,04,007,Crush,08,(1000 MT),2125.0000
 0813500,"Meal, Sunflowerseed",TU,Turkey,2021,2026,04,125,Domestic Consumption,08,(1000 MT),2050.0000
@@ -783,20 +671,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 0813500,"Meal, Sunflowerseed",TU,Turkey,2026,2026,12,194,SME,08,(1000 MT),1500.7500
 0813500,"Meal, Sunflowerseed",TU,Turkey,2026,2026,12,178,Total Distribution,08,(1000 MT),2531.0000
 0813500,"Meal, Sunflowerseed",TU,Turkey,2026,2026,12,086,Total Supply,08,(1000 MT),2531.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,020,Beginning Stocks,08,(1000 MT),227.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,007,Crush,08,(1000 MT),13750.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,125,Domestic Consumption,08,(1000 MT),1275.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,176,Ending Stocks,08,(1000 MT),237.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,088,Exports,08,(1000 MT),4396.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4100
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,161,Feed Waste Dom. Cons.,08,(1000 MT),1275.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,057,Imports,08,(1000 MT),2.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,028,Production,08,(1000 MT),5679.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,194,SME,08,(1000 MT),850.4300
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,178,Total Distribution,08,(1000 MT),5908.0000
-0813500,"Meal, Sunflowerseed",UP,Ukraine,2020,2025,04,086,Total Supply,08,(1000 MT),5908.0000
 0813500,"Meal, Sunflowerseed",UP,Ukraine,2021,2025,04,020,Beginning Stocks,08,(1000 MT),237.0000
 0813500,"Meal, Sunflowerseed",UP,Ukraine,2021,2025,04,007,Crush,08,(1000 MT),10800.0000
 0813500,"Meal, Sunflowerseed",UP,Ukraine,2021,2025,04,125,Domestic Consumption,08,(1000 MT),1300.0000
@@ -881,20 +755,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 0813500,"Meal, Sunflowerseed",UP,Ukraine,2026,2026,12,194,SME,08,(1000 MT),1250.6300
 0813500,"Meal, Sunflowerseed",UP,Ukraine,2026,2026,12,178,Total Distribution,08,(1000 MT),4907.0000
 0813500,"Meal, Sunflowerseed",UP,Ukraine,2026,2026,12,086,Total Supply,08,(1000 MT),4907.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,020,Beginning Stocks,08,(1000 MT),5.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,007,Crush,08,(1000 MT),504.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,125,Domestic Consumption,08,(1000 MT),233.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,176,Ending Stocks,08,(1000 MT),5.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,088,Exports,08,(1000 MT),28.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.5100
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),233.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,057,Imports,08,(1000 MT),4.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,028,Production,08,(1000 MT),257.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,194,SME,08,(1000 MT),155.4100
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,178,Total Distribution,08,(1000 MT),266.0000
-0813500,"Meal, Sunflowerseed",US,United States,2020,2023,04,086,Total Supply,08,(1000 MT),266.0000
 0813500,"Meal, Sunflowerseed",US,United States,2021,2025,04,020,Beginning Stocks,08,(1000 MT),5.0000
 0813500,"Meal, Sunflowerseed",US,United States,2021,2025,04,007,Crush,08,(1000 MT),435.0000
 0813500,"Meal, Sunflowerseed",US,United States,2021,2025,04,125,Domestic Consumption,08,(1000 MT),208.0000
@@ -979,19 +839,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 0813500,"Meal, Sunflowerseed",US,United States,2026,2026,12,194,SME,08,(1000 MT),138.0700
 0813500,"Meal, Sunflowerseed",US,United States,2026,2026,12,178,Total Distribution,08,(1000 MT),248.0000
 0813500,"Meal, Sunflowerseed",US,United States,2026,2026,12,086,Total Supply,08,(1000 MT),248.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,004,Area Harvested,04,(1000 HA),180.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,020,Beginning Stocks,08,(1000 MT),38.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,125,Domestic Consumption,08,(1000 MT),870.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,176,Ending Stocks,08,(1000 MT),65.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,088,Exports,08,(1000 MT),13.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,149,Food Use Dom. Cons.,08,(1000 MT),150.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,057,Imports,08,(1000 MT),365.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,140,Industrial Dom. Cons.,08,(1000 MT),720.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,028,Production,08,(1000 MT),545.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,178,Total Distribution,08,(1000 MT),948.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,086,Total Supply,08,(1000 MT),948.0000
-4243000,"Oil, Palm",BR,Brazil,2020,2022,02,184,Yield,26,(MT/HA),3.0300
 4243000,"Oil, Palm",BR,Brazil,2021,2026,03,004,Area Harvested,04,(1000 HA),185.0000
 4243000,"Oil, Palm",BR,Brazil,2021,2026,03,020,Beginning Stocks,08,(1000 MT),65.0000
 4243000,"Oil, Palm",BR,Brazil,2021,2026,03,125,Domestic Consumption,08,(1000 MT),840.0000
@@ -1070,19 +917,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4243000,"Oil, Palm",BR,Brazil,2026,2026,12,178,Total Distribution,08,(1000 MT),1108.0000
 4243000,"Oil, Palm",BR,Brazil,2026,2026,12,086,Total Supply,08,(1000 MT),1108.0000
 4243000,"Oil, Palm",BR,Brazil,2026,2026,12,184,Yield,26,(MT/HA),2.8200
-4243000,"Oil, Palm",CH,China,2020,2023,05,004,Area Harvested,04,(1000 HA),0.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,020,Beginning Stocks,08,(1000 MT),895.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,125,Domestic Consumption,08,(1000 MT),6550.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,176,Ending Stocks,08,(1000 MT),1149.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,088,Exports,08,(1000 MT),14.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,149,Food Use Dom. Cons.,08,(1000 MT),4200.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,057,Imports,08,(1000 MT),6818.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,140,Industrial Dom. Cons.,08,(1000 MT),2350.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,028,Production,08,(1000 MT),0.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,178,Total Distribution,08,(1000 MT),7713.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,086,Total Supply,08,(1000 MT),7713.0000
-4243000,"Oil, Palm",CH,China,2020,2023,05,184,Yield,26,(MT/HA),0.0000
 4243000,"Oil, Palm",CH,China,2021,2025,04,004,Area Harvested,04,(1000 HA),0.0000
 4243000,"Oil, Palm",CH,China,2021,2025,04,020,Beginning Stocks,08,(1000 MT),1149.0000
 4243000,"Oil, Palm",CH,China,2021,2025,04,125,Domestic Consumption,08,(1000 MT),5100.0000
@@ -1161,19 +995,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4243000,"Oil, Palm",CH,China,2026,2026,12,178,Total Distribution,08,(1000 MT),4107.0000
 4243000,"Oil, Palm",CH,China,2026,2026,12,086,Total Supply,08,(1000 MT),4107.0000
 4243000,"Oil, Palm",CH,China,2026,2026,12,184,Yield,26,(MT/HA),0.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,004,Area Harvested,04,(1000 HA),0.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,020,Beginning Stocks,08,(1000 MT),1137.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,125,Domestic Consumption,08,(1000 MT),6360.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,176,Ending Stocks,08,(1000 MT),568.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,088,Exports,08,(1000 MT),160.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,161,Feed Waste Dom. Cons.,08,(1000 MT),200.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,149,Food Use Dom. Cons.,08,(1000 MT),2300.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,057,Imports,08,(1000 MT),5951.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,140,Industrial Dom. Cons.,08,(1000 MT),3860.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,028,Production,08,(1000 MT),0.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,178,Total Distribution,08,(1000 MT),7088.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,086,Total Supply,08,(1000 MT),7088.0000
-4243000,"Oil, Palm",E4,European Union,2020,2024,03,184,Yield,26,(MT/HA),0.0000
 4243000,"Oil, Palm",E4,European Union,2021,2026,04,004,Area Harvested,04,(1000 HA),0.0000
 4243000,"Oil, Palm",E4,European Union,2021,2026,04,020,Beginning Stocks,08,(1000 MT),568.0000
 4243000,"Oil, Palm",E4,European Union,2021,2026,04,125,Domestic Consumption,08,(1000 MT),5000.0000
@@ -1252,19 +1073,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4243000,"Oil, Palm",E4,European Union,2026,2026,12,178,Total Distribution,08,(1000 MT),3458.0000
 4243000,"Oil, Palm",E4,European Union,2026,2026,12,086,Total Supply,08,(1000 MT),3458.0000
 4243000,"Oil, Palm",E4,European Union,2026,2026,12,184,Yield,26,(MT/HA),0.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,004,Area Harvested,04,(1000 HA),114.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,020,Beginning Stocks,08,(1000 MT),1386.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,125,Domestic Consumption,08,(1000 MT),9225.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,176,Ending Stocks,08,(1000 MT),843.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,088,Exports,08,(1000 MT),1.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,149,Food Use Dom. Cons.,08,(1000 MT),8850.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,057,Imports,08,(1000 MT),8411.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,140,Industrial Dom. Cons.,08,(1000 MT),375.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,028,Production,08,(1000 MT),272.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,178,Total Distribution,08,(1000 MT),10069.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,086,Total Supply,08,(1000 MT),10069.0000
-4243000,"Oil, Palm",IN,India,2020,2024,04,184,Yield,26,(MT/HA),2.3900
 4243000,"Oil, Palm",IN,India,2021,2024,04,004,Area Harvested,04,(1000 HA),123.0000
 4243000,"Oil, Palm",IN,India,2021,2024,04,020,Beginning Stocks,08,(1000 MT),843.0000
 4243000,"Oil, Palm",IN,India,2021,2024,04,125,Domestic Consumption,08,(1000 MT),8150.0000
@@ -1343,19 +1151,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4243000,"Oil, Palm",IN,India,2026,2026,12,178,Total Distribution,08,(1000 MT),10392.0000
 4243000,"Oil, Palm",IN,India,2026,2026,12,086,Total Supply,08,(1000 MT),10392.0000
 4243000,"Oil, Palm",IN,India,2026,2026,12,184,Yield,26,(MT/HA),2.3600
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,004,Area Harvested,04,(1000 HA),12200.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,020,Beginning Stocks,08,(1000 MT),4576.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,125,Domestic Consumption,08,(1000 MT),15700.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,176,Ending Stocks,08,(1000 MT),5055.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,088,Exports,08,(1000 MT),27321.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,161,Feed Waste Dom. Cons.,08,(1000 MT),275.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,149,Food Use Dom. Cons.,08,(1000 MT),6225.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,057,Imports,08,(1000 MT),0.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,140,Industrial Dom. Cons.,08,(1000 MT),9200.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,028,Production,08,(1000 MT),43500.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,178,Total Distribution,08,(1000 MT),48076.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,086,Total Supply,08,(1000 MT),48076.0000
-4243000,"Oil, Palm",ID,Indonesia,2020,2024,10,184,Yield,26,(MT/HA),3.5700
 4243000,"Oil, Palm",ID,Indonesia,2021,2025,04,004,Area Harvested,04,(1000 HA),12500.0000
 4243000,"Oil, Palm",ID,Indonesia,2021,2025,04,020,Beginning Stocks,08,(1000 MT),5055.0000
 4243000,"Oil, Palm",ID,Indonesia,2021,2025,04,125,Domestic Consumption,08,(1000 MT),17425.0000
@@ -1434,19 +1229,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4243000,"Oil, Palm",ID,Indonesia,2026,2026,12,178,Total Distribution,08,(1000 MT),48560.0000
 4243000,"Oil, Palm",ID,Indonesia,2026,2026,12,086,Total Supply,08,(1000 MT),48560.0000
 4243000,"Oil, Palm",ID,Indonesia,2026,2026,12,184,Yield,26,(MT/HA),3.2100
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,004,Area Harvested,04,(1000 HA),5400.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,020,Beginning Stocks,08,(1000 MT),1722.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,125,Domestic Consumption,08,(1000 MT),3242.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,176,Ending Stocks,08,(1000 MT),1756.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,088,Exports,08,(1000 MT),15878.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,161,Feed Waste Dom. Cons.,08,(1000 MT),70.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,149,Food Use Dom. Cons.,08,(1000 MT),770.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,057,Imports,08,(1000 MT),1300.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,140,Industrial Dom. Cons.,08,(1000 MT),2402.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,028,Production,08,(1000 MT),17854.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,178,Total Distribution,08,(1000 MT),20876.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,086,Total Supply,08,(1000 MT),20876.0000
-4243000,"Oil, Palm",MY,Malaysia,2020,2024,10,184,Yield,26,(MT/HA),3.3100
 4243000,"Oil, Palm",MY,Malaysia,2021,2026,04,004,Area Harvested,04,(1000 HA),5450.0000
 4243000,"Oil, Palm",MY,Malaysia,2021,2026,04,020,Beginning Stocks,08,(1000 MT),1756.0000
 4243000,"Oil, Palm",MY,Malaysia,2021,2026,04,125,Domestic Consumption,08,(1000 MT),3300.0000
@@ -1525,19 +1307,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4243000,"Oil, Palm",MY,Malaysia,2026,2026,12,178,Total Distribution,08,(1000 MT),23335.0000
 4243000,"Oil, Palm",MY,Malaysia,2026,2026,12,086,Total Supply,08,(1000 MT),23335.0000
 4243000,"Oil, Palm",MY,Malaysia,2026,2026,12,184,Yield,26,(MT/HA),3.4700
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,004,Area Harvested,04,(1000 HA),0.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,020,Beginning Stocks,08,(1000 MT),339.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,125,Domestic Consumption,08,(1000 MT),1045.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,176,Ending Stocks,08,(1000 MT),357.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,088,Exports,08,(1000 MT),15.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,149,Food Use Dom. Cons.,08,(1000 MT),835.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,057,Imports,08,(1000 MT),1078.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,140,Industrial Dom. Cons.,08,(1000 MT),210.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,028,Production,08,(1000 MT),0.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,178,Total Distribution,08,(1000 MT),1417.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,086,Total Supply,08,(1000 MT),1417.0000
-4243000,"Oil, Palm",RS,Russia,2020,2022,04,184,Yield,26,(MT/HA),0.0000
 4243000,"Oil, Palm",RS,Russia,2021,2026,04,004,Area Harvested,04,(1000 HA),0.0000
 4243000,"Oil, Palm",RS,Russia,2021,2026,04,020,Beginning Stocks,08,(1000 MT),357.0000
 4243000,"Oil, Palm",RS,Russia,2021,2026,04,125,Domestic Consumption,08,(1000 MT),725.0000
@@ -1616,19 +1385,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4243000,"Oil, Palm",RS,Russia,2026,2026,12,178,Total Distribution,08,(1000 MT),755.0000
 4243000,"Oil, Palm",RS,Russia,2026,2026,12,086,Total Supply,08,(1000 MT),755.0000
 4243000,"Oil, Palm",RS,Russia,2026,2026,12,184,Yield,26,(MT/HA),0.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,004,Area Harvested,04,(1000 HA),0.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,020,Beginning Stocks,08,(1000 MT),90.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,125,Domestic Consumption,08,(1000 MT),615.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,176,Ending Stocks,08,(1000 MT),65.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,088,Exports,08,(1000 MT),206.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,149,Food Use Dom. Cons.,08,(1000 MT),515.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,057,Imports,08,(1000 MT),796.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,140,Industrial Dom. Cons.,08,(1000 MT),100.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,028,Production,08,(1000 MT),0.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,178,Total Distribution,08,(1000 MT),886.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,086,Total Supply,08,(1000 MT),886.0000
-4243000,"Oil, Palm",TU,Turkey,2020,2022,08,184,Yield,26,(MT/HA),0.0000
 4243000,"Oil, Palm",TU,Turkey,2021,2026,04,004,Area Harvested,04,(1000 HA),0.0000
 4243000,"Oil, Palm",TU,Turkey,2021,2026,04,020,Beginning Stocks,08,(1000 MT),65.0000
 4243000,"Oil, Palm",TU,Turkey,2021,2026,04,125,Domestic Consumption,08,(1000 MT),660.0000
@@ -1707,19 +1463,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4243000,"Oil, Palm",TU,Turkey,2026,2026,12,178,Total Distribution,08,(1000 MT),852.0000
 4243000,"Oil, Palm",TU,Turkey,2026,2026,12,086,Total Supply,08,(1000 MT),852.0000
 4243000,"Oil, Palm",TU,Turkey,2026,2026,12,184,Yield,26,(MT/HA),0.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,004,Area Harvested,04,(1000 HA),0.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,020,Beginning Stocks,08,(1000 MT),27.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,125,Domestic Consumption,08,(1000 MT),225.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,176,Ending Stocks,08,(1000 MT),44.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,088,Exports,08,(1000 MT),4.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,149,Food Use Dom. Cons.,08,(1000 MT),220.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,057,Imports,08,(1000 MT),246.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,140,Industrial Dom. Cons.,08,(1000 MT),5.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,028,Production,08,(1000 MT),0.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,178,Total Distribution,08,(1000 MT),273.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,086,Total Supply,08,(1000 MT),273.0000
-4243000,"Oil, Palm",UP,Ukraine,2020,2024,04,184,Yield,26,(MT/HA),0.0000
 4243000,"Oil, Palm",UP,Ukraine,2021,2026,04,004,Area Harvested,04,(1000 HA),0.0000
 4243000,"Oil, Palm",UP,Ukraine,2021,2026,04,020,Beginning Stocks,08,(1000 MT),44.0000
 4243000,"Oil, Palm",UP,Ukraine,2021,2026,04,125,Domestic Consumption,08,(1000 MT),138.0000
@@ -1798,19 +1541,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4243000,"Oil, Palm",UP,Ukraine,2026,2026,12,178,Total Distribution,08,(1000 MT),129.0000
 4243000,"Oil, Palm",UP,Ukraine,2026,2026,12,086,Total Supply,08,(1000 MT),129.0000
 4243000,"Oil, Palm",UP,Ukraine,2026,2026,12,184,Yield,26,(MT/HA),0.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,004,Area Harvested,04,(1000 HA),0.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,020,Beginning Stocks,08,(1000 MT),171.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,125,Domestic Consumption,08,(1000 MT),1598.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,176,Ending Stocks,08,(1000 MT),142.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,088,Exports,08,(1000 MT),7.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,149,Food Use Dom. Cons.,08,(1000 MT),1323.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,057,Imports,08,(1000 MT),1576.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,140,Industrial Dom. Cons.,08,(1000 MT),275.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,028,Production,08,(1000 MT),0.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,178,Total Distribution,08,(1000 MT),1747.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,086,Total Supply,08,(1000 MT),1747.0000
-4243000,"Oil, Palm",US,United States,2020,2024,04,184,Yield,26,(MT/HA),0.0000
 4243000,"Oil, Palm",US,United States,2021,2026,04,004,Area Harvested,04,(1000 HA),0.0000
 4243000,"Oil, Palm",US,United States,2021,2026,04,020,Beginning Stocks,08,(1000 MT),142.0000
 4243000,"Oil, Palm",US,United States,2021,2026,04,125,Domestic Consumption,08,(1000 MT),1561.0000
@@ -1889,19 +1619,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4243000,"Oil, Palm",US,United States,2026,2026,12,178,Total Distribution,08,(1000 MT),1799.0000
 4243000,"Oil, Palm",US,United States,2026,2026,12,086,Total Supply,08,(1000 MT),1799.0000
 4243000,"Oil, Palm",US,United States,2026,2026,12,184,Yield,26,(MT/HA),0.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,020,Beginning Stocks,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,007,Crush,08,(1000 MT),1.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,125,Domestic Consumption,08,(1000 MT),2.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,176,Ending Stocks,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,088,Exports,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,149,Food Use Dom. Cons.,08,(1000 MT),2.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,057,Imports,08,(1000 MT),2.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,028,Production,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,178,Total Distribution,08,(1000 MT),2.0000
-4239100,"Oil, Rapeseed",AR,Argentina,2020,2022,04,086,Total Supply,08,(1000 MT),2.0000
 4239100,"Oil, Rapeseed",AR,Argentina,2021,2025,04,020,Beginning Stocks,08,(1000 MT),0.0000
 4239100,"Oil, Rapeseed",AR,Argentina,2021,2025,04,007,Crush,08,(1000 MT),1.0000
 4239100,"Oil, Rapeseed",AR,Argentina,2021,2025,04,125,Domestic Consumption,08,(1000 MT),2.0000
@@ -1980,19 +1697,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4239100,"Oil, Rapeseed",AR,Argentina,2026,2026,12,028,Production,08,(1000 MT),0.0000
 4239100,"Oil, Rapeseed",AR,Argentina,2026,2026,12,178,Total Distribution,08,(1000 MT),2.0000
 4239100,"Oil, Rapeseed",AR,Argentina,2026,2026,12,086,Total Supply,08,(1000 MT),2.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,020,Beginning Stocks,08,(1000 MT),1282.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,007,Crush,08,(1000 MT),16000.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,125,Domestic Consumption,08,(1000 MT),8000.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,176,Ending Stocks,08,(1000 MT),1885.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,088,Exports,08,(1000 MT),2.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,181,"Extr. Rate, 999.9999",23,(PERCENT),0.3900
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,149,Food Use Dom. Cons.,08,(1000 MT),8000.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,057,Imports,08,(1000 MT),2365.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,028,Production,08,(1000 MT),6240.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,178,Total Distribution,08,(1000 MT),9887.0000
-4239100,"Oil, Rapeseed",CH,China,2020,2025,01,086,Total Supply,08,(1000 MT),9887.0000
 4239100,"Oil, Rapeseed",CH,China,2021,2026,04,020,Beginning Stocks,08,(1000 MT),1885.0000
 4239100,"Oil, Rapeseed",CH,China,2021,2026,04,007,Crush,08,(1000 MT),16500.0000
 4239100,"Oil, Rapeseed",CH,China,2021,2026,04,125,Domestic Consumption,08,(1000 MT),8500.0000
@@ -2071,19 +1775,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4239100,"Oil, Rapeseed",CH,China,2026,2026,12,028,Production,08,(1000 MT),7800.0000
 4239100,"Oil, Rapeseed",CH,China,2026,2026,12,178,Total Distribution,08,(1000 MT),10968.0000
 4239100,"Oil, Rapeseed",CH,China,2026,2026,12,086,Total Supply,08,(1000 MT),10968.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,020,Beginning Stocks,08,(1000 MT),378.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,007,Crush,08,(1000 MT),22300.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,125,Domestic Consumption,08,(1000 MT),9125.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,176,Ending Stocks,08,(1000 MT),211.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,088,Exports,08,(1000 MT),722.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4200
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),50.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),2400.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,057,Imports,08,(1000 MT),314.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,140,Industrial Dom. Cons.,08,(1000 MT),6675.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,028,Production,08,(1000 MT),9366.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,178,Total Distribution,08,(1000 MT),10058.0000
-4239100,"Oil, Rapeseed",E4,European Union,2020,2023,04,086,Total Supply,08,(1000 MT),10058.0000
 4239100,"Oil, Rapeseed",E4,European Union,2021,2026,04,020,Beginning Stocks,08,(1000 MT),211.0000
 4239100,"Oil, Rapeseed",E4,European Union,2021,2026,04,007,Crush,08,(1000 MT),21800.0000
 4239100,"Oil, Rapeseed",E4,European Union,2021,2026,04,125,Domestic Consumption,08,(1000 MT),9250.0000
@@ -2162,19 +1853,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4239100,"Oil, Rapeseed",E4,European Union,2026,2026,12,028,Production,08,(1000 MT),10836.0000
 4239100,"Oil, Rapeseed",E4,European Union,2026,2026,12,178,Total Distribution,08,(1000 MT),11953.0000
 4239100,"Oil, Rapeseed",E4,European Union,2026,2026,12,086,Total Supply,08,(1000 MT),11953.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,020,Beginning Stocks,08,(1000 MT),169.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,007,Crush,08,(1000 MT),7600.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,125,Domestic Consumption,08,(1000 MT),2780.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,176,Ending Stocks,08,(1000 MT),295.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,088,Exports,08,(1000 MT),7.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.3800
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,149,Food Use Dom. Cons.,08,(1000 MT),2700.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,057,Imports,08,(1000 MT),25.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,140,Industrial Dom. Cons.,08,(1000 MT),80.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,028,Production,08,(1000 MT),2888.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,178,Total Distribution,08,(1000 MT),3082.0000
-4239100,"Oil, Rapeseed",IN,India,2020,2024,04,086,Total Supply,08,(1000 MT),3082.0000
 4239100,"Oil, Rapeseed",IN,India,2021,2024,04,020,Beginning Stocks,08,(1000 MT),295.0000
 4239100,"Oil, Rapeseed",IN,India,2021,2024,04,007,Crush,08,(1000 MT),9750.0000
 4239100,"Oil, Rapeseed",IN,India,2021,2024,04,125,Domestic Consumption,08,(1000 MT),3780.0000
@@ -2253,19 +1931,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4239100,"Oil, Rapeseed",IN,India,2026,2026,12,028,Production,08,(1000 MT),4223.0000
 4239100,"Oil, Rapeseed",IN,India,2026,2026,12,178,Total Distribution,08,(1000 MT),4620.0000
 4239100,"Oil, Rapeseed",IN,India,2026,2026,12,086,Total Supply,08,(1000 MT),4620.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,020,Beginning Stocks,08,(1000 MT),1.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,007,Crush,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,125,Domestic Consumption,08,(1000 MT),10.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,176,Ending Stocks,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,088,Exports,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,149,Food Use Dom. Cons.,08,(1000 MT),10.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,057,Imports,08,(1000 MT),9.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,028,Production,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,178,Total Distribution,08,(1000 MT),10.0000
-4239100,"Oil, Rapeseed",ID,Indonesia,2020,2024,04,086,Total Supply,08,(1000 MT),10.0000
 4239100,"Oil, Rapeseed",ID,Indonesia,2021,2023,04,020,Beginning Stocks,08,(1000 MT),0.0000
 4239100,"Oil, Rapeseed",ID,Indonesia,2021,2023,04,007,Crush,08,(1000 MT),0.0000
 4239100,"Oil, Rapeseed",ID,Indonesia,2021,2023,04,125,Domestic Consumption,08,(1000 MT),9.0000
@@ -2344,19 +2009,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4239100,"Oil, Rapeseed",ID,Indonesia,2026,2026,12,028,Production,08,(1000 MT),0.0000
 4239100,"Oil, Rapeseed",ID,Indonesia,2026,2026,12,178,Total Distribution,08,(1000 MT),55.0000
 4239100,"Oil, Rapeseed",ID,Indonesia,2026,2026,12,086,Total Supply,08,(1000 MT),55.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,020,Beginning Stocks,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,007,Crush,08,(1000 MT),190.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,125,Domestic Consumption,08,(1000 MT),40.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,176,Ending Stocks,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,088,Exports,08,(1000 MT),29.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,181,"Extr. Rate, 999.9999",23,(PERCENT),0.3400
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,149,Food Use Dom. Cons.,08,(1000 MT),40.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,057,Imports,08,(1000 MT),4.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,028,Production,08,(1000 MT),65.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,178,Total Distribution,08,(1000 MT),69.0000
-4239100,"Oil, Rapeseed",KZ,Kazakhstan,2020,2024,05,086,Total Supply,08,(1000 MT),69.0000
 4239100,"Oil, Rapeseed",KZ,Kazakhstan,2021,2024,05,020,Beginning Stocks,08,(1000 MT),0.0000
 4239100,"Oil, Rapeseed",KZ,Kazakhstan,2021,2024,05,007,Crush,08,(1000 MT),115.0000
 4239100,"Oil, Rapeseed",KZ,Kazakhstan,2021,2024,05,125,Domestic Consumption,08,(1000 MT),4.0000
@@ -2435,19 +2087,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4239100,"Oil, Rapeseed",KZ,Kazakhstan,2026,2026,12,028,Production,08,(1000 MT),171.0000
 4239100,"Oil, Rapeseed",KZ,Kazakhstan,2026,2026,12,178,Total Distribution,08,(1000 MT),171.0000
 4239100,"Oil, Rapeseed",KZ,Kazakhstan,2026,2026,12,086,Total Supply,08,(1000 MT),171.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,020,Beginning Stocks,08,(1000 MT),25.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,007,Crush,08,(1000 MT),1850.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,125,Domestic Consumption,08,(1000 MT),130.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,176,Ending Stocks,08,(1000 MT),27.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,088,Exports,08,(1000 MT),734.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,181,"Extr. Rate, 999.9999",23,(PERCENT),0.3900
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,149,Food Use Dom. Cons.,08,(1000 MT),110.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,057,Imports,08,(1000 MT),144.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,140,Industrial Dom. Cons.,08,(1000 MT),20.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,028,Production,08,(1000 MT),722.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,178,Total Distribution,08,(1000 MT),891.0000
-4239100,"Oil, Rapeseed",RS,Russia,2020,2024,01,086,Total Supply,08,(1000 MT),891.0000
 4239100,"Oil, Rapeseed",RS,Russia,2021,2025,04,020,Beginning Stocks,08,(1000 MT),27.0000
 4239100,"Oil, Rapeseed",RS,Russia,2021,2025,04,007,Crush,08,(1000 MT),2300.0000
 4239100,"Oil, Rapeseed",RS,Russia,2021,2025,04,125,Domestic Consumption,08,(1000 MT),150.0000
@@ -2526,19 +2165,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4239100,"Oil, Rapeseed",RS,Russia,2026,2026,12,028,Production,08,(1000 MT),1911.0000
 4239100,"Oil, Rapeseed",RS,Russia,2026,2026,12,178,Total Distribution,08,(1000 MT),2205.0000
 4239100,"Oil, Rapeseed",RS,Russia,2026,2026,12,086,Total Supply,08,(1000 MT),2205.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,020,Beginning Stocks,08,(1000 MT),29.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,007,Crush,08,(1000 MT),125.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,125,Domestic Consumption,08,(1000 MT),45.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,176,Ending Stocks,08,(1000 MT),27.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,088,Exports,08,(1000 MT),8.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,149,Food Use Dom. Cons.,08,(1000 MT),35.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,057,Imports,08,(1000 MT),1.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,140,Industrial Dom. Cons.,08,(1000 MT),10.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,028,Production,08,(1000 MT),50.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,178,Total Distribution,08,(1000 MT),80.0000
-4239100,"Oil, Rapeseed",TU,Turkey,2020,2024,04,086,Total Supply,08,(1000 MT),80.0000
 4239100,"Oil, Rapeseed",TU,Turkey,2021,2025,04,020,Beginning Stocks,08,(1000 MT),27.0000
 4239100,"Oil, Rapeseed",TU,Turkey,2021,2025,04,007,Crush,08,(1000 MT),130.0000
 4239100,"Oil, Rapeseed",TU,Turkey,2021,2025,04,125,Domestic Consumption,08,(1000 MT),45.0000
@@ -2617,19 +2243,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4239100,"Oil, Rapeseed",TU,Turkey,2026,2026,12,028,Production,08,(1000 MT),60.0000
 4239100,"Oil, Rapeseed",TU,Turkey,2026,2026,12,178,Total Distribution,08,(1000 MT),90.0000
 4239100,"Oil, Rapeseed",TU,Turkey,2026,2026,12,086,Total Supply,08,(1000 MT),90.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,020,Beginning Stocks,08,(1000 MT),1.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,007,Crush,08,(1000 MT),300.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,125,Domestic Consumption,08,(1000 MT),3.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,176,Ending Stocks,08,(1000 MT),20.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,088,Exports,08,(1000 MT),103.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4100
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),2.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,057,Imports,08,(1000 MT),3.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,140,Industrial Dom. Cons.,08,(1000 MT),1.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,028,Production,08,(1000 MT),122.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,178,Total Distribution,08,(1000 MT),126.0000
-4239100,"Oil, Rapeseed",UP,Ukraine,2020,2023,04,086,Total Supply,08,(1000 MT),126.0000
 4239100,"Oil, Rapeseed",UP,Ukraine,2021,2025,04,020,Beginning Stocks,08,(1000 MT),20.0000
 4239100,"Oil, Rapeseed",UP,Ukraine,2021,2025,04,007,Crush,08,(1000 MT),400.0000
 4239100,"Oil, Rapeseed",UP,Ukraine,2021,2025,04,125,Domestic Consumption,08,(1000 MT),3.0000
@@ -2708,19 +2321,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4239100,"Oil, Rapeseed",UP,Ukraine,2026,2026,12,028,Production,08,(1000 MT),697.0000
 4239100,"Oil, Rapeseed",UP,Ukraine,2026,2026,12,178,Total Distribution,08,(1000 MT),779.0000
 4239100,"Oil, Rapeseed",UP,Ukraine,2026,2026,12,086,Total Supply,08,(1000 MT),779.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,020,Beginning Stocks,08,(1000 MT),60.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,007,Crush,08,(1000 MT),2080.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,125,Domestic Consumption,08,(1000 MT),2536.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,176,Ending Stocks,08,(1000 MT),63.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,088,Exports,08,(1000 MT),142.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,181,"Extr. Rate, 999.9999",23,(PERCENT),0.3900
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,149,Food Use Dom. Cons.,08,(1000 MT),2014.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,057,Imports,08,(1000 MT),1867.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,140,Industrial Dom. Cons.,08,(1000 MT),522.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,028,Production,08,(1000 MT),814.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,178,Total Distribution,08,(1000 MT),2741.0000
-4239100,"Oil, Rapeseed",US,United States,2020,2023,07,086,Total Supply,08,(1000 MT),2741.0000
 4239100,"Oil, Rapeseed",US,United States,2021,2025,04,020,Beginning Stocks,08,(1000 MT),63.0000
 4239100,"Oil, Rapeseed",US,United States,2021,2025,04,007,Crush,08,(1000 MT),1659.0000
 4239100,"Oil, Rapeseed",US,United States,2021,2025,04,125,Domestic Consumption,08,(1000 MT),2564.0000
@@ -2799,19 +2399,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4239100,"Oil, Rapeseed",US,United States,2026,2026,12,028,Production,08,(1000 MT),991.0000
 4239100,"Oil, Rapeseed",US,United States,2026,2026,12,178,Total Distribution,08,(1000 MT),4832.0000
 4239100,"Oil, Rapeseed",US,United States,2026,2026,12,086,Total Supply,08,(1000 MT),4832.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,020,Beginning Stocks,08,(1000 MT),542.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,007,Crush,08,(1000 MT),40162.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,125,Domestic Consumption,08,(1000 MT),2045.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,176,Ending Stocks,08,(1000 MT),292.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,088,Exports,08,(1000 MT),6137.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,181,"Extr. Rate, 999.9999",23,(PERCENT),0.2000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,149,Food Use Dom. Cons.,08,(1000 MT),495.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,057,Imports,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,140,Industrial Dom. Cons.,08,(1000 MT),1550.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,028,Production,08,(1000 MT),7932.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,178,Total Distribution,08,(1000 MT),8474.0000
-4232000,"Oil, Soybean",AR,Argentina,2020,2024,05,086,Total Supply,08,(1000 MT),8474.0000
 4232000,"Oil, Soybean",AR,Argentina,2021,2026,05,020,Beginning Stocks,08,(1000 MT),292.0000
 4232000,"Oil, Soybean",AR,Argentina,2021,2026,05,007,Crush,08,(1000 MT),38800.0000
 4232000,"Oil, Soybean",AR,Argentina,2021,2026,05,125,Domestic Consumption,08,(1000 MT),2650.0000
@@ -2890,19 +2477,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",AR,Argentina,2026,2026,12,028,Production,08,(1000 MT),8678.0000
 4232000,"Oil, Soybean",AR,Argentina,2026,2026,12,178,Total Distribution,08,(1000 MT),9071.0000
 4232000,"Oil, Soybean",AR,Argentina,2026,2026,12,086,Total Supply,08,(1000 MT),9071.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,020,Beginning Stocks,08,(1000 MT),722.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,007,Crush,08,(1000 MT),46675.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,125,Domestic Consumption,08,(1000 MT),8150.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,176,Ending Stocks,08,(1000 MT),895.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,088,Exports,08,(1000 MT),1261.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.2000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,149,Food Use Dom. Cons.,08,(1000 MT),3850.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,057,Imports,08,(1000 MT),249.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,140,Industrial Dom. Cons.,08,(1000 MT),4300.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,028,Production,08,(1000 MT),9335.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,178,Total Distribution,08,(1000 MT),10306.0000
-4232000,"Oil, Soybean",BR,Brazil,2020,2026,04,086,Total Supply,08,(1000 MT),10306.0000
 4232000,"Oil, Soybean",BR,Brazil,2021,2026,04,020,Beginning Stocks,08,(1000 MT),895.0000
 4232000,"Oil, Soybean",BR,Brazil,2021,2026,04,007,Crush,08,(1000 MT),50767.0000
 4232000,"Oil, Soybean",BR,Brazil,2021,2026,04,125,Domestic Consumption,08,(1000 MT),7700.0000
@@ -2981,19 +2555,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",BR,Brazil,2026,2026,12,028,Production,08,(1000 MT),13267.0000
 4232000,"Oil, Soybean",BR,Brazil,2026,2026,12,178,Total Distribution,08,(1000 MT),13564.0000
 4232000,"Oil, Soybean",BR,Brazil,2026,2026,12,086,Total Supply,08,(1000 MT),13564.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,020,Beginning Stocks,08,(1000 MT),777.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,007,Crush,08,(1000 MT),95000.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,125,Domestic Consumption,08,(1000 MT),17800.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,176,Ending Stocks,08,(1000 MT),1180.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,088,Exports,08,(1000 MT),42.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,181,"Extr. Rate, 999.9999",23,(PERCENT),0.1800
-4232000,"Oil, Soybean",CH,China,2020,2024,03,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,149,Food Use Dom. Cons.,08,(1000 MT),17800.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,057,Imports,08,(1000 MT),1221.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,028,Production,08,(1000 MT),17024.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,178,Total Distribution,08,(1000 MT),19022.0000
-4232000,"Oil, Soybean",CH,China,2020,2024,03,086,Total Supply,08,(1000 MT),19022.0000
 4232000,"Oil, Soybean",CH,China,2021,2025,04,020,Beginning Stocks,08,(1000 MT),1180.0000
 4232000,"Oil, Soybean",CH,China,2021,2025,04,007,Crush,08,(1000 MT),90000.0000
 4232000,"Oil, Soybean",CH,China,2021,2025,04,125,Domestic Consumption,08,(1000 MT),17100.0000
@@ -3072,19 +2633,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",CH,China,2026,2026,12,028,Production,08,(1000 MT),21556.0000
 4232000,"Oil, Soybean",CH,China,2026,2026,12,178,Total Distribution,08,(1000 MT),22505.0000
 4232000,"Oil, Soybean",CH,China,2026,2026,12,086,Total Supply,08,(1000 MT),22505.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,020,Beginning Stocks,08,(1000 MT),439.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,007,Crush,08,(1000 MT),15800.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,125,Domestic Consumption,08,(1000 MT),2430.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,176,Ending Stocks,08,(1000 MT),443.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,088,Exports,08,(1000 MT),1061.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,181,"Extr. Rate, 999.9999",23,(PERCENT),0.1900
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,161,Feed Waste Dom. Cons.,08,(1000 MT),55.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,149,Food Use Dom. Cons.,08,(1000 MT),1275.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,057,Imports,08,(1000 MT),493.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,140,Industrial Dom. Cons.,08,(1000 MT),1100.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,028,Production,08,(1000 MT),3002.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,178,Total Distribution,08,(1000 MT),3934.0000
-4232000,"Oil, Soybean",E4,European Union,2020,2025,01,086,Total Supply,08,(1000 MT),3934.0000
 4232000,"Oil, Soybean",E4,European Union,2021,2026,01,020,Beginning Stocks,08,(1000 MT),443.0000
 4232000,"Oil, Soybean",E4,European Union,2021,2026,01,007,Crush,08,(1000 MT),15400.0000
 4232000,"Oil, Soybean",E4,European Union,2021,2026,01,125,Domestic Consumption,08,(1000 MT),2305.0000
@@ -3163,19 +2711,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",E4,European Union,2026,2026,12,028,Production,08,(1000 MT),2820.0000
 4232000,"Oil, Soybean",E4,European Union,2026,2026,12,178,Total Distribution,08,(1000 MT),4157.0000
 4232000,"Oil, Soybean",E4,European Union,2026,2026,12,086,Total Supply,08,(1000 MT),4157.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,020,Beginning Stocks,08,(1000 MT),175.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,007,Crush,08,(1000 MT),10000.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,125,Domestic Consumption,08,(1000 MT),4950.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,176,Ending Stocks,08,(1000 MT),265.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,088,Exports,08,(1000 MT),11.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.1800
-4232000,"Oil, Soybean",IN,India,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),4950.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,057,Imports,08,(1000 MT),3251.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,028,Production,08,(1000 MT),1800.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,178,Total Distribution,08,(1000 MT),5226.0000
-4232000,"Oil, Soybean",IN,India,2020,2023,04,086,Total Supply,08,(1000 MT),5226.0000
 4232000,"Oil, Soybean",IN,India,2021,2023,04,020,Beginning Stocks,08,(1000 MT),265.0000
 4232000,"Oil, Soybean",IN,India,2021,2023,04,007,Crush,08,(1000 MT),8500.0000
 4232000,"Oil, Soybean",IN,India,2021,2023,04,125,Domestic Consumption,08,(1000 MT),5825.0000
@@ -3254,19 +2789,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",IN,India,2026,2026,12,028,Production,08,(1000 MT),1819.0000
 4232000,"Oil, Soybean",IN,India,2026,2026,12,178,Total Distribution,08,(1000 MT),8558.0000
 4232000,"Oil, Soybean",IN,India,2026,2026,12,086,Total Supply,08,(1000 MT),8558.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,020,Beginning Stocks,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,007,Crush,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,125,Domestic Consumption,08,(1000 MT),36.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,176,Ending Stocks,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,088,Exports,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),36.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,057,Imports,08,(1000 MT),36.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,028,Production,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,178,Total Distribution,08,(1000 MT),36.0000
-4232000,"Oil, Soybean",ID,Indonesia,2020,2023,04,086,Total Supply,08,(1000 MT),36.0000
 4232000,"Oil, Soybean",ID,Indonesia,2021,2023,04,020,Beginning Stocks,08,(1000 MT),0.0000
 4232000,"Oil, Soybean",ID,Indonesia,2021,2023,04,007,Crush,08,(1000 MT),0.0000
 4232000,"Oil, Soybean",ID,Indonesia,2021,2023,04,125,Domestic Consumption,08,(1000 MT),36.0000
@@ -3345,19 +2867,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",ID,Indonesia,2026,2026,12,028,Production,08,(1000 MT),0.0000
 4232000,"Oil, Soybean",ID,Indonesia,2026,2026,12,178,Total Distribution,08,(1000 MT),100.0000
 4232000,"Oil, Soybean",ID,Indonesia,2026,2026,12,086,Total Supply,08,(1000 MT),100.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,020,Beginning Stocks,08,(1000 MT),4.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,007,Crush,08,(1000 MT),240.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,125,Domestic Consumption,08,(1000 MT),32.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,176,Ending Stocks,08,(1000 MT),6.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,088,Exports,08,(1000 MT),11.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.1800
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),32.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,057,Imports,08,(1000 MT),2.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,028,Production,08,(1000 MT),43.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,178,Total Distribution,08,(1000 MT),49.0000
-4232000,"Oil, Soybean",KZ,Kazakhstan,2020,2023,04,086,Total Supply,08,(1000 MT),49.0000
 4232000,"Oil, Soybean",KZ,Kazakhstan,2021,2024,02,020,Beginning Stocks,08,(1000 MT),6.0000
 4232000,"Oil, Soybean",KZ,Kazakhstan,2021,2024,02,007,Crush,08,(1000 MT),215.0000
 4232000,"Oil, Soybean",KZ,Kazakhstan,2021,2024,02,125,Domestic Consumption,08,(1000 MT),32.0000
@@ -3436,19 +2945,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",KZ,Kazakhstan,2026,2026,12,028,Production,08,(1000 MT),33.0000
 4232000,"Oil, Soybean",KZ,Kazakhstan,2026,2026,12,178,Total Distribution,08,(1000 MT),35.0000
 4232000,"Oil, Soybean",KZ,Kazakhstan,2026,2026,12,086,Total Supply,08,(1000 MT),35.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,020,Beginning Stocks,08,(1000 MT),5.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,007,Crush,08,(1000 MT),535.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,125,Domestic Consumption,08,(1000 MT),88.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,176,Ending Stocks,08,(1000 MT),14.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,088,Exports,08,(1000 MT),108.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.1800
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),88.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,057,Imports,08,(1000 MT),110.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,028,Production,08,(1000 MT),95.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,178,Total Distribution,08,(1000 MT),210.0000
-4232000,"Oil, Soybean",MY,Malaysia,2020,2023,04,086,Total Supply,08,(1000 MT),210.0000
 4232000,"Oil, Soybean",MY,Malaysia,2021,2023,04,020,Beginning Stocks,08,(1000 MT),14.0000
 4232000,"Oil, Soybean",MY,Malaysia,2021,2023,04,007,Crush,08,(1000 MT),500.0000
 4232000,"Oil, Soybean",MY,Malaysia,2021,2023,04,125,Domestic Consumption,08,(1000 MT),47.0000
@@ -3527,19 +3023,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",MY,Malaysia,2026,2026,12,028,Production,08,(1000 MT),90.0000
 4232000,"Oil, Soybean",MY,Malaysia,2026,2026,12,178,Total Distribution,08,(1000 MT),187.0000
 4232000,"Oil, Soybean",MY,Malaysia,2026,2026,12,086,Total Supply,08,(1000 MT),187.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,020,Beginning Stocks,08,(1000 MT),37.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,007,Crush,08,(1000 MT),4500.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,125,Domestic Consumption,08,(1000 MT),290.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,176,Ending Stocks,08,(1000 MT),45.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,088,Exports,08,(1000 MT),561.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,181,"Extr. Rate, 999.9999",23,(PERCENT),0.1800
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,149,Food Use Dom. Cons.,08,(1000 MT),265.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,057,Imports,08,(1000 MT),50.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,140,Industrial Dom. Cons.,08,(1000 MT),25.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,028,Production,08,(1000 MT),809.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,178,Total Distribution,08,(1000 MT),896.0000
-4232000,"Oil, Soybean",RS,Russia,2020,2023,05,086,Total Supply,08,(1000 MT),896.0000
 4232000,"Oil, Soybean",RS,Russia,2021,2026,05,020,Beginning Stocks,08,(1000 MT),45.0000
 4232000,"Oil, Soybean",RS,Russia,2021,2026,05,007,Crush,08,(1000 MT),4900.0000
 4232000,"Oil, Soybean",RS,Russia,2021,2026,05,125,Domestic Consumption,08,(1000 MT),300.0000
@@ -3618,19 +3101,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",RS,Russia,2026,2026,12,028,Production,08,(1000 MT),1138.0000
 4232000,"Oil, Soybean",RS,Russia,2026,2026,12,178,Total Distribution,08,(1000 MT),1287.0000
 4232000,"Oil, Soybean",RS,Russia,2026,2026,12,086,Total Supply,08,(1000 MT),1287.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,020,Beginning Stocks,08,(1000 MT),30.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,007,Crush,08,(1000 MT),1725.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,125,Domestic Consumption,08,(1000 MT),60.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,176,Ending Stocks,08,(1000 MT),14.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,088,Exports,08,(1000 MT),264.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,181,"Extr. Rate, 999.9999",23,(PERCENT),0.1800
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,161,Feed Waste Dom. Cons.,08,(1000 MT),25.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,149,Food Use Dom. Cons.,08,(1000 MT),5.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,057,Imports,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,140,Industrial Dom. Cons.,08,(1000 MT),30.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,028,Production,08,(1000 MT),308.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,178,Total Distribution,08,(1000 MT),338.0000
-4232000,"Oil, Soybean",TU,Turkey,2020,2024,10,086,Total Supply,08,(1000 MT),338.0000
 4232000,"Oil, Soybean",TU,Turkey,2021,2024,10,020,Beginning Stocks,08,(1000 MT),14.0000
 4232000,"Oil, Soybean",TU,Turkey,2021,2024,10,007,Crush,08,(1000 MT),1800.0000
 4232000,"Oil, Soybean",TU,Turkey,2021,2024,10,125,Domestic Consumption,08,(1000 MT),35.0000
@@ -3709,19 +3179,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",TU,Turkey,2026,2026,12,028,Production,08,(1000 MT),570.0000
 4232000,"Oil, Soybean",TU,Turkey,2026,2026,12,178,Total Distribution,08,(1000 MT),589.0000
 4232000,"Oil, Soybean",TU,Turkey,2026,2026,12,086,Total Supply,08,(1000 MT),589.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,020,Beginning Stocks,08,(1000 MT),20.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,007,Crush,08,(1000 MT),1350.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,125,Domestic Consumption,08,(1000 MT),2.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,176,Ending Stocks,08,(1000 MT),34.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,088,Exports,08,(1000 MT),232.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,181,"Extr. Rate, 999.9999",23,(PERCENT),0.1800
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,149,Food Use Dom. Cons.,08,(1000 MT),2.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,057,Imports,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,028,Production,08,(1000 MT),248.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,178,Total Distribution,08,(1000 MT),268.0000
-4232000,"Oil, Soybean",UP,Ukraine,2020,2022,11,086,Total Supply,08,(1000 MT),268.0000
 4232000,"Oil, Soybean",UP,Ukraine,2021,2023,04,020,Beginning Stocks,08,(1000 MT),34.0000
 4232000,"Oil, Soybean",UP,Ukraine,2021,2023,04,007,Crush,08,(1000 MT),1300.0000
 4232000,"Oil, Soybean",UP,Ukraine,2021,2023,04,125,Domestic Consumption,08,(1000 MT),2.0000
@@ -3800,19 +3257,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",UP,Ukraine,2026,2026,12,028,Production,08,(1000 MT),441.0000
 4232000,"Oil, Soybean",UP,Ukraine,2026,2026,12,178,Total Distribution,08,(1000 MT),474.0000
 4232000,"Oil, Soybean",UP,Ukraine,2026,2026,12,086,Total Supply,08,(1000 MT),474.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,020,Beginning Stocks,08,(1000 MT),840.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,007,Crush,08,(1000 MT),58257.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,125,Domestic Consumption,08,(1000 MT),10574.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,176,Ending Stocks,08,(1000 MT),967.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,088,Exports,08,(1000 MT),786.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,181,"Extr. Rate, 999.9999",23,(PERCENT),0.1900
-4232000,"Oil, Soybean",US,United States,2020,2023,07,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,149,Food Use Dom. Cons.,08,(1000 MT),6528.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,057,Imports,08,(1000 MT),137.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,140,Industrial Dom. Cons.,08,(1000 MT),4046.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,028,Production,08,(1000 MT),11350.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,178,Total Distribution,08,(1000 MT),12327.0000
-4232000,"Oil, Soybean",US,United States,2020,2023,07,086,Total Supply,08,(1000 MT),12327.0000
 4232000,"Oil, Soybean",US,United States,2021,2026,05,020,Beginning Stocks,08,(1000 MT),967.0000
 4232000,"Oil, Soybean",US,United States,2021,2026,05,007,Crush,08,(1000 MT),59980.0000
 4232000,"Oil, Soybean",US,United States,2021,2026,05,125,Domestic Consumption,08,(1000 MT),11262.0000
@@ -3891,19 +3335,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4232000,"Oil, Soybean",US,United States,2026,2026,12,028,Production,08,(1000 MT),14916.0000
 4232000,"Oil, Soybean",US,United States,2026,2026,12,178,Total Distribution,08,(1000 MT),15895.0000
 4232000,"Oil, Soybean",US,United States,2026,2026,12,086,Total Supply,08,(1000 MT),15895.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,020,Beginning Stocks,08,(1000 MT),346.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,007,Crush,08,(1000 MT),3137.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,125,Domestic Consumption,08,(1000 MT),592.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,176,Ending Stocks,08,(1000 MT),275.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,088,Exports,08,(1000 MT),829.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4300
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,161,Feed Waste Dom. Cons.,08,(1000 MT),10.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,149,Food Use Dom. Cons.,08,(1000 MT),580.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,057,Imports,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,140,Industrial Dom. Cons.,08,(1000 MT),2.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,028,Production,08,(1000 MT),1350.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,178,Total Distribution,08,(1000 MT),1696.0000
-4236000,"Oil, Sunflowerseed",AR,Argentina,2020,2025,04,086,Total Supply,08,(1000 MT),1696.0000
 4236000,"Oil, Sunflowerseed",AR,Argentina,2021,2025,04,020,Beginning Stocks,08,(1000 MT),275.0000
 4236000,"Oil, Sunflowerseed",AR,Argentina,2021,2025,04,007,Crush,08,(1000 MT),3550.0000
 4236000,"Oil, Sunflowerseed",AR,Argentina,2021,2025,04,125,Domestic Consumption,08,(1000 MT),602.0000
@@ -3982,19 +3413,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4236000,"Oil, Sunflowerseed",AR,Argentina,2026,2026,12,028,Production,08,(1000 MT),2674.0000
 4236000,"Oil, Sunflowerseed",AR,Argentina,2026,2026,12,178,Total Distribution,08,(1000 MT),2824.0000
 4236000,"Oil, Sunflowerseed",AR,Argentina,2026,2026,12,086,Total Supply,08,(1000 MT),2824.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,020,Beginning Stocks,08,(1000 MT),13.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,007,Crush,08,(1000 MT),37.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,125,Domestic Consumption,08,(1000 MT),77.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,176,Ending Stocks,08,(1000 MT),6.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,088,Exports,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4300
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,149,Food Use Dom. Cons.,08,(1000 MT),77.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,057,Imports,08,(1000 MT),54.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,028,Production,08,(1000 MT),16.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,178,Total Distribution,08,(1000 MT),83.0000
-4236000,"Oil, Sunflowerseed",BR,Brazil,2020,2024,02,086,Total Supply,08,(1000 MT),83.0000
 4236000,"Oil, Sunflowerseed",BR,Brazil,2021,2025,04,020,Beginning Stocks,08,(1000 MT),6.0000
 4236000,"Oil, Sunflowerseed",BR,Brazil,2021,2025,04,007,Crush,08,(1000 MT),40.0000
 4236000,"Oil, Sunflowerseed",BR,Brazil,2021,2025,04,125,Domestic Consumption,08,(1000 MT),50.0000
@@ -4073,19 +3491,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4236000,"Oil, Sunflowerseed",BR,Brazil,2026,2026,12,028,Production,08,(1000 MT),45.0000
 4236000,"Oil, Sunflowerseed",BR,Brazil,2026,2026,12,178,Total Distribution,08,(1000 MT),85.0000
 4236000,"Oil, Sunflowerseed",BR,Brazil,2026,2026,12,086,Total Supply,08,(1000 MT),85.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,020,Beginning Stocks,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,007,Crush,08,(1000 MT),1200.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,125,Domestic Consumption,08,(1000 MT),2067.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,176,Ending Stocks,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,088,Exports,08,(1000 MT),3.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,181,"Extr. Rate, 999.9999",23,(PERCENT),0.3600
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,149,Food Use Dom. Cons.,08,(1000 MT),2067.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,057,Imports,08,(1000 MT),1640.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,028,Production,08,(1000 MT),430.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,178,Total Distribution,08,(1000 MT),2070.0000
-4236000,"Oil, Sunflowerseed",CH,China,2020,2022,11,086,Total Supply,08,(1000 MT),2070.0000
 4236000,"Oil, Sunflowerseed",CH,China,2021,2025,04,020,Beginning Stocks,08,(1000 MT),0.0000
 4236000,"Oil, Sunflowerseed",CH,China,2021,2025,04,007,Crush,08,(1000 MT),1250.0000
 4236000,"Oil, Sunflowerseed",CH,China,2021,2025,04,125,Domestic Consumption,08,(1000 MT),955.0000
@@ -4164,19 +3569,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4236000,"Oil, Sunflowerseed",CH,China,2026,2026,12,028,Production,08,(1000 MT),264.0000
 4236000,"Oil, Sunflowerseed",CH,China,2026,2026,12,178,Total Distribution,08,(1000 MT),1414.0000
 4236000,"Oil, Sunflowerseed",CH,China,2026,2026,12,086,Total Supply,08,(1000 MT),1414.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,020,Beginning Stocks,08,(1000 MT),648.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,007,Crush,08,(1000 MT),8200.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,125,Domestic Consumption,08,(1000 MT),4813.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,176,Ending Stocks,08,(1000 MT),211.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,088,Exports,08,(1000 MT),683.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4200
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,161,Feed Waste Dom. Cons.,08,(1000 MT),13.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,149,Food Use Dom. Cons.,08,(1000 MT),4300.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,057,Imports,08,(1000 MT),1599.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,140,Industrial Dom. Cons.,08,(1000 MT),500.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,028,Production,08,(1000 MT),3460.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,178,Total Distribution,08,(1000 MT),5707.0000
-4236000,"Oil, Sunflowerseed",E4,European Union,2020,2024,04,086,Total Supply,08,(1000 MT),5707.0000
 4236000,"Oil, Sunflowerseed",E4,European Union,2021,2026,04,020,Beginning Stocks,08,(1000 MT),211.0000
 4236000,"Oil, Sunflowerseed",E4,European Union,2021,2026,04,007,Crush,08,(1000 MT),10400.0000
 4236000,"Oil, Sunflowerseed",E4,European Union,2021,2026,04,125,Domestic Consumption,08,(1000 MT),5287.0000
@@ -4255,19 +3647,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4236000,"Oil, Sunflowerseed",E4,European Union,2026,2026,12,028,Production,08,(1000 MT),3888.0000
 4236000,"Oil, Sunflowerseed",E4,European Union,2026,2026,12,178,Total Distribution,08,(1000 MT),6799.0000
 4236000,"Oil, Sunflowerseed",E4,European Union,2026,2026,12,086,Total Supply,08,(1000 MT),6799.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,020,Beginning Stocks,08,(1000 MT),390.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,007,Crush,08,(1000 MT),130.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,125,Domestic Consumption,08,(1000 MT),2250.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,176,Ending Stocks,08,(1000 MT),143.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,088,Exports,08,(1000 MT),4.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,181,"Extr. Rate, 999.9999",23,(PERCENT),0.3800
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,149,Food Use Dom. Cons.,08,(1000 MT),2250.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,057,Imports,08,(1000 MT),1958.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,028,Production,08,(1000 MT),49.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,178,Total Distribution,08,(1000 MT),2397.0000
-4236000,"Oil, Sunflowerseed",IN,India,2020,2023,10,086,Total Supply,08,(1000 MT),2397.0000
 4236000,"Oil, Sunflowerseed",IN,India,2021,2025,04,020,Beginning Stocks,08,(1000 MT),143.0000
 4236000,"Oil, Sunflowerseed",IN,India,2021,2025,04,007,Crush,08,(1000 MT),110.0000
 4236000,"Oil, Sunflowerseed",IN,India,2021,2025,04,125,Domestic Consumption,08,(1000 MT),1900.0000
@@ -4346,19 +3725,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4236000,"Oil, Sunflowerseed",IN,India,2026,2026,12,028,Production,08,(1000 MT),38.0000
 4236000,"Oil, Sunflowerseed",IN,India,2026,2026,12,178,Total Distribution,08,(1000 MT),3967.0000
 4236000,"Oil, Sunflowerseed",IN,India,2026,2026,12,086,Total Supply,08,(1000 MT),3967.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,020,Beginning Stocks,08,(1000 MT),30.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,007,Crush,08,(1000 MT),550.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,125,Domestic Consumption,08,(1000 MT),215.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,176,Ending Stocks,08,(1000 MT),39.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,088,Exports,08,(1000 MT),95.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4200
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,149,Food Use Dom. Cons.,08,(1000 MT),215.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,057,Imports,08,(1000 MT),89.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,028,Production,08,(1000 MT),230.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,178,Total Distribution,08,(1000 MT),349.0000
-4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2020,2025,01,086,Total Supply,08,(1000 MT),349.0000
 4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2021,2026,04,020,Beginning Stocks,08,(1000 MT),39.0000
 4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2021,2026,04,007,Crush,08,(1000 MT),950.0000
 4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2021,2026,04,125,Domestic Consumption,08,(1000 MT),260.0000
@@ -4437,19 +3803,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2026,2026,12,028,Production,08,(1000 MT),1132.0000
 4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2026,2026,12,178,Total Distribution,08,(1000 MT),1268.0000
 4236000,"Oil, Sunflowerseed",KZ,Kazakhstan,2026,2026,12,086,Total Supply,08,(1000 MT),1268.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,020,Beginning Stocks,08,(1000 MT),172.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,007,Crush,08,(1000 MT),12400.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,125,Domestic Consumption,08,(1000 MT),1995.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,176,Ending Stocks,08,(1000 MT),53.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,088,Exports,08,(1000 MT),3246.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4100
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,161,Feed Waste Dom. Cons.,08,(1000 MT),45.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,149,Food Use Dom. Cons.,08,(1000 MT),1550.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,057,Imports,08,(1000 MT),1.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,140,Industrial Dom. Cons.,08,(1000 MT),400.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,028,Production,08,(1000 MT),5121.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,178,Total Distribution,08,(1000 MT),5294.0000
-4236000,"Oil, Sunflowerseed",RS,Russia,2020,2022,08,086,Total Supply,08,(1000 MT),5294.0000
 4236000,"Oil, Sunflowerseed",RS,Russia,2021,2026,04,020,Beginning Stocks,08,(1000 MT),53.0000
 4236000,"Oil, Sunflowerseed",RS,Russia,2021,2026,04,007,Crush,08,(1000 MT),14000.0000
 4236000,"Oil, Sunflowerseed",RS,Russia,2021,2026,04,125,Domestic Consumption,08,(1000 MT),2300.0000
@@ -4528,19 +3881,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4236000,"Oil, Sunflowerseed",RS,Russia,2026,2026,12,028,Production,08,(1000 MT),7393.0000
 4236000,"Oil, Sunflowerseed",RS,Russia,2026,2026,12,178,Total Distribution,08,(1000 MT),7712.0000
 4236000,"Oil, Sunflowerseed",RS,Russia,2026,2026,12,086,Total Supply,08,(1000 MT),7712.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,020,Beginning Stocks,08,(1000 MT),189.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,007,Crush,08,(1000 MT),2400.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,125,Domestic Consumption,08,(1000 MT),1230.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,176,Ending Stocks,08,(1000 MT),142.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,088,Exports,08,(1000 MT),639.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4400
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,161,Feed Waste Dom. Cons.,08,(1000 MT),10.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,149,Food Use Dom. Cons.,08,(1000 MT),1200.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,057,Imports,08,(1000 MT),778.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,140,Industrial Dom. Cons.,08,(1000 MT),20.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,028,Production,08,(1000 MT),1044.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,178,Total Distribution,08,(1000 MT),2011.0000
-4236000,"Oil, Sunflowerseed",TU,Turkey,2020,2024,05,086,Total Supply,08,(1000 MT),2011.0000
 4236000,"Oil, Sunflowerseed",TU,Turkey,2021,2026,04,020,Beginning Stocks,08,(1000 MT),142.0000
 4236000,"Oil, Sunflowerseed",TU,Turkey,2021,2026,04,007,Crush,08,(1000 MT),2125.0000
 4236000,"Oil, Sunflowerseed",TU,Turkey,2021,2026,04,125,Domestic Consumption,08,(1000 MT),1260.0000
@@ -4619,19 +3959,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4236000,"Oil, Sunflowerseed",TU,Turkey,2026,2026,12,028,Production,08,(1000 MT),1164.0000
 4236000,"Oil, Sunflowerseed",TU,Turkey,2026,2026,12,178,Total Distribution,08,(1000 MT),2548.0000
 4236000,"Oil, Sunflowerseed",TU,Turkey,2026,2026,12,086,Total Supply,08,(1000 MT),2548.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,020,Beginning Stocks,08,(1000 MT),189.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,007,Crush,08,(1000 MT),13750.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,125,Domestic Consumption,08,(1000 MT),550.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,176,Ending Stocks,08,(1000 MT),279.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,088,Exports,08,(1000 MT),5273.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4300
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,149,Food Use Dom. Cons.,08,(1000 MT),520.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,057,Imports,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,140,Industrial Dom. Cons.,08,(1000 MT),30.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,028,Production,08,(1000 MT),5913.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,178,Total Distribution,08,(1000 MT),6102.0000
-4236000,"Oil, Sunflowerseed",UP,Ukraine,2020,2024,03,086,Total Supply,08,(1000 MT),6102.0000
 4236000,"Oil, Sunflowerseed",UP,Ukraine,2021,2026,04,020,Beginning Stocks,08,(1000 MT),279.0000
 4236000,"Oil, Sunflowerseed",UP,Ukraine,2021,2026,04,007,Crush,08,(1000 MT),10800.0000
 4236000,"Oil, Sunflowerseed",UP,Ukraine,2021,2026,04,125,Domestic Consumption,08,(1000 MT),365.0000
@@ -4710,19 +4037,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4236000,"Oil, Sunflowerseed",UP,Ukraine,2026,2026,12,028,Production,08,(1000 MT),4859.0000
 4236000,"Oil, Sunflowerseed",UP,Ukraine,2026,2026,12,178,Total Distribution,08,(1000 MT),5124.0000
 4236000,"Oil, Sunflowerseed",UP,Ukraine,2026,2026,12,086,Total Supply,08,(1000 MT),5124.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,020,Beginning Stocks,08,(1000 MT),22.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,007,Crush,08,(1000 MT),504.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,125,Domestic Consumption,08,(1000 MT),297.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,176,Ending Stocks,08,(1000 MT),26.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,088,Exports,08,(1000 MT),45.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,181,"Extr. Rate, 999.9999",23,(PERCENT),0.4200
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,161,Feed Waste Dom. Cons.,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,149,Food Use Dom. Cons.,08,(1000 MT),297.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,057,Imports,08,(1000 MT),134.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,140,Industrial Dom. Cons.,08,(1000 MT),0.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,028,Production,08,(1000 MT),212.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,178,Total Distribution,08,(1000 MT),368.0000
-4236000,"Oil, Sunflowerseed",US,United States,2020,2022,08,086,Total Supply,08,(1000 MT),368.0000
 4236000,"Oil, Sunflowerseed",US,United States,2021,2025,04,020,Beginning Stocks,08,(1000 MT),26.0000
 4236000,"Oil, Sunflowerseed",US,United States,2021,2025,04,007,Crush,08,(1000 MT),435.0000
 4236000,"Oil, Sunflowerseed",US,United States,2021,2025,04,125,Domestic Consumption,08,(1000 MT),328.0000
@@ -4801,19 +4115,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 4236000,"Oil, Sunflowerseed",US,United States,2026,2026,12,028,Production,08,(1000 MT),181.0000
 4236000,"Oil, Sunflowerseed",US,United States,2026,2026,12,178,Total Distribution,08,(1000 MT),371.0000
 4236000,"Oil, Sunflowerseed",US,United States,2026,2026,12,086,Total Supply,08,(1000 MT),371.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,004,Area Harvested,04,(1000 HA),16470.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,020,Beginning Stocks,08,(1000 MT),26529.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,007,Crush,08,(1000 MT),40162.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,125,Domestic Consumption,08,(1000 MT),47512.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,176,Ending Stocks,08,(1000 MT),24838.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,088,Exports,08,(1000 MT),5195.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,161,Feed Waste Dom. Cons.,08,(1000 MT),7350.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,057,Imports,08,(1000 MT),4816.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,028,Production,08,(1000 MT),46200.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,178,Total Distribution,08,(1000 MT),77545.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,086,Total Supply,08,(1000 MT),77545.0000
-2222000,"Oilseed, Soybean",AR,Argentina,2020,2024,05,184,Yield,26,(MT/HA),2.8100
 2222000,"Oilseed, Soybean",AR,Argentina,2021,2026,05,004,Area Harvested,04,(1000 HA),15900.0000
 2222000,"Oilseed, Soybean",AR,Argentina,2021,2026,05,020,Beginning Stocks,08,(1000 MT),24838.0000
 2222000,"Oilseed, Soybean",AR,Argentina,2021,2026,05,007,Crush,08,(1000 MT),38800.0000
@@ -4892,19 +4193,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",AR,Argentina,2026,2026,12,178,Total Distribution,08,(1000 MT),80130.0000
 2222000,"Oilseed, Soybean",AR,Argentina,2026,2026,12,086,Total Supply,08,(1000 MT),80130.0000
 2222000,"Oilseed, Soybean",AR,Argentina,2026,2026,12,184,Yield,26,(MT/HA),2.9200
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,004,Area Harvested,04,(1000 HA),39800.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,020,Beginning Stocks,08,(1000 MT),20429.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,007,Crush,08,(1000 MT),46675.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,125,Domestic Consumption,08,(1000 MT),49875.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,176,Ending Stocks,08,(1000 MT),29419.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,088,Exports,08,(1000 MT),81650.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,161,Feed Waste Dom. Cons.,08,(1000 MT),3200.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,057,Imports,08,(1000 MT),1015.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,028,Production,08,(1000 MT),139500.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,178,Total Distribution,08,(1000 MT),160944.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,086,Total Supply,08,(1000 MT),160944.0000
-2222000,"Oilseed, Soybean",BR,Brazil,2020,2026,04,184,Yield,26,(MT/HA),3.5100
 2222000,"Oilseed, Soybean",BR,Brazil,2021,2026,04,004,Area Harvested,04,(1000 HA),41800.0000
 2222000,"Oilseed, Soybean",BR,Brazil,2021,2026,04,020,Beginning Stocks,08,(1000 MT),29419.0000
 2222000,"Oilseed, Soybean",BR,Brazil,2021,2026,04,007,Crush,08,(1000 MT),50767.0000
@@ -4983,19 +4271,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",BR,Brazil,2026,2026,12,178,Total Distribution,08,(1000 MT),224981.0000
 2222000,"Oilseed, Soybean",BR,Brazil,2026,2026,12,086,Total Supply,08,(1000 MT),224981.0000
 2222000,"Oilseed, Soybean",BR,Brazil,2026,2026,12,184,Yield,26,(MT/HA),3.7200
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,004,Area Harvested,04,(1000 HA),9883.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,020,Beginning Stocks,08,(1000 MT),24484.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,007,Crush,08,(1000 MT),95000.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,125,Domestic Consumption,08,(1000 MT),114900.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,176,Ending Stocks,08,(1000 MT),28856.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,088,Exports,08,(1000 MT),70.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,161,Feed Waste Dom. Cons.,08,(1000 MT),5200.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,149,Food Use Dom. Cons.,08,(1000 MT),14700.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,057,Imports,08,(1000 MT),99740.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,028,Production,08,(1000 MT),19602.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,178,Total Distribution,08,(1000 MT),143826.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,086,Total Supply,08,(1000 MT),143826.0000
-2222000,"Oilseed, Soybean",CH,China,2020,2024,03,184,Yield,26,(MT/HA),1.9800
 2222000,"Oilseed, Soybean",CH,China,2021,2026,04,004,Area Harvested,04,(1000 HA),8415.0000
 2222000,"Oilseed, Soybean",CH,China,2021,2026,04,020,Beginning Stocks,08,(1000 MT),28856.0000
 2222000,"Oilseed, Soybean",CH,China,2021,2026,04,007,Crush,08,(1000 MT),90000.0000
@@ -5074,19 +4349,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",CH,China,2026,2026,12,178,Total Distribution,08,(1000 MT),180358.0000
 2222000,"Oilseed, Soybean",CH,China,2026,2026,12,086,Total Supply,08,(1000 MT),180358.0000
 2222000,"Oilseed, Soybean",CH,China,2026,2026,12,184,Yield,26,(MT/HA),2.0400
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,004,Area Harvested,04,(1000 HA),997.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,020,Beginning Stocks,08,(1000 MT),1626.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,007,Crush,08,(1000 MT),15800.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,125,Domestic Consumption,08,(1000 MT),17370.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,176,Ending Stocks,08,(1000 MT),1455.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,088,Exports,08,(1000 MT),187.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,161,Feed Waste Dom. Cons.,08,(1000 MT),1350.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,149,Food Use Dom. Cons.,08,(1000 MT),220.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,057,Imports,08,(1000 MT),14786.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,028,Production,08,(1000 MT),2600.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,178,Total Distribution,08,(1000 MT),19012.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,086,Total Supply,08,(1000 MT),19012.0000
-2222000,"Oilseed, Soybean",E4,European Union,2020,2025,04,184,Yield,26,(MT/HA),2.6100
 2222000,"Oilseed, Soybean",E4,European Union,2021,2026,04,004,Area Harvested,04,(1000 HA),1005.0000
 2222000,"Oilseed, Soybean",E4,European Union,2021,2026,04,020,Beginning Stocks,08,(1000 MT),1455.0000
 2222000,"Oilseed, Soybean",E4,European Union,2021,2026,04,007,Crush,08,(1000 MT),15400.0000
@@ -5165,19 +4427,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",E4,European Union,2026,2026,12,178,Total Distribution,08,(1000 MT),17806.0000
 2222000,"Oilseed, Soybean",E4,European Union,2026,2026,12,086,Total Supply,08,(1000 MT),17806.0000
 2222000,"Oilseed, Soybean",E4,European Union,2026,2026,12,184,Yield,26,(MT/HA),2.4600
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,004,Area Harvested,04,(1000 HA),12918.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,020,Beginning Stocks,08,(1000 MT),338.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,007,Crush,08,(1000 MT),10000.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,125,Domestic Consumption,08,(1000 MT),11190.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,176,Ending Stocks,08,(1000 MT),120.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,088,Exports,08,(1000 MT),32.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,161,Feed Waste Dom. Cons.,08,(1000 MT),700.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,149,Food Use Dom. Cons.,08,(1000 MT),490.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,057,Imports,08,(1000 MT),548.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,028,Production,08,(1000 MT),10456.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,178,Total Distribution,08,(1000 MT),11342.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,086,Total Supply,08,(1000 MT),11342.0000
-2222000,"Oilseed, Soybean",IN,India,2020,2023,10,184,Yield,26,(MT/HA),0.8100
 2222000,"Oilseed, Soybean",IN,India,2021,2023,10,004,Area Harvested,04,(1000 HA),12147.0000
 2222000,"Oilseed, Soybean",IN,India,2021,2023,10,020,Beginning Stocks,08,(1000 MT),120.0000
 2222000,"Oilseed, Soybean",IN,India,2021,2023,10,007,Crush,08,(1000 MT),8500.0000
@@ -5256,19 +4505,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",IN,India,2026,2026,12,178,Total Distribution,08,(1000 MT),12821.0000
 2222000,"Oilseed, Soybean",IN,India,2026,2026,12,086,Total Supply,08,(1000 MT),12821.0000
 2222000,"Oilseed, Soybean",IN,India,2026,2026,12,184,Yield,26,(MT/HA),0.8700
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,004,Area Harvested,04,(1000 HA),390.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,020,Beginning Stocks,08,(1000 MT),187.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,007,Crush,08,(1000 MT),0.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,125,Domestic Consumption,08,(1000 MT),3130.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,176,Ending Stocks,08,(1000 MT),146.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,088,Exports,08,(1000 MT),3.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),150.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),2980.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,057,Imports,08,(1000 MT),2617.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,028,Production,08,(1000 MT),475.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,178,Total Distribution,08,(1000 MT),3279.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,086,Total Supply,08,(1000 MT),3279.0000
-2222000,"Oilseed, Soybean",ID,Indonesia,2020,2023,04,184,Yield,26,(MT/HA),1.2200
 2222000,"Oilseed, Soybean",ID,Indonesia,2021,2023,04,004,Area Harvested,04,(1000 HA),350.0000
 2222000,"Oilseed, Soybean",ID,Indonesia,2021,2023,04,020,Beginning Stocks,08,(1000 MT),146.0000
 2222000,"Oilseed, Soybean",ID,Indonesia,2021,2023,04,007,Crush,08,(1000 MT),0.0000
@@ -5347,19 +4583,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",ID,Indonesia,2026,2026,12,178,Total Distribution,08,(1000 MT),3511.0000
 2222000,"Oilseed, Soybean",ID,Indonesia,2026,2026,12,086,Total Supply,08,(1000 MT),3511.0000
 2222000,"Oilseed, Soybean",ID,Indonesia,2026,2026,12,184,Yield,26,(MT/HA),1.0700
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,004,Area Harvested,04,(1000 HA),125.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,020,Beginning Stocks,08,(1000 MT),10.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,007,Crush,08,(1000 MT),240.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,125,Domestic Consumption,08,(1000 MT),266.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,176,Ending Stocks,08,(1000 MT),14.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,088,Exports,08,(1000 MT),30.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),26.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,057,Imports,08,(1000 MT),39.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,028,Production,08,(1000 MT),261.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,178,Total Distribution,08,(1000 MT),310.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,086,Total Supply,08,(1000 MT),310.0000
-2222000,"Oilseed, Soybean",KZ,Kazakhstan,2020,2023,04,184,Yield,26,(MT/HA),2.0900
 2222000,"Oilseed, Soybean",KZ,Kazakhstan,2021,2026,04,004,Area Harvested,04,(1000 HA),113.0000
 2222000,"Oilseed, Soybean",KZ,Kazakhstan,2021,2026,04,020,Beginning Stocks,08,(1000 MT),14.0000
 2222000,"Oilseed, Soybean",KZ,Kazakhstan,2021,2026,04,007,Crush,08,(1000 MT),215.0000
@@ -5438,19 +4661,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",KZ,Kazakhstan,2026,2026,12,178,Total Distribution,08,(1000 MT),264.0000
 2222000,"Oilseed, Soybean",KZ,Kazakhstan,2026,2026,12,086,Total Supply,08,(1000 MT),264.0000
 2222000,"Oilseed, Soybean",KZ,Kazakhstan,2026,2026,12,184,Yield,26,(MT/HA),2.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,004,Area Harvested,04,(1000 HA),0.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,020,Beginning Stocks,08,(1000 MT),93.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,007,Crush,08,(1000 MT),535.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,125,Domestic Consumption,08,(1000 MT),745.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,176,Ending Stocks,08,(1000 MT),84.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,088,Exports,08,(1000 MT),7.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),40.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),170.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,057,Imports,08,(1000 MT),743.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,028,Production,08,(1000 MT),0.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,178,Total Distribution,08,(1000 MT),836.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,086,Total Supply,08,(1000 MT),836.0000
-2222000,"Oilseed, Soybean",MY,Malaysia,2020,2023,04,184,Yield,26,(MT/HA),0.0000
 2222000,"Oilseed, Soybean",MY,Malaysia,2021,2023,04,004,Area Harvested,04,(1000 HA),0.0000
 2222000,"Oilseed, Soybean",MY,Malaysia,2021,2023,04,020,Beginning Stocks,08,(1000 MT),84.0000
 2222000,"Oilseed, Soybean",MY,Malaysia,2021,2023,04,007,Crush,08,(1000 MT),500.0000
@@ -5529,19 +4739,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",MY,Malaysia,2026,2026,12,178,Total Distribution,08,(1000 MT),800.0000
 2222000,"Oilseed, Soybean",MY,Malaysia,2026,2026,12,086,Total Supply,08,(1000 MT),800.0000
 2222000,"Oilseed, Soybean",MY,Malaysia,2026,2026,12,184,Yield,26,(MT/HA),0.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,004,Area Harvested,04,(1000 HA),2709.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,020,Beginning Stocks,08,(1000 MT),162.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,007,Crush,08,(1000 MT),4500.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,125,Domestic Consumption,08,(1000 MT),5050.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,176,Ending Stocks,08,(1000 MT),106.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,088,Exports,08,(1000 MT),1355.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,161,Feed Waste Dom. Cons.,08,(1000 MT),450.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,149,Food Use Dom. Cons.,08,(1000 MT),100.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,057,Imports,08,(1000 MT),2042.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,028,Production,08,(1000 MT),4307.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,178,Total Distribution,08,(1000 MT),6511.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,086,Total Supply,08,(1000 MT),6511.0000
-2222000,"Oilseed, Soybean",RS,Russia,2020,2025,04,184,Yield,26,(MT/HA),1.5900
 2222000,"Oilseed, Soybean",RS,Russia,2021,2026,04,004,Area Harvested,04,(1000 HA),2993.0000
 2222000,"Oilseed, Soybean",RS,Russia,2021,2026,04,020,Beginning Stocks,08,(1000 MT),106.0000
 2222000,"Oilseed, Soybean",RS,Russia,2021,2026,04,007,Crush,08,(1000 MT),4900.0000
@@ -5620,19 +4817,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",RS,Russia,2026,2026,12,178,Total Distribution,08,(1000 MT),9174.0000
 2222000,"Oilseed, Soybean",RS,Russia,2026,2026,12,086,Total Supply,08,(1000 MT),9174.0000
 2222000,"Oilseed, Soybean",RS,Russia,2026,2026,12,184,Yield,26,(MT/HA),2.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,004,Area Harvested,04,(1000 HA),29.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,020,Beginning Stocks,08,(1000 MT),428.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,007,Crush,08,(1000 MT),1725.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,125,Domestic Consumption,08,(1000 MT),2975.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,176,Ending Stocks,08,(1000 MT),247.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,088,Exports,08,(1000 MT),61.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),1250.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,057,Imports,08,(1000 MT),2745.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,028,Production,08,(1000 MT),110.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,178,Total Distribution,08,(1000 MT),3283.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,086,Total Supply,08,(1000 MT),3283.0000
-2222000,"Oilseed, Soybean",TU,Turkey,2020,2023,04,184,Yield,26,(MT/HA),3.7900
 2222000,"Oilseed, Soybean",TU,Turkey,2021,2026,04,004,Area Harvested,04,(1000 HA),32.0000
 2222000,"Oilseed, Soybean",TU,Turkey,2021,2026,04,020,Beginning Stocks,08,(1000 MT),247.0000
 2222000,"Oilseed, Soybean",TU,Turkey,2021,2026,04,007,Crush,08,(1000 MT),1800.0000
@@ -5711,19 +4895,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",TU,Turkey,2026,2026,12,178,Total Distribution,08,(1000 MT),5030.0000
 2222000,"Oilseed, Soybean",TU,Turkey,2026,2026,12,086,Total Supply,08,(1000 MT),5030.0000
 2222000,"Oilseed, Soybean",TU,Turkey,2026,2026,12,184,Yield,26,(MT/HA),4.1000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,004,Area Harvested,04,(1000 HA),1460.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,020,Beginning Stocks,08,(1000 MT),92.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,007,Crush,08,(1000 MT),1350.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,125,Domestic Consumption,08,(1000 MT),1526.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,176,Ending Stocks,08,(1000 MT),102.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,088,Exports,08,(1000 MT),1466.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,161,Feed Waste Dom. Cons.,08,(1000 MT),175.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,149,Food Use Dom. Cons.,08,(1000 MT),1.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,057,Imports,08,(1000 MT),2.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,028,Production,08,(1000 MT),3000.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,178,Total Distribution,08,(1000 MT),3094.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,086,Total Supply,08,(1000 MT),3094.0000
-2222000,"Oilseed, Soybean",UP,Ukraine,2020,2023,04,184,Yield,26,(MT/HA),2.0500
 2222000,"Oilseed, Soybean",UP,Ukraine,2021,2026,04,004,Area Harvested,04,(1000 HA),1440.0000
 2222000,"Oilseed, Soybean",UP,Ukraine,2021,2026,04,020,Beginning Stocks,08,(1000 MT),102.0000
 2222000,"Oilseed, Soybean",UP,Ukraine,2021,2026,04,007,Crush,08,(1000 MT),1300.0000
@@ -5802,19 +4973,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",UP,Ukraine,2026,2026,12,178,Total Distribution,08,(1000 MT),4861.0000
 2222000,"Oilseed, Soybean",UP,Ukraine,2026,2026,12,086,Total Supply,08,(1000 MT),4861.0000
 2222000,"Oilseed, Soybean",UP,Ukraine,2026,2026,12,184,Yield,26,(MT/HA),2.2500
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,004,Area Harvested,04,(1000 HA),33428.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,020,Beginning Stocks,08,(1000 MT),14657.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,007,Crush,08,(1000 MT),58257.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,125,Domestic Consumption,08,(1000 MT),61287.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,176,Ending Stocks,08,(1000 MT),6994.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,088,Exports,08,(1000 MT),61664.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,161,Feed Waste Dom. Cons.,08,(1000 MT),3030.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,057,Imports,08,(1000 MT),539.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,028,Production,08,(1000 MT),114749.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,178,Total Distribution,08,(1000 MT),129945.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,086,Total Supply,08,(1000 MT),129945.0000
-2222000,"Oilseed, Soybean",US,United States,2020,2024,01,184,Yield,26,(MT/HA),3.4300
 2222000,"Oilseed, Soybean",US,United States,2021,2026,04,004,Area Harvested,04,(1000 HA),34921.0000
 2222000,"Oilseed, Soybean",US,United States,2021,2026,04,020,Beginning Stocks,08,(1000 MT),6994.0000
 2222000,"Oilseed, Soybean",US,United States,2021,2026,04,007,Crush,08,(1000 MT),59980.0000
@@ -5893,19 +5051,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2222000,"Oilseed, Soybean",US,United States,2026,2026,12,178,Total Distribution,08,(1000 MT),133735.0000
 2222000,"Oilseed, Soybean",US,United States,2026,2026,12,086,Total Supply,08,(1000 MT),133735.0000
 2222000,"Oilseed, Soybean",US,United States,2026,2026,12,184,Yield,26,(MT/HA),3.5800
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,004,Area Harvested,04,(1000 HA),1628.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,020,Beginning Stocks,08,(1000 MT),848.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,007,Crush,08,(1000 MT),3137.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,125,Domestic Consumption,08,(1000 MT),3237.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,176,Ending Stocks,08,(1000 MT),671.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,088,Exports,08,(1000 MT),187.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,161,Feed Waste Dom. Cons.,08,(1000 MT),100.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,057,Imports,08,(1000 MT),0.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,028,Production,08,(1000 MT),3247.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,178,Total Distribution,08,(1000 MT),4095.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,086,Total Supply,08,(1000 MT),4095.0000
-2224000,"Oilseed, Sunflowerseed",AR,Argentina,2020,2025,04,184,Yield,26,(MT/HA),1.9900
 2224000,"Oilseed, Sunflowerseed",AR,Argentina,2021,2026,04,004,Area Harvested,04,(1000 HA),1960.0000
 2224000,"Oilseed, Sunflowerseed",AR,Argentina,2021,2026,04,020,Beginning Stocks,08,(1000 MT),671.0000
 2224000,"Oilseed, Sunflowerseed",AR,Argentina,2021,2026,04,007,Crush,08,(1000 MT),3550.0000
@@ -5984,19 +5129,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2224000,"Oilseed, Sunflowerseed",AR,Argentina,2026,2026,12,178,Total Distribution,08,(1000 MT),8108.0000
 2224000,"Oilseed, Sunflowerseed",AR,Argentina,2026,2026,12,086,Total Supply,08,(1000 MT),8108.0000
 2224000,"Oilseed, Sunflowerseed",AR,Argentina,2026,2026,12,184,Yield,26,(MT/HA),2.2800
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,004,Area Harvested,04,(1000 HA),32.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,020,Beginning Stocks,08,(1000 MT),0.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,007,Crush,08,(1000 MT),37.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,125,Domestic Consumption,08,(1000 MT),48.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,176,Ending Stocks,08,(1000 MT),0.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,088,Exports,08,(1000 MT),0.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,161,Feed Waste Dom. Cons.,08,(1000 MT),5.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,149,Food Use Dom. Cons.,08,(1000 MT),6.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,057,Imports,08,(1000 MT),12.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,028,Production,08,(1000 MT),36.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,178,Total Distribution,08,(1000 MT),48.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,086,Total Supply,08,(1000 MT),48.0000
-2224000,"Oilseed, Sunflowerseed",BR,Brazil,2020,2024,05,184,Yield,26,(MT/HA),1.1300
 2224000,"Oilseed, Sunflowerseed",BR,Brazil,2021,2025,04,004,Area Harvested,04,(1000 HA),40.0000
 2224000,"Oilseed, Sunflowerseed",BR,Brazil,2021,2025,04,020,Beginning Stocks,08,(1000 MT),0.0000
 2224000,"Oilseed, Sunflowerseed",BR,Brazil,2021,2025,04,007,Crush,08,(1000 MT),40.0000
@@ -6075,19 +5207,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2224000,"Oilseed, Sunflowerseed",BR,Brazil,2026,2026,12,178,Total Distribution,08,(1000 MT),110.0000
 2224000,"Oilseed, Sunflowerseed",BR,Brazil,2026,2026,12,086,Total Supply,08,(1000 MT),110.0000
 2224000,"Oilseed, Sunflowerseed",BR,Brazil,2026,2026,12,184,Yield,26,(MT/HA),1.5400
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,004,Area Harvested,04,(1000 HA),873.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,020,Beginning Stocks,08,(1000 MT),593.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,007,Crush,08,(1000 MT),1200.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,125,Domestic Consumption,08,(1000 MT),2200.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,176,Ending Stocks,08,(1000 MT),625.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,088,Exports,08,(1000 MT),475.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,161,Feed Waste Dom. Cons.,08,(1000 MT),100.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,149,Food Use Dom. Cons.,08,(1000 MT),900.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,057,Imports,08,(1000 MT),137.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,028,Production,08,(1000 MT),2570.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,178,Total Distribution,08,(1000 MT),3300.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,086,Total Supply,08,(1000 MT),3300.0000
-2224000,"Oilseed, Sunflowerseed",CH,China,2020,2024,03,184,Yield,26,(MT/HA),2.9400
 2224000,"Oilseed, Sunflowerseed",CH,China,2021,2026,04,004,Area Harvested,04,(1000 HA),704.0000
 2224000,"Oilseed, Sunflowerseed",CH,China,2021,2026,04,020,Beginning Stocks,08,(1000 MT),625.0000
 2224000,"Oilseed, Sunflowerseed",CH,China,2021,2026,04,007,Crush,08,(1000 MT),1250.0000
@@ -6166,19 +5285,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2224000,"Oilseed, Sunflowerseed",CH,China,2026,2026,12,178,Total Distribution,08,(1000 MT),2543.0000
 2224000,"Oilseed, Sunflowerseed",CH,China,2026,2026,12,086,Total Supply,08,(1000 MT),2543.0000
 2224000,"Oilseed, Sunflowerseed",CH,China,2026,2026,12,184,Yield,26,(MT/HA),3.1000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,004,Area Harvested,04,(1000 HA),4441.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,020,Beginning Stocks,08,(1000 MT),573.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,007,Crush,08,(1000 MT),8200.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,125,Domestic Consumption,08,(1000 MT),9225.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,176,Ending Stocks,08,(1000 MT),400.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,088,Exports,08,(1000 MT),624.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,161,Feed Waste Dom. Cons.,08,(1000 MT),510.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,149,Food Use Dom. Cons.,08,(1000 MT),515.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,057,Imports,08,(1000 MT),779.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,028,Production,08,(1000 MT),8897.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,178,Total Distribution,08,(1000 MT),10249.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,086,Total Supply,08,(1000 MT),10249.0000
-2224000,"Oilseed, Sunflowerseed",E4,European Union,2020,2024,05,184,Yield,26,(MT/HA),2.0000
 2224000,"Oilseed, Sunflowerseed",E4,European Union,2021,2026,04,004,Area Harvested,04,(1000 HA),4372.0000
 2224000,"Oilseed, Sunflowerseed",E4,European Union,2021,2026,04,020,Beginning Stocks,08,(1000 MT),400.0000
 2224000,"Oilseed, Sunflowerseed",E4,European Union,2021,2026,04,007,Crush,08,(1000 MT),10400.0000
@@ -6257,19 +5363,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2224000,"Oilseed, Sunflowerseed",E4,European Union,2026,2026,12,178,Total Distribution,08,(1000 MT),11486.0000
 2224000,"Oilseed, Sunflowerseed",E4,European Union,2026,2026,12,086,Total Supply,08,(1000 MT),11486.0000
 2224000,"Oilseed, Sunflowerseed",E4,European Union,2026,2026,12,184,Yield,26,(MT/HA),1.9700
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,004,Area Harvested,04,(1000 HA),226.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,020,Beginning Stocks,08,(1000 MT),0.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,007,Crush,08,(1000 MT),130.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,125,Domestic Consumption,08,(1000 MT),152.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,176,Ending Stocks,08,(1000 MT),0.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,088,Exports,08,(1000 MT),1.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,161,Feed Waste Dom. Cons.,08,(1000 MT),22.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,057,Imports,08,(1000 MT),3.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,028,Production,08,(1000 MT),150.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,178,Total Distribution,08,(1000 MT),153.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,086,Total Supply,08,(1000 MT),153.0000
-2224000,"Oilseed, Sunflowerseed",IN,India,2020,2023,05,184,Yield,26,(MT/HA),0.6600
 2224000,"Oilseed, Sunflowerseed",IN,India,2021,2026,04,004,Area Harvested,04,(1000 HA),271.0000
 2224000,"Oilseed, Sunflowerseed",IN,India,2021,2026,04,020,Beginning Stocks,08,(1000 MT),0.0000
 2224000,"Oilseed, Sunflowerseed",IN,India,2021,2026,04,007,Crush,08,(1000 MT),110.0000
@@ -6348,19 +5441,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2224000,"Oilseed, Sunflowerseed",IN,India,2026,2026,12,178,Total Distribution,08,(1000 MT),123.0000
 2224000,"Oilseed, Sunflowerseed",IN,India,2026,2026,12,086,Total Supply,08,(1000 MT),123.0000
 2224000,"Oilseed, Sunflowerseed",IN,India,2026,2026,12,184,Yield,26,(MT/HA),0.6300
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,004,Area Harvested,04,(1000 HA),750.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,020,Beginning Stocks,08,(1000 MT),18.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,007,Crush,08,(1000 MT),550.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,125,Domestic Consumption,08,(1000 MT),615.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,176,Ending Stocks,08,(1000 MT),25.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,088,Exports,08,(1000 MT),266.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,161,Feed Waste Dom. Cons.,08,(1000 MT),15.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,149,Food Use Dom. Cons.,08,(1000 MT),50.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,057,Imports,08,(1000 MT),44.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,028,Production,08,(1000 MT),844.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,178,Total Distribution,08,(1000 MT),906.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,086,Total Supply,08,(1000 MT),906.0000
-2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2020,2024,03,184,Yield,26,(MT/HA),1.1300
 2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2021,2025,04,004,Area Harvested,04,(1000 HA),940.0000
 2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2021,2025,04,020,Beginning Stocks,08,(1000 MT),25.0000
 2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2021,2025,04,007,Crush,08,(1000 MT),950.0000
@@ -6439,19 +5519,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2026,2026,12,178,Total Distribution,08,(1000 MT),3196.0000
 2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2026,2026,12,086,Total Supply,08,(1000 MT),3196.0000
 2224000,"Oilseed, Sunflowerseed",KZ,Kazakhstan,2026,2026,12,184,Yield,26,(MT/HA),1.3600
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,004,Area Harvested,04,(1000 HA),8345.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,020,Beginning Stocks,08,(1000 MT),136.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,007,Crush,08,(1000 MT),12400.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,125,Domestic Consumption,08,(1000 MT),12825.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,176,Ending Stocks,08,(1000 MT),96.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,088,Exports,08,(1000 MT),554.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,161,Feed Waste Dom. Cons.,08,(1000 MT),225.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,149,Food Use Dom. Cons.,08,(1000 MT),200.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,057,Imports,08,(1000 MT),70.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,028,Production,08,(1000 MT),13269.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,178,Total Distribution,08,(1000 MT),13475.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,086,Total Supply,08,(1000 MT),13475.0000
-2224000,"Oilseed, Sunflowerseed",RS,Russia,2020,2023,08,184,Yield,26,(MT/HA),1.5900
 2224000,"Oilseed, Sunflowerseed",RS,Russia,2021,2026,04,004,Area Harvested,04,(1000 HA),9612.0000
 2224000,"Oilseed, Sunflowerseed",RS,Russia,2021,2026,04,020,Beginning Stocks,08,(1000 MT),96.0000
 2224000,"Oilseed, Sunflowerseed",RS,Russia,2021,2026,04,007,Crush,08,(1000 MT),14000.0000
@@ -6530,19 +5597,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2224000,"Oilseed, Sunflowerseed",RS,Russia,2026,2026,12,178,Total Distribution,08,(1000 MT),20942.0000
 2224000,"Oilseed, Sunflowerseed",RS,Russia,2026,2026,12,086,Total Supply,08,(1000 MT),20942.0000
 2224000,"Oilseed, Sunflowerseed",RS,Russia,2026,2026,12,184,Yield,26,(MT/HA),1.6700
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,004,Area Harvested,04,(1000 HA),720.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,020,Beginning Stocks,08,(1000 MT),345.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,007,Crush,08,(1000 MT),2400.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,125,Domestic Consumption,08,(1000 MT),2587.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,176,Ending Stocks,08,(1000 MT),102.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,088,Exports,08,(1000 MT),123.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,161,Feed Waste Dom. Cons.,08,(1000 MT),2.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,149,Food Use Dom. Cons.,08,(1000 MT),185.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,057,Imports,08,(1000 MT),907.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,028,Production,08,(1000 MT),1560.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,178,Total Distribution,08,(1000 MT),2812.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,086,Total Supply,08,(1000 MT),2812.0000
-2224000,"Oilseed, Sunflowerseed",TU,Turkey,2020,2023,10,184,Yield,26,(MT/HA),2.1700
 2224000,"Oilseed, Sunflowerseed",TU,Turkey,2021,2025,04,004,Area Harvested,04,(1000 HA),760.0000
 2224000,"Oilseed, Sunflowerseed",TU,Turkey,2021,2025,04,020,Beginning Stocks,08,(1000 MT),102.0000
 2224000,"Oilseed, Sunflowerseed",TU,Turkey,2021,2025,04,007,Crush,08,(1000 MT),2125.0000
@@ -6621,19 +5675,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2224000,"Oilseed, Sunflowerseed",TU,Turkey,2026,2026,12,178,Total Distribution,08,(1000 MT),3164.0000
 2224000,"Oilseed, Sunflowerseed",TU,Turkey,2026,2026,12,086,Total Supply,08,(1000 MT),3164.0000
 2224000,"Oilseed, Sunflowerseed",TU,Turkey,2026,2026,12,184,Yield,26,(MT/HA),2.3400
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,004,Area Harvested,04,(1000 HA),7000.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,020,Beginning Stocks,08,(1000 MT),43.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,007,Crush,08,(1000 MT),13750.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,125,Domestic Consumption,08,(1000 MT),13880.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,176,Ending Stocks,08,(1000 MT),96.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,088,Exports,08,(1000 MT),191.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,161,Feed Waste Dom. Cons.,08,(1000 MT),80.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,149,Food Use Dom. Cons.,08,(1000 MT),50.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,057,Imports,08,(1000 MT),24.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,028,Production,08,(1000 MT),14100.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,178,Total Distribution,08,(1000 MT),14167.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,086,Total Supply,08,(1000 MT),14167.0000
-2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2020,2024,04,184,Yield,26,(MT/HA),2.0100
 2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2021,2026,04,004,Area Harvested,04,(1000 HA),7100.0000
 2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2021,2026,04,020,Beginning Stocks,08,(1000 MT),96.0000
 2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2021,2026,04,007,Crush,08,(1000 MT),10800.0000
@@ -6712,19 +5753,6 @@ Commodity_Code,Commodity_Description,Country_Code,Country_Name,Market_Year,Calen
 2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2026,2026,12,178,Total Distribution,08,(1000 MT),13228.0000
 2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2026,2026,12,086,Total Supply,08,(1000 MT),13228.0000
 2224000,"Oilseed, Sunflowerseed",UP,Ukraine,2026,2026,12,184,Yield,26,(MT/HA),2.2400
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,004,Area Harvested,04,(1000 HA),673.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,020,Beginning Stocks,08,(1000 MT),88.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,007,Crush,08,(1000 MT),504.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,125,Domestic Consumption,08,(1000 MT),1371.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,176,Ending Stocks,08,(1000 MT),179.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,088,Exports,08,(1000 MT),59.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,161,Feed Waste Dom. Cons.,08,(1000 MT),867.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,149,Food Use Dom. Cons.,08,(1000 MT),0.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,057,Imports,08,(1000 MT),170.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,028,Production,08,(1000 MT),1351.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,178,Total Distribution,08,(1000 MT),1609.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,086,Total Supply,08,(1000 MT),1609.0000
-2224000,"Oilseed, Sunflowerseed",US,United States,2020,2024,01,184,Yield,26,(MT/HA),2.0100
 2224000,"Oilseed, Sunflowerseed",US,United States,2021,2025,04,004,Area Harvested,04,(1000 HA),503.0000
 2224000,"Oilseed, Sunflowerseed",US,United States,2021,2025,04,020,Beginning Stocks,08,(1000 MT),179.0000
 2224000,"Oilseed, Sunflowerseed",US,United States,2021,2025,04,007,Crush,08,(1000 MT),435.0000

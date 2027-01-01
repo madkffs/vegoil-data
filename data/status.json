@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-31 22:50",
+ "run_utc": "2027-01-01 06:39",
  "mode": "update",
  "errors": {
   "ZL=F": "no data",
@@ -13,6 +13,8 @@
   "MWE=F": "no data",
   "RS=F": "no data",
   "ZLF27.CBT": "no data",
+  "eia_biofuel_feedstock": "EIA feedstock: no file",
+  "ec_taxud_vegoil": "taxud: no rows {\"2025\": [500, \"{\\n  \\\"error\\\" : \\\"Internal Server Error\\\",\\n  \\\"status\\\" : \\\"500\\\",\\n  \\\"message\\\" : \\\"An internal error occurred on the server.\\\",\\n  \\\"technicalErrorMessage\\\" : \\\"Ple",
   "palm_fob": "could not convert string to float: ''"
  },
  "nabsa_rows": {

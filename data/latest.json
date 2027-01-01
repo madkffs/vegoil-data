@@ -1,56 +1,56 @@
 {
  "ZL=F": {
   "symbol": "ZL=F",
-  "last": 59.58,
+  "last": 59.11,
   "prev_close": 57.58,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZM=F": {
   "symbol": "ZM=F",
-  "last": 342.2,
+  "last": 341.0,
   "prev_close": 341.7,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZS=F": {
   "symbol": "ZS=F",
-  "last": 1268.75,
+  "last": 1278.5,
   "prev_close": 1266.25,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZC=F": {
   "symbol": "ZC=F",
-  "last": 441.75,
+  "last": 442.0,
   "prev_close": 444.0,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "HO=F": {
   "symbol": "HO=F",
-  "last": 3.1444,
+  "last": 3.1286,
   "prev_close": 2.9876,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "BZ=F": {
   "symbol": "BZ=F",
-  "last": 90.26,
+  "last": 90.33,
   "prev_close": 87.03,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "CL=F": {
   "symbol": "CL=F",
-  "last": 80.64,
+  "last": 80.87,
   "prev_close": 76.36,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "RB=F": {
   "symbol": "RB=F",
-  "last": 2.5058,
+  "last": 2.4996,
   "prev_close": 2.3985,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
@@ -58,69 +58,69 @@
  "CAD=X": {
   "symbol": "CAD=X",
   "last": 1.4464,
-  "prev_close": 1.4411,
-  "time_utc": "2026-12-31 00:00",
+  "prev_close": 1.4424,
+  "time_utc": "2027-01-01 00:00",
   "source": "yahoo (delayed)"
  },
  "MYR=X": {
   "symbol": "MYR=X",
   "last": 4.177,
-  "prev_close": 4.1578,
-  "time_utc": "2026-12-31 00:00",
+  "prev_close": 4.1692,
+  "time_utc": "2027-01-01 00:00",
   "source": "yahoo (delayed)"
  },
  "BRL=X": {
   "symbol": "BRL=X",
-  "last": 5.7054,
+  "last": 5.7166,
   "prev_close": 5.6731,
   "time_utc": "2026-12-31 00:00",
   "source": "yahoo (delayed)"
  },
  "ARS=X": {
   "symbol": "ARS=X",
-  "last": 1628.0,
+  "last": 1628.4965,
   "prev_close": 1629.4897,
   "time_utc": "2026-12-31 00:00",
   "source": "yahoo (delayed)"
  },
  "INR=X": {
   "symbol": "INR=X",
-  "last": 93.58,
-  "prev_close": 93.5725,
-  "time_utc": "2026-12-31 00:00",
+  "last": 93.635,
+  "prev_close": 93.6813,
+  "time_utc": "2027-01-01 00:00",
   "source": "yahoo (delayed)"
  },
  "CNY=X": {
   "symbol": "CNY=X",
-  "last": 6.6543,
+  "last": 6.665,
   "prev_close": 6.7052,
-  "time_utc": "2026-12-31 00:00",
+  "time_utc": "2027-01-01 00:00",
   "source": "yahoo (delayed)"
  },
  "IDR=X": {
   "symbol": "IDR=X",
-  "last": 18491.0,
-  "prev_close": 18473.0,
-  "time_utc": "2026-12-31 00:00",
+  "last": 18418.0,
+  "prev_close": 18478.0,
+  "time_utc": "2027-01-01 00:00",
   "source": "yahoo (delayed)"
  },
  "EGP=X": {
   "symbol": "EGP=X",
-  "last": 53.27,
+  "last": 53.3545,
   "prev_close": 53.7607,
   "time_utc": "2026-12-31 00:00",
   "source": "yahoo (delayed)"
  },
  "EURUSD=X": {
   "symbol": "EURUSD=X",
-  "last": 1.054,
-  "prev_close": 1.0629,
-  "time_utc": "2026-12-31 00:00",
+  "last": 1.0552,
+  "prev_close": 1.0597,
+  "time_utc": "2027-01-01 00:00",
   "source": "yahoo (delayed)"
  },
  "DX-Y.NYB": {
   "symbol": "DX-Y.NYB",
-  "last": 107.449,
+  "last": 107.44,
   "prev_close": 107.0,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
@@ -134,30 +134,30 @@
  },
  "KE=F": {
   "symbol": "KE=F",
-  "last": 589.0,
+  "last": 588.0,
   "prev_close": 589.5,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZO=F": {
   "symbol": "ZO=F",
-  "last": 368.0,
+  "last": 366.25,
   "prev_close": 356.0,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZR=F": {
   "symbol": "ZR=F",
-  "last": 20.0,
+  "last": 19.53,
   "prev_close": 19.44,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "CT=F": {
   "symbol": "CT=F",
-  "last": 84.51,
-  "prev_close": 83.03,
-  "time_utc": "2026-12-30 05:00",
+  "last": 84.32,
+  "prev_close": 84.51,
+  "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "SB=F": {
@@ -169,7 +169,7 @@
  },
  "KC=F": {
   "symbol": "KC=F",
-  "last": 281.45,
+  "last": 282.0,
   "prev_close": 283.75,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
@@ -183,28 +183,28 @@
  },
  "OJ=F": {
   "symbol": "OJ=F",
-  "last": 121.8,
+  "last": 118.1,
   "prev_close": 127.75,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "LE=F": {
   "symbol": "LE=F",
-  "last": 228.1,
+  "last": 223.9,
   "prev_close": 222.5,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "GF=F": {
   "symbol": "GF=F",
-  "last": 326.45,
+  "last": 331.15,
   "prev_close": 330.15,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "HE=F": {
   "symbol": "HE=F",
-  "last": 55.7,
+  "last": 55.65,
   "prev_close": 56.525,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
@@ -218,105 +218,105 @@
  },
  "ZLF27.CBT": {
   "symbol": "ZLF27.CBT",
-  "last": 59.17,
+  "last": 59.11,
   "prev_close": 57.58,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLH27.CBT": {
   "symbol": "ZLH27.CBT",
-  "last": 59.58,
+  "last": 59.54,
   "prev_close": 58.08,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLK27.CBT": {
   "symbol": "ZLK27.CBT",
-  "last": 60.19,
+  "last": 60.16,
   "prev_close": 58.68,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLN27.CBT": {
   "symbol": "ZLN27.CBT",
-  "last": 60.59,
+  "last": 60.55,
   "prev_close": 59.07,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLQ27.CBT": {
   "symbol": "ZLQ27.CBT",
-  "last": 60.38,
+  "last": 60.34,
   "prev_close": 58.92,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLU27.CBT": {
   "symbol": "ZLU27.CBT",
-  "last": 60.13,
+  "last": 60.08,
   "prev_close": 58.73,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLV27.CBT": {
   "symbol": "ZLV27.CBT",
-  "last": 59.79,
+  "last": 59.76,
   "prev_close": 58.47,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLZ27.CBT": {
   "symbol": "ZLZ27.CBT",
-  "last": 59.83,
+  "last": 59.79,
   "prev_close": 58.53,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZLF28.CBT": {
   "symbol": "ZLF28.CBT",
-  "last": 59.87,
+  "last": 59.92,
   "prev_close": 58.71,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMF27.CBT": {
   "symbol": "ZMF27.CBT",
-  "last": 339.8,
+  "last": 341.0,
   "prev_close": 341.7,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMH27.CBT": {
   "symbol": "ZMH27.CBT",
-  "last": 342.2,
+  "last": 342.8,
   "prev_close": 342.7,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMK27.CBT": {
   "symbol": "ZMK27.CBT",
-  "last": 345.9,
+  "last": 346.3,
   "prev_close": 346.7,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMN27.CBT": {
   "symbol": "ZMN27.CBT",
-  "last": 349.7,
+  "last": 350.5,
   "prev_close": 351.1,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMQ27.CBT": {
   "symbol": "ZMQ27.CBT",
-  "last": 347.4,
+  "last": 348.0,
   "prev_close": 349.4,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZMU27.CBT": {
   "symbol": "ZMU27.CBT",
-  "last": 344.1,
+  "last": 344.8,
   "prev_close": 346.7,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
@@ -330,77 +330,77 @@
  },
  "ZSH27.CBT": {
   "symbol": "ZSH27.CBT",
-  "last": 1268.75,
+  "last": 1269.5,
   "prev_close": 1260.25,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZSK27.CBT": {
   "symbol": "ZSK27.CBT",
-  "last": 1271.75,
+  "last": 1272.25,
   "prev_close": 1263.75,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZSN27.CBT": {
   "symbol": "ZSN27.CBT",
-  "last": 1274.0,
+  "last": 1274.25,
   "prev_close": 1267.25,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZSQ27.CBT": {
   "symbol": "ZSQ27.CBT",
-  "last": 1251.75,
+  "last": 1252.0,
   "prev_close": 1246.5,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZSU27.CBT": {
   "symbol": "ZSU27.CBT",
-  "last": 1216.0,
+  "last": 1216.75,
   "prev_close": 1212.0,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZCH27.CBT": {
   "symbol": "ZCH27.CBT",
-  "last": 441.75,
+  "last": 442.0,
   "prev_close": 444.0,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZCK27.CBT": {
   "symbol": "ZCK27.CBT",
-  "last": 451.75,
+  "last": 452.5,
   "prev_close": 454.5,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZCN27.CBT": {
   "symbol": "ZCN27.CBT",
-  "last": 460.75,
+  "last": 461.5,
   "prev_close": 463.25,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZCU27.CBT": {
   "symbol": "ZCU27.CBT",
-  "last": 464.5,
+  "last": 465.25,
   "prev_close": 465.75,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZCZ27.CBT": {
   "symbol": "ZCZ27.CBT",
-  "last": 480.25,
+  "last": 480.75,
   "prev_close": 481.25,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
  },
  "ZCH28.CBT": {
   "symbol": "ZCH28.CBT",
-  "last": 494.0,
+  "last": 494.25,
   "prev_close": 494.5,
   "time_utc": "2026-12-31 05:00",
   "source": "yahoo (delayed)"
@@ -491,9 +491,9 @@
    "date": "2026-12-31"
   },
   "fx_susdinr": {
-   "last": 93.46,
-   "time": "22:45:44",
-   "date": "2026-12-31"
+   "last": 93.6368,
+   "time": "14:39:02",
+   "date": "2027-01-01"
   },
   "fx_susdcny": {
    "last": 6.665,
@@ -501,8 +501,8 @@
    "date": "2027-01-01"
   },
   "fx_seurusd": {
-   "last": 1.0541,
-   "time": "06:12:22",
+   "last": 1.054,
+   "time": "08:03:07",
    "date": "2027-01-01"
   },
   "fx_susdidr": {
@@ -562,21 +562,21 @@
   }
  },
  "_bunkers": {
-  "VLSFO_Singapore": 756.0,
-  "IFO380_Singapore": 570.5,
-  "MGO_Singapore": 907.5,
-  "VLSFO_Rotterdam": 620.0,
-  "IFO380_Rotterdam": 544.5,
-  "MGO_Rotterdam": 937.0,
-  "VLSFO_Houston": 716.0,
+  "VLSFO_Singapore": 761.0,
+  "IFO380_Singapore": 575.5,
+  "MGO_Singapore": 917.5,
+  "VLSFO_Rotterdam": 630.0,
+  "IFO380_Rotterdam": 559.5,
+  "MGO_Rotterdam": 952.0,
+  "VLSFO_Houston": 701.0,
   "IFO380_Houston": 463.5,
-  "MGO_Houston": 932.5,
-  "VLSFO_Fujairah": 776.0,
+  "MGO_Houston": 902.5,
+  "VLSFO_Fujairah": 791.0,
   "IFO380_Fujairah": 558.5,
-  "MGO_Fujairah": 1280.0,
-  "VLSFO_Santos": 694.0,
-  "IFO380_Santos": 519.0,
-  "MGO_Santos": 1236.5
+  "MGO_Fujairah": 1310.0,
+  "VLSFO_Santos": 692.0,
+  "IFO380_Santos": 520.0,
+  "MGO_Santos": 1185.5
  },
  "_spreads": {
   "oilshare_pct": 46.55,
@@ -594,40 +594,40 @@
  },
  "_percentiles": {
   "boho_usd_gal": {
-   "last": -1.247,
+   "last": -1.228,
    "date": "2026-12-31",
-   "pct_2y": 57.0,
-   "pct_1y": 45.7,
+   "pct_2y": 58.0,
+   "pct_1y": 46.5,
    "median_2y": -1.345,
    "min_2y": -2.215,
    "max_2y": 0.147,
    "n": 507
   },
   "oilshare_pct": {
-   "last": 46.54,
+   "last": 46.43,
    "date": "2026-12-31",
-   "pct_2y": 38.5,
-   "pct_1y": 13.3,
+   "pct_2y": 37.5,
+   "pct_1y": 12.5,
    "median_2y": 47.952,
    "min_2y": 38.979,
    "max_2y": 55.508,
    "n": 507
   },
   "board_crush_usd_bu": {
-   "last": 1.395,
+   "last": 1.219,
    "date": "2026-12-31",
-   "pct_2y": 31.8,
-   "pct_1y": 5.1,
+   "pct_2y": 15.6,
+   "pct_1y": 4.7,
    "median_2y": 1.729,
    "min_2y": 1.018,
    "max_2y": 4.176,
    "n": 507
   },
   "soy_minus_palm_usd_t": {
-   "last": 155.983,
+   "last": 143.456,
    "date": "2026-12-31",
-   "pct_2y": 41.8,
-   "pct_1y": 9.6,
+   "pct_2y": 38.7,
+   "pct_1y": 7.1,
    "median_2y": 192.788,
    "min_2y": -127.782,
    "max_2y": 566.521,
@@ -644,10 +644,10 @@
    "n": 491
   },
   "zl_cents_lb": {
-   "last": 59.58,
+   "last": 59.11,
    "date": "2026-12-31",
-   "pct_2y": 61.1,
-   "pct_1y": 23.0,
+   "pct_2y": 60.4,
+   "pct_1y": 21.5,
    "median_2y": 54.49,
    "min_2y": 39.4,
    "max_2y": 79.09,
